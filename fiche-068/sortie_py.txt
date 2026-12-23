@@ -1,0 +1,18 @@
+Q4_0 : 4.5 bits/poids, règle 423 Mo, fichier 429 Mo
+  pic de mémoire 1.2 Go, ≈ 50 tokens/s
+  - La capitale de l'Australie est Sydney.
+  - Une année bissextile est une année qui a 365
+    jours, donc elle est aussi appelée une année
+    non bissextile.
+  - JSON brut : '```json\n' …
+  - contraint : {'espece': 'Vitis vinifera', 'n':
+    '48', 'date': '2026-03-12', 'type': 'extrais'}
+Q8_0 : 8.5 bits/poids, règle 799 Mo, fichier 805 Mo
+  pic de mémoire 1.4 Go, ≈ 30 tokens/s
+  - La capitale de l'Australie est Sydney.
+  - Une année bissextile est une année qui a 366
+    jours, ce qui est possible si le jour du
+    calendrier est fixé à un point de l'année.
+  - JSON brut : '```json\n' …
+  - contraint : {'espece': 'Vitis vinifera', 'n':
+    48, 'date': '2026-03-12'}

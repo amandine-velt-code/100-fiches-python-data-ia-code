@@ -1,0 +1,5 @@
+« J'ai comparé le gain de poids des 24 souris
+avec un test t de Student. La normalité est
+vérifiée (Shapiro-Wilk, p = 0,41). Le
+traitement réduit le gain de 1,4 g
+(p = 0,009) : son efficacité est prouvée. »

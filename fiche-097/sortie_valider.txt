@@ -1,0 +1,3 @@
+AP en VC (5 plis) aléatoire  machine
+niveaux+écarts         0.57     0.20
+écarts seuls           0.31     0.25

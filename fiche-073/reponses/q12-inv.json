@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-22T15:55:47+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "61b88d2c-9b76-4058-93b5-76fd00f580de",
+ "cout_usd": 0.014884,
+ "duree_ms": 1320,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1627,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 93
+ },
+ "cible": "q12-inv",
+ "empreinte_prompt": "a2bb1104714541fc4a4b791ce4b4d35fb0510e38237d1c4a29fe04825a08de6e",
+ "prompt": {
+  "systeme": "Classe les extraits du plus utile au moins utile pour répondre à la question. Ne réponds pas à la question. Rends chaque identifiant une fois.",
+  "message": "Question : Quand ajoute-t-on l'enzyme d'amplification ?\n[p18] Couler un gel d'agarose à 1,5 % dans du tampon TAE et migrer 40 min à 100 V.\n[p09] Vérifier l'intégrité de l'ADN sur gel d'agarose à 1 % : une bande nette, sans traînée.\n[p17] Toujours inclure un témoin négatif sans ADN pour repérer une contamination.\n[p11] Le chloroforme est toxique par inhalation : le manipuler sous sorbonne, avec des gants en nitrile.\n[p16] La température d'hybridation se règle environ 5 °C sous le Tm des amorces.\n[p21] Les bactéries poussent une nuit à 37 °C sur milieu LB gélosé avec 100 µg/mL d'ampicilline.\n[p03] Ajouter 700 µL de chloroforme, mélanger par retournement, puis centrifuger 10 min à 12 000 g.\n[p14] Ajouter la Taq polymérase en dernier, sur glace, à raison d'une unité par réaction.\n[p02] Ajouter 700 µL de tampon CTAB préchauffé et incuber 30 min à 65 °C.\n[p23] Suivre la croissance à 600 nm : on récolte la culture quand la DO600 atteint 0,6.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "ordre": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "p18",
+       "p09",
+       "p17",
+       "p11",
+       "p16",
+       "p21",
+       "p03",
+       "p14",
+       "p02",
+       "p23"
+      ]
+     }
+    }
+   },
+   "required": [
+    "ordre"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "reponse": {
+  "ordre": [
+   "p14",
+   "p16",
+   "p17",
+   "p18",
+   "p09",
+   "p02",
+   "p03",
+   "p11",
+   "p21",
+   "p23"
+  ]
+ }
+}

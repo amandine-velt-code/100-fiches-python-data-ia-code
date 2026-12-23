@@ -1,0 +1,4 @@
+époque   1  perte val. 0.559  exactitude 0.78
+époque  10  perte val. 0.277  exactitude 0.87
+époque  50  perte val. 0.113  exactitude 0.95
+époque 100  perte val. 0.087  exactitude 0.95

@@ -1,0 +1,11 @@
+Initialized project `analyse` at `~/analyse`
+ + numpy==2.5.5
+ + pandas==3.1.2
+ + python-dateutil==4.0.0
+ + tzdata==2026.6
+Hello from analyse!
+analyse v0.1.0
+└── pandas v3.1.2
+    ├── numpy v2.5.5
+    └── python-dateutil v4.0.0
+        └── tzdata v2026.6

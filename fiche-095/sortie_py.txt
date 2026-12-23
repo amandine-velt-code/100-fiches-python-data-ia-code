@@ -1,0 +1,11 @@
+   site  bloc parcelle variete  rendement
+38   S3     2    S3-07     Ref       86.9
+                Coef. Std.Err.  P>|z|
+Intercept       7.645    0.315  0.000
+variete[T.V1]  -0.024    0.187  0.899
+variete[T.V2]   0.580    0.187  0.002
+variete[T.V3]   0.190    0.188  0.314
+site Var        0.473    0.767       
+bloc Var        0.070    0.104       
+vxs Var         0.056    0.098       
+résiduelle 0.196, LRT 3.86

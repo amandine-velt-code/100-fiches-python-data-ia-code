@@ -1,0 +1,3 @@
+{"mcpServers": {"labo": {
+  "command": "/chemin/venv/bin/python",
+  "args": ["/chemin/serveur_labo.py"]}}}

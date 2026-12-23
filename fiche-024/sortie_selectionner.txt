@@ -1,0 +1,11 @@
+43.7
+Apache
+       variete  hauteur_cm
+plante                    
+P01      Renan        42.5
+P02      Renan        38.0
+plante
+P02    38.0
+P03    45.1
+P04     NaN
+Name: hauteur_cm, dtype: float64

@@ -1,0 +1,9 @@
+Relis ton analyse comme un relecteur exigeant.
+1. Donne le code complet qui produit chaque
+   chiffre de ta réponse.
+2. Quelle est l'unité expérimentale ? Combien
+   d'unités par groupe ?
+3. Liste tous les tests que tu as essayés.
+4. Quelles conditions d'application as-tu
+   vérifiées, et comment ?
+5. Quelles lignes as-tu retirées, et pourquoi ?

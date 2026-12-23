@@ -1,0 +1,3 @@
+claude 2.1.333
+settings.json : aucune entrée rejetée
+Invalid permission rule "Edit(/tests/**) x" was skipped

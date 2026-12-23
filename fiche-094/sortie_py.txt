@@ -1,0 +1,9 @@
+              n  evt   age
+traitement                
+0           192  131  65.2
+1           208   94  57.9
+0 médiane 35.5
+1 médiane 75.4
+log-rank : chi2 = 34.7, p = 4e-09
+HR 0.46 [0.35 ; 0.60] n = 391
+HR 0.60 [0.45 ; 0.80] n = 391

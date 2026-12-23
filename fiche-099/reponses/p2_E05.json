@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22T14:34:08+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "3188f489-8f3d-4ef6-ad9a-a2f4764c7210",
+ "cout_usd": 0.031722600000000004,
+ "jetons": {
+  "entree": 2632,
+  "sortie": 1428
+ },
+ "cible": "E05",
+ "empreinte_prompt": "cc8c913575aa965b4790a8cc25ac809e841051fad3b7b156d5a0c0e1e48fe66b",
+ "reponse": {
+  "segments": [
+   {
+    "id": "E05-1",
+    "code": "CONSTAT",
+    "extrait": "Les arbres fleurissent plus tôt, fin mars au lieu de mi-avril",
+    "justification": "Le segment décrit ce que la personne a observé : floraison plus précoce, gelées tardives et récoltes perdues trois années sur sept."
+   },
+   {
+    "id": "E05-2",
+    "code": "ADAPTATION",
+    "extrait": "On a investi dans des tours antigel, des grosses hélices qui brassent l'air",
+    "justification": "Pratiques mises en place contre le gel (tours antigel, aspersion, arrachage des variétés précoces) et leurs limites techniques."
+   },
+   {
+    "id": "E05-3",
+    "code": "ECONOMIE",
+    "extrait": "Les tours, c'est quarante mille euros pièce, j'en ai trois.",
+    "justification": "Le segment porte surtout sur l'argent : coût des investissements, emprunt sur quinze ans, prix de la pomme qui stagne face à la hausse des charges. L'allusion à l'âge reste secondaire."
+   },
+   {
+    "id": "E05-4",
+    "code": "AVENIR",
+    "extrait": "Le verger, je sais pas ce qu'il va devenir, probablement arraché.",
+    "justification": "Pas de repreneur, enfants partis, avenir incertain du verger qui sera probablement arraché. Une émotion est présente, mais le thème dominant est la transmission."
+   },
+   {
+    "id": "E05-5",
+    "code": "ECONOMIE",
+    "extrait": "l'assurance elle vous indemnise sur une moyenne des années passées, qui sont déjà des mauvaises années",
+    "justification": "Cas limite. La sortie du gel du régime des calamités agricoles relève d'INSTITUTIONS, mais la partie la plus développée porte sur l'assurance privée et la baisse des indemnités, que la grille classe en ECONOMIE."
+   },
+   {
+    "id": "E05-6",
+    "code": "VECU",
+    "extrait": "C'est un deuil, je trouve pas d'autre mot.",
+    "justification": "Veilles de nuit, fatigue et chagrin devant les fleurs gelées, décrits comme un deuil : le thème dominant est l'expérience émotionnelle."
+   }
+  ]
+ }
+}

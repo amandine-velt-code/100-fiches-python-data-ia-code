@@ -1,0 +1,13 @@
+$ python -m pdb bilan.py
+> bilan.py(1)<module>()
+-> def en_cm(valeur, unite):
+(Pdb) b 9
+Breakpoint 1 at bilan.py:9
+(Pdb) c
+> bilan.py(9)<module>()
+-> moyenne = sum(hauteurs) / len(hauteurs)
+(Pdb) p hauteurs
+[42.5, 45.0, 0.39]
+(Pdb) p releves[2]
+(0.39, 'm')
+(Pdb) q

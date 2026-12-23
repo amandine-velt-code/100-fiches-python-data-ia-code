@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-22T15:55:11+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "c202263d-e8eb-4a65-aa23-543833c4bc7e",
+ "cout_usd": 0.015172,
+ "duree_ms": 1383,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1663,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 93
+ },
+ "cible": "q7-rrf",
+ "empreinte_prompt": "042a51ec34668e3759fd7c599732d21ef63a4822d320a91470671b4513833982",
+ "prompt": {
+  "systeme": "Classe les extraits du plus utile au moins utile pour répondre à la question. Ne réponds pas à la question. Rends chaque identifiant une fois.",
+  "message": "Question : Sous quoi manipule-t-on un produit toxique ?\n[p11] Le chloroforme est toxique par inhalation : le manipuler sous sorbonne, avec des gants en nitrile.\n[p16] La température d'hybridation se règle environ 5 °C sous le Tm des amorces.\n[p19] Le bromure d'éthidium (BET) est mutagène : préférer un colorant moins toxique et jeter les gels dans le fût dédié.\n[p08] Mesurer l'absorbance à 260 et 280 nm ; un rapport A260/A280 compris entre 1,8 et 2,0 indique un ADN pur.\n[p21] Les bactéries poussent une nuit à 37 °C sur milieu LB gélosé avec 100 µg/mL d'ampicilline.\n[p26] Étiqueter chaque tube avec la date, le nom de l'échantillon et les initiales.\n[p29] Les pipettes sont vérifiées tous les six mois par pesée d'eau.\n[p25] Le kit de miniprep lyse les bactéries par la soude et le SDS, puis purifie le plasmide sur colonne.\n[p30] Un congélateur à −80 °C garde les souches bactériennes en glycérol à 15 % pendant des années.\n[p13] Mélange de PCR pour 25 µL : 1,5 mM de MgCl2, 0,2 mM de chaque dNTP et 0,5 µM de chaque amorce.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "ordre": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "p11",
+       "p16",
+       "p19",
+       "p08",
+       "p21",
+       "p26",
+       "p29",
+       "p25",
+       "p30",
+       "p13"
+      ]
+     }
+    }
+   },
+   "required": [
+    "ordre"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "reponse": {
+  "ordre": [
+   "p11",
+   "p19",
+   "p25",
+   "p16",
+   "p26",
+   "p21",
+   "p13",
+   "p08",
+   "p30",
+   "p29"
+  ]
+ }
+}

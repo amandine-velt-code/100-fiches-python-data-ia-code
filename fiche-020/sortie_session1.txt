@@ -1,0 +1,14 @@
+$ git init
+Initialized empty Git repository in essai-ble/.git/
+$ git add .
+$ git status --short
+A  .gitignore
+A  README.md
+A  analyse/__init__.py
+A  analyse/mesures.py
+A  donnees/brutes/releves.csv
+A  main.py
+A  pyproject.toml
+A  tests/test_mesures.py
+A  uv.lock
+$ git commit -q -m "Premier état du projet"

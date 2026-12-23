@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-22T15:06:39+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "960ebc2e-f219-4a7b-a4f3-df88c7b09ef2",
+ "cout_usd": 0.008936600000000001,
+ "duree_ms": 1511,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 787,
+  "cache_read_input_tokens": 563,
+  "output_tokens": 126
+ },
+ "cible": "q3",
+ "empreinte_prompt": "da60feb68e72ac06090f7bdb4cdce8d48fe048101ad1b025c30f55118acb0141",
+ "prompt": {
+  "systeme": "Fidèle = toute affirmation est dans les extraits. Ignore ce que tu sais.",
+  "message": "Question : Quelle dose d'azote pour le blé ?\n[ble-azote] L'azote du blé est apporté en trois fois, de la fin de l'hiver à la montaison, pour 150 à 200 kg par hectare au total.\n[ble-septo] La septoriose du blé est due à un champignon. On la traite au printemps si les pluies sont fréquentes.\n[ble-semis] Le blé tendre se sème en octobre, à 2 ou 3 cm de profondeur.\nRéponse : De 100 à 150 kg par hectare, en trois apports [ble-azote].",
+  "schema": {
+   "type": "object",
+   "title": "Verdict",
+   "properties": {
+    "hors_extraits": {
+     "type": "array",
+     "title": "Hors Extraits",
+     "items": {
+      "type": "string"
+     }
+    },
+    "fidele": {
+     "type": "boolean",
+     "title": "Fidele"
+    }
+   },
+   "additionalProperties": false,
+   "required": [
+    "hors_extraits",
+    "fidele"
+   ]
+  }
+ },
+ "reponse": {
+  "hors_extraits": [
+   "De 100 à 150 kg par hectare (l'extrait [ble-azote] indique 150 à 200 kg par hectare au total)"
+  ],
+  "fidele": false
+ }
+}

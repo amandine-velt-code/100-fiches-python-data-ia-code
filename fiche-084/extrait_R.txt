@@ -1,0 +1,11 @@
+       id      cage    groupe      sexe  poids_j0 
+        0         0         0         0         0 
+poids_j28 
+        3 
+        
+         F M
+  temoin 8 4
+  traite 4 8
+
+temoin traite 
+     3      3 

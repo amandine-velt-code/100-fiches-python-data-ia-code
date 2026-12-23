@@ -1,0 +1,11 @@
+Moyenne : 40.5 cm
+Traceback (most recent call last):
+  File "moyenne.py", line 11, in <module>
+    print(rapport([]))  # liste vide : len = 0
+          ~~~~~~~^^^^
+  File "moyenne.py", line 6, in rapport
+    m = moyenne(mesures)
+  File "moyenne.py", line 2, in moyenne
+    return sum(valeurs) / len(valeurs)
+           ~~~~~~~~~~~~~^~~~~~~~~~~~~~
+ZeroDivisionError: division by zero

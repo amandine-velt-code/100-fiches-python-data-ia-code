@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-22T15:55:36+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "bc99b52d-414f-4e9d-a165-30fee244620c",
+ "cout_usd": 0.019292,
+ "duree_ms": 3360,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1628,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 313
+ },
+ "cible": "q11-rrf",
+ "empreinte_prompt": "8e312ebdbccd616ae76227e4fe3e5033643b4597d9a765db56e7e384f68579eb",
+ "prompt": {
+  "systeme": "Classe les extraits du plus utile au moins utile pour répondre à la question. Ne réponds pas à la question. Rends chaque identifiant une fois.",
+  "message": "Question : Comment réduire les tissus végétaux en poudre ?\n[p29] Les pipettes sont vérifiées tous les six mois par pesée d'eau.\n[p24] Centrifuger la culture 10 min à 4 000 g pour récupérer les cellules.\n[p10] Conserver les extraits à −20 °C et préparer des aliquotes pour éviter les congélations répétées.\n[p30] Un congélateur à −80 °C garde les souches bactériennes en glycérol à 15 % pendant des années.\n[p21] Les bactéries poussent une nuit à 37 °C sur milieu LB gélosé avec 100 µg/mL d'ampicilline.\n[p05] Sécher le culot 10 min, puis le reprendre dans 50 µL de tampon TE.\n[p28] La hotte à flux laminaire se nettoie à l'éthanol à 70 % avant et après usage.\n[p07] L'EDTA fixe le magnésium : privées de cet ion, les nucléases ne dégradent plus l'ADN.\n[p25] Le kit de miniprep lyse les bactéries par la soude et le SDS, puis purifie le plasmide sur colonne.\n[p08] Mesurer l'absorbance à 260 et 280 nm ; un rapport A260/A280 compris entre 1,8 et 2,0 indique un ADN pur.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "ordre": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "p29",
+       "p24",
+       "p10",
+       "p30",
+       "p21",
+       "p05",
+       "p28",
+       "p07",
+       "p25",
+       "p08"
+      ]
+     }
+    }
+   },
+   "required": [
+    "ordre"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "reponse": {
+  "ordre": [
+   "p05",
+   "p07",
+   "p10",
+   "p08",
+   "p24",
+   "p25",
+   "p21",
+   "p30",
+   "p28",
+   "p29"
+  ]
+ }
+}

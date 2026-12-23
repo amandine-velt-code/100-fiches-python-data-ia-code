@@ -1,0 +1,5 @@
+'abc' : could not convert string to float: 'abc'
+'-3' : hauteur négative : -3.0
+[42.5, 38.0]
+Code inconnu : P09
+Fin du contrôle

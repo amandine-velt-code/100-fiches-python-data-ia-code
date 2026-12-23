@@ -1,0 +1,4 @@
+$ python nettoyage.py
+20:42:27 INFO lecture de 3 valeurs
+20:42:27 WARNING valeur ignorée : 'NA'
+20:42:27 INFO 2 valeurs valides

@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22T14:33:43+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "6f487408-2c57-4e0f-8e71-75f9b764ead6",
+ "cout_usd": 0.0317842,
+ "jetons": {
+  "entree": 2640,
+  "sortie": 1431
+ },
+ "cible": "E03",
+ "empreinte_prompt": "e6d5b52eb0362ce93c6be7b874f94ee4b61902ff326e00315881e7f03d382286",
+ "reponse": {
+  "segments": [
+   {
+    "id": "E03-1",
+    "code": "CONSTAT",
+    "extrait": "Les vendanges on les a avancées d'un mois en trente ans",
+    "justification": "Le segment décrit des changements observés : vendanges avancées d'un mois et hausse des degrés d'alcool (de 12 à 15°)."
+   },
+   {
+    "id": "E03-2",
+    "code": "CONSTAT",
+    "extrait": "Des millésimes réguliers, des raisins mûrs tous les ans, ça se vend bien.",
+    "justification": "Le segment décrit surtout des effets observés du réchauffement : millésimes réguliers, raisins mûrs, fin des années de pourriture. Les ventes ne sont évoquées qu'en passant (ECONOMIE secondaire). Ce n'est pas un DOUTE : la personne ne nie ni l'origine ni la gravité du réchauffement, elle dit qu'il l'a arrangée « pour l'instant ». Cas limite à vérifier à deux codeurs."
+   },
+   {
+    "id": "E03-3",
+    "code": "ADAPTATION",
+    "extrait": "J'ai planté deux hectares de cépages plus tardifs, du mourvèdre",
+    "justification": "Le segment décrit des pratiques nouvelles : cépages plus tardifs, plus de feuilles pour l'ombre, enherbement un rang sur deux."
+   },
+   {
+    "id": "E03-4",
+    "code": "INSTITUTIONS",
+    "extrait": "il faut des années pour qu'ils rentrent dans le cahier des charges",
+    "justification": "Le thème dominant est la contrainte de l'appellation : cahier des charges, essais, commissions, lenteur pour autoriser de nouveaux cépages."
+   },
+   {
+    "id": "E03-5",
+    "code": "VECU",
+    "extrait": "je me suis assis dans la voiture et j'ai pleuré",
+    "justification": "La grêle n'est que le déclencheur. Le segment porte surtout sur l'émotion ressentie et sur le silence entre vignerons."
+   },
+   {
+    "id": "E03-6",
+    "code": "AVENIR",
+    "extrait": "Mon neveu il est intéressé, on verra, je lui laisserai pas une exploitation en mauvais état",
+    "justification": "Le segment se projette dans vingt ans (autres cultures possibles) et parle d'une transmission possible au neveu."
+   }
+  ]
+ }
+}

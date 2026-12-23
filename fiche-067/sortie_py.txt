@@ -1,0 +1,3 @@
+A : exact 8%  contient 83%
+B : exact 75%  contient 75%
+A - B : +0.08  IC 95 % [-0.25 ; +0.42]

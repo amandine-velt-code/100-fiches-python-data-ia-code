@@ -1,0 +1,14 @@
+tour 0 : decrire({})
+   -> 1670 échantillons ; équipes : Génomique,
+      Microbio, Neuro, Plantes
+tour 1 : taux_echec({'equipe': 'Plantes'})
+   -> 8.9 % (417 échantillons)
+tour 1 : taux_echec({'equipe': 'toutes'})
+   -> 4.0 % (1670 échantillons)
+Plantes a 8,9 % d'échecs sur 417 échantillons, plus
+du double des 4,0 % de l'ensemble (1670
+échantillons). C'est nettement au-dessus de la
+moyenne, mais je ne connais pas de seuil officiel
+pour dire si c'est « trop ».
+tokens : 4150 en entrée (dont 2567 relus du cache),
+291 en sortie ; 3 requêtes ; coût estimé 0,019 USD

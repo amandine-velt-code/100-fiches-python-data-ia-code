@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-22T15:37:28+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "baadefe9-f613-4767-b9ba-518651f08a8f",
+ "numero": 4,
+ "role": "rediger",
+ "cout_usd": 0.005403999999999999,
+ "duree_api_ms": 1000,
+ "duree_claude_p_s": 2.2,
+ "jetons": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 587,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 35
+ },
+ "empreinte_prompt": "9d583be0f8b24e7550744feecbb66238b721bb068022155225c406c2565b7679",
+ "prompt": {
+  "systeme": "Rédige un message d'une phrase.",
+  "message": "{\"run\": \"R121\", \"cause\": \"inconnue\", \"echantillons\": 7}",
+  "schema": null
+ },
+ "reponse": "Le run R121 a échoué pour une cause encore inconnue, affectant 7 échantillons.",
+ "erreur": null
+}

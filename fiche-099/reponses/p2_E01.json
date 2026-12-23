@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22T14:33:19+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "30bf28bc-a466-425f-95bf-b35baabe15b8",
+ "cout_usd": 0.0260344,
+ "jetons": {
+  "entree": 2691,
+  "sortie": 1143
+ },
+ "cible": "E01",
+ "empreinte_prompt": "df3d25f4ba0a08ab1841e8c6e8ac72b79e769e0b6b37a3a10e4a62204eeb9ece",
+ "reponse": {
+  "segments": [
+   {
+    "id": "E01-1",
+    "code": "CONSTAT",
+    "extrait": "là ça fait quatre ans qu'on a quasiment rien entre mai et août",
+    "justification": "Le segment décrit des changements observés : des étés plus secs, la disparition des orages de juin et des moissons quinze jours plus tôt."
+   },
+   {
+    "id": "E01-2",
+    "code": "ADAPTATION",
+    "extrait": "Le maïs j'en fais moins, j'ai remis du sorgho, ça boit moins.",
+    "justification": "Le segment porte surtout sur les pratiques modifiées : moins de maïs, retour du sorgho et semis du blé plus tardifs. Les pucerons ne servent qu'à justifier ce changement."
+   },
+   {
+    "id": "E01-3",
+    "code": "INSTITUTIONS",
+    "extrait": "la préfecture qui coupe en juillet, le tour d'eau, et le projet de réserve",
+    "justification": "L'irrigation est abordée surtout sous l'angle réglementaire : arrêtés, coupures par la préfecture, tour d'eau et projet de réserve bloqué au tribunal."
+   },
+   {
+    "id": "E01-4",
+    "code": "ECONOMIE",
+    "extrait": "les charges elles ont doublé, l'engrais, le gasoil, et le prix du blé il fait le yoyo",
+    "justification": "Le segment parle des charges, de la variation des prix, de la trésorerie et du coût de l'assurance récolte."
+   },
+   {
+    "id": "E01-5",
+    "code": "VECU",
+    "extrait": "Moi je dors moins bien, je vais pas vous mentir.",
+    "justification": "Le segment exprime l'inquiétude, les troubles du sommeil, l'impuissance face au temps et le regard de l'épouse."
+   },
+   {
+    "id": "E01-6",
+    "code": "AVENIR",
+    "extrait": "Mon fils il veut reprendre, il fait un BTS.",
+    "justification": "Le segment porte sur la reprise par le fils, sur une autre façon de conduire l'exploitation et sur l'incertitude pour l'avenir. Il ne met pas en doute le changement climatique, ce n'est donc pas un DOUTE."
+   }
+  ]
+ }
+}

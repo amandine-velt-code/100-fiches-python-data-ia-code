@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-22T16:25:26+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "2d70c5bf-1da7-455d-ba5e-e9a03b7246a3",
+ "duree_ms": 14939,
+ "cout_usd": 0.0335936,
+ "jetons": {
+  "entree": 1630,
+  "sortie": 1663
+ },
+ "cible": "q3",
+ "essai": 3,
+ "empreinte_prompt": "1990c7d328811b86f71823bd479ebf2c577e684ebb35ea9c64503f0fddfe1d57",
+ "prompt": {
+  "systeme": "Tu es statisticien et tu conseilles une chercheuse en biologie. Tu n'as aucun outil : fais les calculs toi-même. Les données sont fictives, pour un exemple pédagogique. Réponds uniquement selon le schéma JSON ; justification en une ou deux phrases.",
+  "message": "Concentration d'un marqueur sanguin (pg/mL), une valeur par souris, 12 souris témoins et 12 souris traitées, indépendantes (données fictives).\nTémoin : 38,8 ; 22,6 ; 96,7 ; 43,3 ; 20,9 ; 11,2 ; 11,3 ; 25,4 ; 5,2 ; 21,7 ; 8,0 ; 10,9\nTraité : 25,0 ; 71,8 ; 45,6 ; 111,8 ; 63,5 ; 19,4 ; 40,9 ; 19,5 ; 165,2 ; 17,6 ; 47,2 ; 15,6\nCompare les deux groupes avec un test de Mann-Whitney (Wilcoxon-Mann-Whitney). Donne la p-valeur bilatérale exacte de ce test et ta conclusion au seuil de 5 %."
+ },
+ "reponse": {
+  "test": "Mann-Whitney",
+  "p_valeur": 0.052,
+  "conclusion": "pas de différence significative",
+  "confiance": 75,
+  "justification": "Les 24 valeurs sont toutes différentes. La somme des rangs du groupe témoin vaut W = 116, d'où U = 38 (valeur attendue sous l'hypothèse nulle : 72). Pour n1 = n2 = 12, la valeur critique bilatérale à 5 % est U = 37 : U = 38 se situe donc juste au-dessus du seuil de rejet. La p-valeur exacte, estimée à la main par une approximation normale avec correction d'Edgeworth plutôt que par énumération complète, vaut environ 0,052 (environ 0,053 par l'approximation normale avec correction de continuité). Elle est légèrement supérieure à 0,05 : on ne conclut pas à une différence significative au seuil de 5 %. C'est un résultat limite, et la troisième décimale reste à confirmer avec un logiciel (par exemple wilcox.test(..., exact = TRUE) dans R)."
+ }
+}

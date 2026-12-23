@@ -1,0 +1,17 @@
+{
+  "version": "grille v1, fixée le 22/12/2026 avant tout appel au modèle",
+  "codes": {
+    "CONSTAT": "Changements du climat ou du milieu observés par la personne (sécheresse, gel, chaleur, pluies, dates des récoltes, ravageurs).",
+    "ADAPTATION": "Pratiques changées ou essayées pour y faire face (cultures, variétés, eau, calendrier, troupeau, bâtiments, diversification).",
+    "ECONOMIE": "Revenus, prix, coûts, emprunts, assurance, débouchés, ventes.",
+    "INSTITUTIONS": "Politiques publiques, réglementation, administrations, aides publiques, organismes agricoles (chambre d'agriculture, coopérative, MSA, appellation).",
+    "VECU": "Émotions, fatigue, santé, isolement, sentiment d'injustice, regard des autres.",
+    "AVENIR": "Transmission, reprise, projets, maintien ou arrêt de l'exploitation.",
+    "DOUTE": "Mise en doute de l'origine humaine ou de la gravité du changement climatique."
+  },
+  "regles": [
+    "Un seul code par segment : le thème dominant, c'est-à-dire le plus développé dans le segment.",
+    "DOUTE prime sur tous les autres codes dès que le segment exprime ce doute, même brièvement.",
+    "L'extrait est une citation exacte du segment : 5 à 20 mots consécutifs, copiés sans rien corriger (hésitations, fautes, ponctuation et apostrophes compris)."
+  ]
+}

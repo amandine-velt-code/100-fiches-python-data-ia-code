@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22T14:32:56+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "e9cd0766-c566-42e7-aa31-762c2de2612e",
+ "cout_usd": 0.044015200000000004,
+ "jetons": {
+  "entree": 2609,
+  "sortie": 1663
+ },
+ "cible": "E11",
+ "empreinte_prompt": "982169be9a45af2b6d1c25d5b51d9b59381444021668b3c7995b002095f71084",
+ "reponse": {
+  "segments": [
+   {
+    "id": "E11-1",
+    "code": "INSTITUTIONS",
+    "extrait": "On a fait un recours avec d'autres maraîchers, on a obtenu une dérogation fin août, trop tard.",
+    "justification": "Le segment porte surtout sur l'arrêté sécheresse (réglementation), le recours et la dérogation. La sécheresse n'en est que le contexte."
+   },
+   {
+    "id": "E11-2",
+    "code": "CONSTAT",
+    "extrait": "Et la rivière à côté, elle était à sec en août, sur des kilomètres",
+    "justification": "Il décrit des changements qu'il a vus dans son milieu : la nappe baisse, la rivière est à sec et des poissons sont morts."
+   },
+   {
+    "id": "E11-3",
+    "code": "ADAPTATION",
+    "extrait": "J'ai fait creuser une mare pour stocker l'eau de pluie de l'hiver",
+    "justification": "Il présente des pratiques nouvelles : stockage de l'eau, cultures moins gourmandes en eau et calendrier décalé."
+   },
+   {
+    "id": "E11-4",
+    "code": "VECU",
+    "extrait": "Il y a un sentiment d'injustice, et ça, ça use plus que le boulot.",
+    "justification": "La colère, le sentiment d'injustice et l'usure morale dominent le segment."
+   },
+   {
+    "id": "E11-5",
+    "code": "ECONOMIE",
+    "extrait": "Une saison ratée et je peux pas rembourser.",
+    "justification": "Il parle d'emprunts, de difficultés à rembourser et d'une renégociation bancaire qui coûte plus cher."
+   },
+   {
+    "id": "E11-6",
+    "code": "AVENIR",
+    "extrait": "Si je devais recommencer je m'installerais peut-être ailleurs, plus au nord, là où il y a de l'eau.",
+    "justification": "Il réfléchit à l'avenir de l'exploitation : il envisage de partir mais choisit de rester."
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+'data.frame':	24 obs. of  6 variables:
+ $ id       : chr  "S01" "S02" "S03" "S04" ...
+ $ cage     : chr  "C1" "C1" "C1" "C1" ...
+ $ groupe   : chr  "temoin" "temoin" "temoin" "temoin" ...
+ $ sexe     : chr  "F" "F" "F" "F" ...
+ $ poids_j0 : num  20 23.1 21.4 21.9 22.4 24.7 24 22.4 18.1 20.5 ...
+ $ poids_j28: num  24.2 27.9 26.6 27.5 26.5 28.1 NA 27.4 20.9 23.7 ...
+       id      cage    groupe      sexe  poids_j0 
+        0         0         0         0         0 
+poids_j28 
+        3 
+        
+         F M
+  temoin 8 4
+  traite 4 8
+
+temoin traite 
+     3      3 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  20.90   25.40   26.80   26.56   28.10   29.30 
+    NAs 
+      3 

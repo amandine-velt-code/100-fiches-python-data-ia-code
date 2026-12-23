@@ -1,0 +1,8 @@
+référence     0.500 ± 0.000
+logistique    0.968 ± 0.023
+k voisins     0.951 ± 0.023
+SVM (RBF)     0.973 ± 0.020
+naïf bayésien 0.928 ± 0.029
+arbre         0.919 ± 0.029
+forêt         0.949 ± 0.015
+boosting      0.962 ± 0.017

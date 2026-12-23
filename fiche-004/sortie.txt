@@ -1,0 +1,4 @@
+pd.read_excel existe : True
+pd.read_xlsx existe : False
+« le rendement moyen a augmenté de 8 % » : True
+« le rendement moyen a augmenté de 12 % » : False

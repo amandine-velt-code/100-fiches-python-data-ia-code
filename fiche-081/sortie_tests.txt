@@ -1,0 +1,5 @@
+test_agent.py::test_bons_arguments PASSED
+test_agent.py::test_erreur_rattrapee PASSED
+test_agent.py::test_arret_a_max_iterations PASSED
+test_agent.py::test_action_non_autorisee PASSED
+4 passed

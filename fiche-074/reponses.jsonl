@@ -1,0 +1,12 @@
+{"id": "q1", "reponse": "À 2 ou 3 cm de profondeur, en octobre [ble-semis].", "humain": true}
+{"id": "q2", "reponse": "Au printemps, si les pluies sont fréquentes [ble-septo].", "humain": true}
+{"id": "q3", "reponse": "De 100 à 150 kg par hectare, en trois apports [ble-azote].", "humain": false}
+{"id": "q4", "reponse": "La septoriose du blé [ble-septo] et le mildiou de la vigne [vigne-mildiou].", "humain": true}
+{"id": "q5", "reponse": "Pendant le repos hivernal, entre décembre et mars [vigne-taille].", "humain": true}
+{"id": "q6", "reponse": "En dS/m [sol-ce].", "humain": true}
+{"id": "q7", "reponse": "Un sol humide se tasse ; tassé, il retient mal l'eau et gêne les racines [sol-tasse].", "humain": true}
+{"id": "q8", "reponse": "Environ 30 mm par semaine en juillet, le double en cas de canicule [mais-eau].", "humain": false}
+{"id": "q9", "reponse": "En juillet de l'année qui suit le semis [ble-semis].", "humain": true}
+{"id": "q10", "reponse": "Je ne sais pas : les extraits ne parlent pas d'acidité.", "humain": null}
+{"id": "q11", "reponse": "Je ne sais pas : aucun extrait ne donne de prix.", "humain": null}
+{"id": "q12", "reponse": "Le tournesol se sème en avril [colza].", "humain": false}

@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-22T14:30:09+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "ad731b3c-ac59-404e-9f1e-193f99ffe64d",
+ "cout_usd": 0.15014,
+ "jetons": {
+  "entree": 10281,
+  "sortie": 3395
+ },
+ "cible": "grille",
+ "empreinte_prompt": "686d828653c660ef48504702109fbd04e531cc42786e5944c4c0bd0cfb8cdebf",
+ "reponse": {
+  "codes": [
+   {
+    "code": "CONSTATS_CLIMATIQUES",
+    "definition": "Changements du climat et de leurs effets que l'agriculteur observe lui-même sur ses cultures, ses bêtes et les ressources en eau : sécheresses, précocité, gel, grêle, canicules.",
+    "nb_segments": 12,
+    "extrait": "les moissons, on les fait quinze jours plus tôt qu'à l'époque de mon père",
+    "segment": "E01-1"
+   },
+   {
+    "code": "ADAPTATIONS_PRATIQUES",
+    "definition": "Changements techniques, agronomiques ou d'organisation mis en œuvre pour faire face au climat, seul ou en groupe.",
+    "nb_segments": 13,
+    "extrait": "Le maïs j'en fais moins, j'ai remis du sorgho, ça boit moins.",
+    "segment": "E01-2"
+   },
+   {
+    "code": "FRAGILITE_ECONOMIQUE",
+    "definition": "Pression sur le revenu : hausse des charges, prix instables, endettement, assurance, débouchés, dans lesquels les aléas climatiques s'ajoutent aux difficultés du marché.",
+    "nb_segments": 11,
+    "extrait": "Une mauvaise année ça va, deux d'affilée c'est la trésorerie qui saute.",
+    "segment": "E01-4"
+   },
+   {
+    "code": "RAPPORT_INSTITUTIONS",
+    "definition": "Rapport aux règles et à l'administration (restrictions d'eau, cahiers des charges, normes, aides, dispositifs publics), souvent jugées lentes, injustes ou décalées par rapport au terrain.",
+    "nb_segments": 11,
+    "extrait": "L'administration elle a un temps de retard sur la météo, toujours.",
+    "segment": "E02-5"
+   },
+   {
+    "code": "EPREUVE_INTIME",
+    "definition": "Ce que les agriculteurs vivent sur le plan émotionnel et physique : angoisse, deuil, épuisement, colère, isolement, sentiment d'injustice ou regard des autres.",
+    "nb_segments": 10,
+    "extrait": "le matin vous voyez les fleurs noires. C'est un deuil, je trouve pas d'autre mot.",
+    "segment": "E05-6"
+   },
+   {
+    "code": "AVENIR_TRANSMISSION",
+    "definition": "Incertitude sur la continuité de l'exploitation et du métier : reprise par les enfants, abandon, retraite, devenir des terres.",
+    "nb_segments": 10,
+    "extrait": "Je sais pas si dans vingt ans on fera encore du blé ici",
+    "segment": "E01-6"
+   },
+   {
+    "code": "RELATIVISATION",
+    "definition": "Prise de distance avec le discours sur le changement climatique : doute sur son origine humaine, méfiance envers les experts, rappel des cycles passés ou mise en avant de bénéfices.",
+    "nb_segments": 5,
+    "extrait": "Moi je crois à ce que je vois dans mes prés, le reste, les modèles, j'attends.",
+    "segment": "E06-3"
+   }
+  ]
+ }
+}

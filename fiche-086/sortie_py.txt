@@ -1,0 +1,12 @@
+q1 test   t/log 10/10 [0.72-1.00] dist 1 paires 1.00
+q1 concl. sig. 10/10 [0.72-1.00] dist 1 paires 1.00
+q1 p      0.0004 à 0.0004 (1 val.)
+q2 test   t/log 10/10 [0.72-1.00] dist 1 paires 1.00
+q2 concl. sig. 10/10 [0.72-1.00] dist 1 paires 1.00
+q2 p      0.0300 à 0.0300 (1 val.)
+q3 test   MW 10/10 [0.72-1.00] dist 1 paires 1.00
+q3 concl. non sig. 10/10 [0.72-1.00] dist 1 paires 1.00
+q3 p      0.0519 à 0.0540 (4 val.)
+r  test   t/log 9/10 [0.60-0.98] dist 2 paires 0.80
+r  concl. sig. 10/10 [0.72-1.00] dist 1 paires 1.00
+r  p      0.0004 à 0.0035 (2 val.)

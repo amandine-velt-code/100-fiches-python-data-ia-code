@@ -1,0 +1,19 @@
+[project]
+name = "essai-ble"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=9"]
+
+[tool.pytest]
+testpaths = ["tests"]
+strict = true
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["analyse"]

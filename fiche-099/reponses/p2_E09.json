@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22T14:34:56+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "daeca392-8050-439b-8c32-7305a71fe143",
+ "cout_usd": 0.028426200000000002,
+ "jetons": {
+  "entree": 2650,
+  "sortie": 1263
+ },
+ "cible": "E09",
+ "empreinte_prompt": "e5910c45569e9dd3625d271532b9b3d9ddf81dd1bb3637ec406112169ff8032d",
+ "reponse": {
+  "segments": [
+   {
+    "id": "E09-1",
+    "code": "AVENIR",
+    "extrait": "Moi je veux faire évoluer le domaine pour qu'il soit encore viable quand mes enfants auront mon âge.",
+    "justification": "Le segment parle surtout de la reprise du domaine familial et de sa viabilité pour la génération suivante. C'est donc la transmission et le maintien de l'exploitation qui dominent."
+   },
+   {
+    "id": "E09-2",
+    "code": "ADAPTATION",
+    "extrait": "On a commencé à vendanger la nuit, pour garder la fraîcheur des raisins.",
+    "justification": "La personne décrit plusieurs pratiques nouvelles : vendanges de nuit, cépages résistants au mildiou et agroforesterie. La remarque sur le père reste secondaire."
+   },
+   {
+    "id": "E09-3",
+    "code": "CONSTAT",
+    "extrait": "Les orages de grêle sont plus violents, et les étés plus longs.",
+    "justification": "Le segment décrit surtout des changements observés : grêle plus violente, étés plus longs, ceps qui meurent sur les coteaux. L'inquiétude citée en ouverture reste secondaire."
+   },
+   {
+    "id": "E09-4",
+    "code": "INSTITUTIONS",
+    "extrait": "Pour l'irrigation de la vigne, c'est interdit chez nous sauf dérogation",
+    "justification": "Le segment porte sur la réglementation : interdiction d'irriguer sauf dérogation et lenteur des règles sur les cépages."
+   },
+   {
+    "id": "E09-5",
+    "code": "ECONOMIE",
+    "extrait": "Les exportations ont baissé, les gens boivent moins de vin",
+    "justification": "Il est question de débouchés en baisse, de coûts en hausse (bouteilles, énergie) et de ventes réduites : la personne se dit « prise en tenaille » économiquement."
+   },
+   {
+    "id": "E09-6",
+    "code": "VECU",
+    "extrait": "on me regarde comme si c'était ma faute, comme si mon père aurait fait mieux.",
+    "justification": "Le segment exprime le regard des autres, un sentiment d'injustice lié au fait d'être une femme jeune, et l'épuisement qui en découle."
+   }
+  ]
+ }
+}

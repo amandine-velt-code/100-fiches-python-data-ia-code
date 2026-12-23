@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-22T14:30:34+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "0d746954-a641-403e-b062-65af0da8320b",
+ "cout_usd": 0.0636438,
+ "jetons": {
+  "entree": 10281,
+  "sortie": 3079
+ },
+ "cible": "grille",
+ "empreinte_prompt": "686d828653c660ef48504702109fbd04e531cc42786e5944c4c0bd0cfb8cdebf",
+ "reponse": {
+  "codes": [
+   {
+    "code": "CONSTATS_CLIMATIQUES",
+    "definition": "Description des changements observés sur l'exploitation : sécheresse, chaleur, saisons décalées, événements extrêmes, ressource en eau.",
+    "nb_segments": 12,
+    "extrait": "là ça fait quatre ans qu'on a quasiment rien entre mai et août",
+    "segment": "E01-1"
+   },
+   {
+    "code": "ADAPTATIONS_TECHNIQUES",
+    "definition": "Changements de pratiques, de cultures, de races ou d'équipements mis en place pour faire face au climat.",
+    "nb_segments": 12,
+    "extrait": "Le maïs j'en fais moins, j'ai remis du sorgho, ça boit moins.",
+    "segment": "E01-2"
+   },
+   {
+    "code": "PRESSION_ECONOMIQUE",
+    "definition": "Fragilité du revenu liée aux charges, aux prix, aux débouchés, à l'endettement et aux pertes de récolte.",
+    "nb_segments": 11,
+    "extrait": "Une mauvaise année ça va, deux d'affilée c'est la trésorerie qui saute.",
+    "segment": "E01-4"
+   },
+   {
+    "code": "CONTRAINTES_REGLEMENTAIRES",
+    "definition": "Rapport critique aux normes, cahiers des charges, restrictions d'eau, assurances et lenteurs administratives.",
+    "nb_segments": 10,
+    "extrait": "L'administration elle a un temps de retard sur la météo, toujours.",
+    "segment": "E02-5"
+   },
+   {
+    "code": "SOUFFRANCE_EPUISEMENT",
+    "definition": "Expression du vécu émotionnel et physique : angoisse, deuil, colère, fatigue, charge mentale.",
+    "nb_segments": 9,
+    "extrait": "le matin vous voyez les fleurs noires. C'est un deuil, je trouve pas d'autre mot",
+    "segment": "E05-6"
+   },
+   {
+    "code": "AVENIR_TRANSMISSION",
+    "definition": "Incertitude sur la pérennité de l'exploitation, la reprise par les enfants ou la poursuite du métier.",
+    "nb_segments": 10,
+    "extrait": "Je sais pas si dans vingt ans on fera encore du blé ici",
+    "segment": "E01-6"
+   },
+   {
+    "code": "RELATIVISATION_DOUTE",
+    "definition": "Mise à distance du changement climatique : doute sur l'origine humaine, idée de cycle naturel ou bénéfices perçus.",
+    "nb_segments": 5,
+    "extrait": "Mais que ce soit l'homme qui fasse tout ça, j'en suis pas certain.",
+    "segment": "E10-2"
+   },
+   {
+    "code": "LIENS_SOCIAUX",
+    "definition": "Rôle des collectifs, du soutien institutionnel et du regard des pairs dans l'expérience de la crise.",
+    "nb_segments": 3,
+    "extrait": "Sans le groupe je me serais jamais lancée, tout seul on prend pas ce risque-là.",
+    "segment": "E07-2"
+   }
+  ]
+ }
+}

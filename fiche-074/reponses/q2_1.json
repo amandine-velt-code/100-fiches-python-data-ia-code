@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-22T15:06:36+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "5116753d-a6e9-41ec-a0d5-44b654953253",
+ "cout_usd": 0.0080326,
+ "duree_ms": 1158,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 789,
+  "cache_read_input_tokens": 563,
+  "output_tokens": 80
+ },
+ "cible": "q2",
+ "empreinte_prompt": "91273d292d0b10e059b12b32bb9cbdd76f9dadc0705ffc757768265b858ab6a2",
+ "prompt": {
+  "systeme": "Fidèle = toute affirmation est dans les extraits. Ignore ce que tu sais.",
+  "message": "Question : Quand traiter la septoriose ?\n[ble-septo] La septoriose du blé est due à un champignon. On la traite au printemps si les pluies sont fréquentes.\n[ble-azote] L'azote du blé est apporté en trois fois, de la fin de l'hiver à la montaison, pour 150 à 200 kg par hectare au total.\n[vigne-mildiou] Le mildiou de la vigne progresse après la pluie. On surveille les feuilles dès le débourrement.\nRéponse : Au printemps, si les pluies sont fréquentes [ble-septo].",
+  "schema": {
+   "type": "object",
+   "title": "Verdict",
+   "properties": {
+    "hors_extraits": {
+     "type": "array",
+     "title": "Hors Extraits",
+     "items": {
+      "type": "string"
+     }
+    },
+    "fidele": {
+     "type": "boolean",
+     "title": "Fidele"
+    }
+   },
+   "additionalProperties": false,
+   "required": [
+    "hors_extraits",
+    "fidele"
+   ]
+  }
+ },
+ "reponse": {
+  "hors_extraits": [],
+  "fidele": true
+ }
+}

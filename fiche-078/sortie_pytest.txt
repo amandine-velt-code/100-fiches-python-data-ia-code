@@ -1,0 +1,2 @@
+test_serveur.py::test_serveur[memoire] PASSED
+test_serveur.py::test_serveur[stdio] PASSED

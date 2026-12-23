@@ -1,0 +1,10 @@
+{"id": "q1", "qui": "lea", "question": "Combien de jours de télétravail par semaine ?", "attendus": ["teletravail-2026"]}
+{"id": "q2", "qui": "lea", "question": "Jusqu'à combien un repas est-il remboursé ?", "attendus": ["frais"]}
+{"id": "q3", "qui": "lea", "question": "Comment me connecter depuis chez moi ?", "attendus": ["vpn"]}
+{"id": "q4", "qui": "lea", "question": "Comment libérer mon impression ?", "attendus": ["imprimantes"]}
+{"id": "q5", "qui": "lea", "question": "Combien de salariés sur le site de Lyon ?", "attendus": ["sites"]}
+{"id": "q6", "qui": "lea", "question": "Le site de Lyon va-t-il fermer ?", "attendus": ["codir-11"]}
+{"id": "q7", "qui": "lea", "question": "Quelle augmentation générale en 2026 ?", "attendus": ["nao-2026"]}
+{"id": "q8", "qui": "marc", "question": "Quelle augmentation générale en 2026 ?", "attendus": ["nao-2026"]}
+{"id": "q9", "qui": "marc", "question": "Combien de demandes de télétravail refusées ?", "attendus": ["bilan-teletravail"]}
+{"id": "q10", "qui": "lea", "question": "Quel est le prix du repas à la cantine ?", "attendus": []}

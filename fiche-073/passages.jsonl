@@ -1,0 +1,30 @@
+{"id": "p01", "texte": "Broyer 100 mg de feuilles congelées dans l'azote liquide."}
+{"id": "p02", "texte": "Ajouter 700 µL de tampon CTAB préchauffé et incuber 30 min à 65 °C."}
+{"id": "p03", "texte": "Ajouter 700 µL de chloroforme, mélanger par retournement, puis centrifuger 10 min à 12 000 g."}
+{"id": "p04", "texte": "Précipiter l'ADN avec un volume d'isopropanol froid, puis laver le culot à l'éthanol à 70 %."}
+{"id": "p05", "texte": "Sécher le culot 10 min, puis le reprendre dans 50 µL de tampon TE."}
+{"id": "p06", "texte": "Le tampon TE contient 10 mM de Tris-HCl et 1 mM d'EDTA, à pH 8,0."}
+{"id": "p07", "texte": "L'EDTA fixe le magnésium : privées de cet ion, les nucléases ne dégradent plus l'ADN."}
+{"id": "p08", "texte": "Mesurer l'absorbance à 260 et 280 nm ; un rapport A260/A280 compris entre 1,8 et 2,0 indique un ADN pur."}
+{"id": "p09", "texte": "Vérifier l'intégrité de l'ADN sur gel d'agarose à 1 % : une bande nette, sans traînée."}
+{"id": "p10", "texte": "Conserver les extraits à −20 °C et préparer des aliquotes pour éviter les congélations répétées."}
+{"id": "p11", "texte": "Le chloroforme est toxique par inhalation : le manipuler sous sorbonne, avec des gants en nitrile."}
+{"id": "p12", "texte": "Les déchets chlorés vont dans le bidon dédié, jamais à l'évier."}
+{"id": "p13", "texte": "Mélange de PCR pour 25 µL : 1,5 mM de MgCl2, 0,2 mM de chaque dNTP et 0,5 µM de chaque amorce."}
+{"id": "p14", "texte": "Ajouter la Taq polymérase en dernier, sur glace, à raison d'une unité par réaction."}
+{"id": "p15", "texte": "Programme du thermocycleur : 3 min à 95 °C, puis 35 cycles de 30 s à 95 °C, 30 s à 58 °C et 1 min à 72 °C."}
+{"id": "p16", "texte": "La température d'hybridation se règle environ 5 °C sous le Tm des amorces."}
+{"id": "p17", "texte": "Toujours inclure un témoin négatif sans ADN pour repérer une contamination."}
+{"id": "p18", "texte": "Couler un gel d'agarose à 1,5 % dans du tampon TAE et migrer 40 min à 100 V."}
+{"id": "p19", "texte": "Le bromure d'éthidium (BET) est mutagène : préférer un colorant moins toxique et jeter les gels dans le fût dédié."}
+{"id": "p20", "texte": "Charger 5 µL de marqueur de taille à côté des échantillons pour estimer la longueur des fragments."}
+{"id": "p21", "texte": "Les bactéries poussent une nuit à 37 °C sur milieu LB gélosé avec 100 µg/mL d'ampicilline."}
+{"id": "p22", "texte": "Stériliser milieux et verrerie à l'autoclave, 20 min à 121 °C."}
+{"id": "p23", "texte": "Suivre la croissance à 600 nm : on récolte la culture quand la DO600 atteint 0,6."}
+{"id": "p24", "texte": "Centrifuger la culture 10 min à 4 000 g pour récupérer les cellules."}
+{"id": "p25", "texte": "Le kit de miniprep lyse les bactéries par la soude et le SDS, puis purifie le plasmide sur colonne."}
+{"id": "p26", "texte": "Étiqueter chaque tube avec la date, le nom de l'échantillon et les initiales."}
+{"id": "p27", "texte": "Noter tout écart au protocole dans le cahier de laboratoire, le jour même."}
+{"id": "p28", "texte": "La hotte à flux laminaire se nettoie à l'éthanol à 70 % avant et après usage."}
+{"id": "p29", "texte": "Les pipettes sont vérifiées tous les six mois par pesée d'eau."}
+{"id": "p30", "texte": "Un congélateur à −80 °C garde les souches bactériennes en glycérol à 15 % pendant des années."}

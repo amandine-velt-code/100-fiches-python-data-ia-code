@@ -1,0 +1,14 @@
+{"id": "q1", "type": "exact", "question": "Quelle étape se fait à 12 000 g ?", "attendus": ["p03"]}
+{"id": "q2", "type": "exact", "question": "À quoi sert l'EDTA ?", "attendus": ["p07"]}
+{"id": "q3", "type": "exact", "question": "Quelle concentration de MgCl2 ?", "attendus": ["p13"]}
+{"id": "q4", "type": "exact", "question": "Que vérifie le rapport A260/A280 ?", "attendus": ["p08"]}
+{"id": "q5", "type": "exact", "question": "Que faut-il savoir sur le BET ?", "attendus": ["p19"]}
+{"id": "q6", "type": "reformulé", "question": "Comment se fait la stérilisation ?", "attendus": ["p22"]}
+{"id": "q7", "type": "reformulé", "question": "Sous quoi manipule-t-on un produit toxique ?", "attendus": ["p11"]}
+{"id": "q8", "type": "reformulé", "question": "Comment éviter de contaminer la PCR ?", "attendus": ["p17"]}
+{"id": "q9", "type": "reformulé", "question": "Comment s'effectue l'étiquetage des tubes ?", "attendus": ["p26"]}
+{"id": "q10", "type": "reformulé", "question": "Quelle durée de séchage pour le culot ?", "attendus": ["p05"]}
+{"id": "q11", "type": "synonyme", "question": "Comment réduire les tissus végétaux en poudre ?", "attendus": ["p01"]}
+{"id": "q12", "type": "synonyme", "question": "Quand ajoute-t-on l'enzyme d'amplification ?", "attendus": ["p14"]}
+{"id": "q13", "type": "synonyme", "question": "Comment savoir si l'extrait est propre ?", "attendus": ["p08"]}
+{"id": "q14", "type": "synonyme", "question": "Pourquoi l'ADN ne s'abîme-t-il pas dans le tampon de reprise ?", "attendus": ["p07"]}

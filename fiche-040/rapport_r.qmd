@@ -1,0 +1,40 @@
+---
+title: "Plateforme de séquençage"
+lang: fr
+format: html
+embed-resources: true
+echo: false  # code masqué
+params:
+  equipe: "toutes équipes"  # par défaut
+  mois: "2026-11"
+---
+
+```{r}
+equipe <- params$equipe  # -P equipe:Plantes
+mois <- params$mois
+```
+
+```{r}
+d <- read.csv("echantillons.csv",
+              fileEncoding = "UTF-8")
+if (equipe != "toutes équipes")
+  d <- d[d$equipe == equipe, ]
+v <- d[startsWith(d$rendu, mois), ]  # rendus
+j <- as.Date(v$rendu) - as.Date(v$recu)
+e <- mean(v$resultat == "échec")
+i <- c("reçus" = sum(startsWith(d$recu, mois)),
+       "délai médian (j)" = median(as.numeric(j)),
+       "échecs (%)" = round(100 * e, 1))
+fr <- function(x) format(x, decimal.mark = ",")
+h <- tools::sha256sum("echantillons.csv")
+h <- substr(h, 1, 12)  # empreinte courte
+```
+
+## Bilan `{r} mois`, `{r} equipe`
+
+`{r} i["reçus"]` reçus,
+délai médian
+`{r} fr(i["délai médian (j)"])` j,
+échecs `{r} fr(i["échecs (%)"])` %.
+
+Données : SHA-256 `{r} h`.

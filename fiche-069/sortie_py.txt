@@ -1,0 +1,7 @@
+Plasmopara viticola, un oomycète.
+        entrée :    40 tokens
+ mise en cache :     0 tokens
+relue en cache :  2600 tokens
+        sortie :    12 tokens
+coût estimé : 0.00092 $
+identifiant : req_local

@@ -1,0 +1,29 @@
+---
+title: "Chapitre 3 : le sel et la racine"
+format: html
+embed-resources: true
+echo: false
+---
+
+```{r}
+d <- read.csv("resultats/mesures.csv")
+d$traitement <- factor(d$traitement,
+                       c("temoin", "sel"))
+m <- lm(longueur_mm ~ traitement +
+          factor(campagne), data = d)
+ic <- confint(m)["traitementsel", ]
+ch <- data.frame(n = nrow(d), effet =
+  coef(m)[["traitementsel"]], bas = ic[[1]],
+  haut = ic[[2]])
+write.csv(signif(ch, 6), "resultats/chiffres.csv",
+          row.names = FALSE)  # pour le certificat
+fr <- function(x)  # 1 décimale, virgule, signe −
+  chartr(".-", ",−", sprintf("%.1f", x))
+```
+
+Sur `{r} ch$n` plantules de trois campagnes,
+l'effet du sel sur la longueur racinaire est de
+`{r} fr(ch$effet)` mm (IC à 95 % :
+`{r} fr(ch$bas)` à `{r} fr(ch$haut)`).
+
+![Moyennes par campagne.](resultats/figure1.png)

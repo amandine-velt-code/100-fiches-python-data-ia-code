@@ -1,0 +1,4 @@
+percentile  [1.32 ; 7.06]
+BCa         [1.23 ; 7.00]
+permutation p = 0.0124
+Welch       [1.03 ; 7.42]

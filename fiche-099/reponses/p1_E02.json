@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22T14:31:05+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "f1c69d77-57d3-49e5-ab87-b76a15c786c8",
+ "cout_usd": 0.0352632,
+ "jetons": {
+  "entree": 2610,
+  "sortie": 1225
+ },
+ "cible": "E02",
+ "empreinte_prompt": "cdffd4afba663657a380a6b95a6e6a99676748481ab21d8c8793679e26aadfb9",
+ "reponse": {
+  "segments": [
+   {
+    "id": "E02-1",
+    "code": "CONSTAT",
+    "extrait": "Les sources elles tarissent en août maintenant, ça on l'avait jamais vu",
+    "justification": "Le segment décrit seulement des changements observés : moins de neige, sources taries en août, herbe qui démarre plus tôt puis grille l'été."
+   },
+   {
+    "id": "E02-2",
+    "code": "ADAPTATION",
+    "extrait": "on fait plus de stocks, on fauche plus tôt, et on a acheté une tonne à eau",
+    "justification": "Le segment énumère des pratiques changées : plus de stocks, fauche plus tôt, tonne à eau, troupeau réduit pour être plus autonome en fourrage."
+   },
+   {
+    "id": "E02-3",
+    "code": "ECONOMIE",
+    "extrait": "c'est trois cents euros la tonne livrée certaines années, et là vous mangez votre marge",
+    "justification": "Le thème dominant est économique : prix du lait AOP, coût du foin acheté, marge réduite, résultat à peine à l'équilibre. L'AOP n'est citée que pour le prix du lait."
+   },
+   {
+    "id": "E02-4",
+    "code": "VECU",
+    "extrait": "C'est usant, voilà. Monter l'eau tous les deux jours en plein mois d'août",
+    "justification": "Le segment parle surtout du ressenti : usure, enfants qu'on ne voit pas, isolement après l'arrêt des voisins. La corvée d'eau sert de décor à cette fatigue."
+   },
+   {
+    "id": "E02-5",
+    "code": "INSTITUTIONS",
+    "extrait": "L'administration elle a un temps de retard sur la météo, toujours.",
+    "justification": "Le segment est centré sur le cahier des charges de l'AOP, la demande de dérogation, les délais et la critique de l'administration."
+   },
+   {
+    "id": "E02-6",
+    "code": "AVENIR",
+    "extrait": "Si personne reprend, la ferme partira à l'agrandissement d'un voisin ou elle partira en friche.",
+    "justification": "Le thème le plus développé est la reprise incertaine : enfants, agrandissement d'un voisin ou friche. La peur exprimée porte sur cette transmission, donc AVENIR prime sur VECU (cas à discuter en double codage)."
+   }
+  ]
+ }
+}

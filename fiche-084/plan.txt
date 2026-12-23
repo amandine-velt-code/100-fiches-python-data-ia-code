@@ -1,0 +1,13 @@
+PLAN D'ANALYSE · fixé le 18/12/2026, avant
+de comparer les groupes (commit n° a1b2c3d)
+Question   T réduit-il le gain de poids à J28 ?
+Critère    gain = poids_j28 - poids_j0, en g
+Unité      la cage : 3 cages par groupe
+Modèle     gain moyen par cage ~ groupe + sexe
+Seuil      0,05 bilatéral ; un seul critère
+           principal : pas de correction
+Exclusion  souris morte avant J28 : notée NA,
+           signalée dans l'article
+Manquants  -99 et NA écartés, comptés
+           et déclarés par groupe
+Ensuite    tout autre test = exploratoire

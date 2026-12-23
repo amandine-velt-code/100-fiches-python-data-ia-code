@@ -1,0 +1,9 @@
+diff --git a/gain.py b/gain.py
+index 78f55aa..7927432 100644
+--- a/gain.py
++++ b/gain.py
+@@ -5,2 +5,4 @@ import pandas as pd
+ def gain_moyen(df: pd.DataFrame) -> pd.Series:
++    # -99 = non mesuré (voir CLAUDE.md)
++    df = df.replace(-99, float("nan"))
+     gain = df["poids_j28"] - df["poids_j0"]

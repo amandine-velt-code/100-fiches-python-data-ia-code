@@ -1,0 +1,11 @@
+$ ruff check avant.py
+avant.py:1:1: I001 [*] Import block is un-sorted or
+    un-formatted
+avant.py:1:8: F401 [*] `os` imported but unused
+avant.py:5:27: B006 Do not use mutable data structures
+    for parameter defaults
+avant.py:14:33: F821 Undefined name `valeur`
+avant.py:15:5: E722 Do not use bare `except`
+Found 5 errors.
+[*] 2 fixable with `--fix` (1 unsafe fix available with
+    `--fix --unsafe-fixes`).

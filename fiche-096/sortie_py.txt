@@ -1,0 +1,7 @@
+n prévu par variante : 14751
+           size   sum    mean
+variante                     
+A         15119  1489  0.0985
+B         14958  1653  0.1105
+SRM : p = 0.35
+B - A et IC (points) : 1.20 0.51 1.89 ; p = 0.0007

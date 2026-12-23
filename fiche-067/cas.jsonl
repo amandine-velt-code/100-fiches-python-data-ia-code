@@ -1,0 +1,12 @@
+{"question": "Quel organisme cause le mildiou de la vigne ?", "reference": "Plasmopara viticola", "A": "Le mildiou de la vigne est causé par Plasmopara viticola.", "B": "Plasmopara viticola."}
+{"question": "Unité de la conductivité électrique d'un sol ?", "reference": "dS/m", "A": "On l'exprime en mS/cm.", "B": "dS/m"}
+{"question": "Nom latin du blé tendre ?", "reference": "Triticum aestivum", "A": "Triticum durum", "B": "Triticum aestivum"}
+{"question": "Pays premier producteur de blé dans l'UE ?", "reference": "France", "A": "La France.", "B": "France"}
+{"question": "Que mesure le NDVI ?", "reference": "la vigueur de la végétation", "A": "Il mesure la vigueur de la végétation par télédétection.", "B": "la vigueur de la végétation"}
+{"question": "Quel élément la fixation symbiotique apporte-t-elle ?", "reference": "azote", "A": "L'azote.", "B": "Le phosphore."}
+{"question": "Stade du blé où l'épi sort de la gaine ?", "reference": "épiaison", "A": "C'est l'épiaison.", "B": "épiaison"}
+{"question": "Insecte vecteur de la flavescence dorée ?", "reference": "Scaphoideus titanus", "A": "La cicadelle Scaphoideus titanus.", "B": "Scaphoideus titanus"}
+{"question": "Que signifie ETP ?", "reference": "évapotranspiration potentielle", "A": "Évapotranspiration potentielle.", "B": "évaporation totale du profil"}
+{"question": "Culture associée au rhizobium ?", "reference": "légumineuses", "A": "Les légumineuses, comme le pois.", "B": "légumineuses"}
+{"question": "pH d'un sol neutre ?", "reference": "7", "A": "Environ 7.", "B": "7"}
+{"question": "Maladie due à Phytophthora infestans sur pomme de terre ?", "reference": "mildiou", "A": "Le mildiou de la pomme de terre.", "B": "la tavelure"}

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": ["Bash(python -m pytest *)"],
+    "ask": ["Bash(git push *)",
+            "Bash(pip install *)"],
+    "deny": ["Read(.env)",
+             "Read(/donnees/reelles/**)",
+             "Edit(/tests/**)"]
+  },
+  "hooks": {"Stop": [{"hooks": [{
+    "type": "command",
+    "command": "python -m pytest -q 1>&2 || exit 2"
+  }]}]}
+}

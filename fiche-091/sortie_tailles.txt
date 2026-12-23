@@ -1,0 +1,5 @@
+python:3.15.3-slim (base)       138,7 Mo
+pip install (pandas, numpy)     171,5 Mo
+code, utilisateur, dossiers       0,1 Mo
+image décompressée (total)      310,2 Mo
+archive docker save              91,6 Mo

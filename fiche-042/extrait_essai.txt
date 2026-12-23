@@ -1,0 +1,4 @@
+traitement,hauteur_cm,fleurie
+temoin,44.3,non
+temoin,41.0,oui
+…

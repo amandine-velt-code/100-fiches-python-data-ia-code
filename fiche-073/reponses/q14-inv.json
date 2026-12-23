@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-22T15:55:58+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "5941ea37-1923-4cae-b729-d8e35d3f6cea",
+ "cout_usd": 0.014852,
+ "duree_ms": 1238,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1623,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 93
+ },
+ "cible": "q14-inv",
+ "empreinte_prompt": "8f0fff9117551eeb674a20313f46505a33e7c9090733fa316c101f0f7c7aa276",
+ "prompt": {
+  "systeme": "Classe les extraits du plus utile au moins utile pour répondre à la question. Ne réponds pas à la question. Rends chaque identifiant une fois.",
+  "message": "Question : Pourquoi l'ADN ne s'abîme-t-il pas dans le tampon de reprise ?\n[p27] Noter tout écart au protocole dans le cahier de laboratoire, le jour même.\n[p01] Broyer 100 mg de feuilles congelées dans l'azote liquide.\n[p04] Précipiter l'ADN avec un volume d'isopropanol froid, puis laver le culot à l'éthanol à 70 %.\n[p17] Toujours inclure un témoin négatif sans ADN pour repérer une contamination.\n[p09] Vérifier l'intégrité de l'ADN sur gel d'agarose à 1 % : une bande nette, sans traînée.\n[p02] Ajouter 700 µL de tampon CTAB préchauffé et incuber 30 min à 65 °C.\n[p06] Le tampon TE contient 10 mM de Tris-HCl et 1 mM d'EDTA, à pH 8,0.\n[p07] L'EDTA fixe le magnésium : privées de cet ion, les nucléases ne dégradent plus l'ADN.\n[p18] Couler un gel d'agarose à 1,5 % dans du tampon TAE et migrer 40 min à 100 V.\n[p05] Sécher le culot 10 min, puis le reprendre dans 50 µL de tampon TE.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "ordre": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "p27",
+       "p01",
+       "p04",
+       "p17",
+       "p09",
+       "p02",
+       "p06",
+       "p07",
+       "p18",
+       "p05"
+      ]
+     }
+    }
+   },
+   "required": [
+    "ordre"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "reponse": {
+  "ordre": [
+   "p07",
+   "p06",
+   "p05",
+   "p09",
+   "p04",
+   "p02",
+   "p17",
+   "p01",
+   "p18",
+   "p27"
+  ]
+ }
+}

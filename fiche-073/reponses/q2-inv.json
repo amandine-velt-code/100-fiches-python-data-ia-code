@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-22T15:54:43+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "125f165d-cab5-4ced-a96a-f8d487410cfb",
+ "cout_usd": 0.014804,
+ "duree_ms": 1175,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1617,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 93
+ },
+ "cible": "q2-inv",
+ "empreinte_prompt": "1983c71f1f754399a2e9349de5708a51fbdf2c518b123849823d237f75608634",
+ "prompt": {
+  "systeme": "Classe les extraits du plus utile au moins utile pour répondre à la question. Ne réponds pas à la question. Rends chaque identifiant une fois.",
+  "message": "Question : À quoi sert l'EDTA ?\n[p27] Noter tout écart au protocole dans le cahier de laboratoire, le jour même.\n[p16] La température d'hybridation se règle environ 5 °C sous le Tm des amorces.\n[p04] Précipiter l'ADN avec un volume d'isopropanol froid, puis laver le culot à l'éthanol à 70 %.\n[p08] Mesurer l'absorbance à 260 et 280 nm ; un rapport A260/A280 compris entre 1,8 et 2,0 indique un ADN pur.\n[p23] Suivre la croissance à 600 nm : on récolte la culture quand la DO600 atteint 0,6.\n[p22] Stériliser milieux et verrerie à l'autoclave, 20 min à 121 °C.\n[p28] La hotte à flux laminaire se nettoie à l'éthanol à 70 % avant et après usage.\n[p10] Conserver les extraits à −20 °C et préparer des aliquotes pour éviter les congélations répétées.\n[p06] Le tampon TE contient 10 mM de Tris-HCl et 1 mM d'EDTA, à pH 8,0.\n[p07] L'EDTA fixe le magnésium : privées de cet ion, les nucléases ne dégradent plus l'ADN.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "ordre": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "p27",
+       "p16",
+       "p04",
+       "p08",
+       "p23",
+       "p22",
+       "p28",
+       "p10",
+       "p06",
+       "p07"
+      ]
+     }
+    }
+   },
+   "required": [
+    "ordre"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "reponse": {
+  "ordre": [
+   "p07",
+   "p06",
+   "p10",
+   "p04",
+   "p08",
+   "p16",
+   "p22",
+   "p28",
+   "p23",
+   "p27"
+  ]
+ }
+}

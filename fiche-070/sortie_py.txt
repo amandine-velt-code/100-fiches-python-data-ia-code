@@ -1,0 +1,6 @@
+requis : ['parcelle', 'culture', 'jour', 'rendement']
+OK     P12 blé 2026-07-08 7.4
+REFUS  culture : literal_error
+REFUS  jour : date_from_datetime_parsing
+REFUS  rendement : less_than_equal
+REFUS  (texte) : json_invalid

@@ -1,0 +1,3 @@
+6 ['Hello', ',', ' how', ' are', ' you', '?']
+6 ['Bonjour', ',', ' comment', ' allez', '-vous', ' ?']
+5 ['ant', 'icon', 'stitution', 'nel', 'lement']

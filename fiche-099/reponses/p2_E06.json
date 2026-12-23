@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22T14:34:21+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "8687f6d7-b1dc-425d-a694-8a3a039d2e63",
+ "cout_usd": 0.0319754,
+ "jetons": {
+  "entree": 2596,
+  "sortie": 1441
+ },
+ "cible": "E06",
+ "empreinte_prompt": "41ca454f03de99746ba0ec8df696c31cef43a8588c34e227342ac5e6227e01e7",
+ "reponse": {
+  "segments": [
+   {
+    "id": "E06-1",
+    "code": "DOUTE",
+    "extrait": "Des sécheresses il y en a toujours eu, mon grand-père il me racontait 76",
+    "justification": "Il relativise la gravité du changement en disant que les sécheresses ont toujours existé et que 76 était pire. Il refuse aussi l'idée que l'élevage en soit responsable. Selon la règle 2, ce doute l'emporte sur les autres codes."
+   },
+   {
+    "id": "E06-2",
+    "code": "CONSTAT",
+    "extrait": "l'herbe elle s'arrête plus tôt l'été, fin juin elle est jaune",
+    "justification": "Il décrit ce qu'il a lui-même observé : l'herbe sèche plus tôt et il doit nourrir les bêtes au fourrage dès juillet au lieu de septembre. Ce qui domine, c'est l'observation du milieu."
+   },
+   {
+    "id": "E06-3",
+    "code": "DOUTE",
+    "extrait": "Moi je crois à ce que je vois dans mes prés, le reste, les modèles, j'attends.",
+    "justification": "Il met en doute la parole des experts et la fiabilité des modèles climatiques, en citant l'ère glaciaire annoncée dans les années 80. Selon la règle 2, DOUTE prime."
+   },
+   {
+    "id": "E06-4",
+    "code": "ADAPTATION",
+    "extrait": "Et je fais du pâturage tournant, des petites parcelles, on change tous les trois jours.",
+    "justification": "Il décrit des pratiques qu'il a changées : des haies plantées pour l'ombre des bêtes et le pâturage tournant. Dire qu'il ne l'a pas fait pour le climat n'est pas un doute sur le changement climatique, c'est une précision sur ses raisons."
+   },
+   {
+    "id": "E06-5",
+    "code": "INSTITUTIONS",
+    "extrait": "Bilan carbone, diagnostic, certification, on passe plus de temps devant l'ordinateur que dehors.",
+    "justification": "Le thème le plus développé est la réglementation et les démarches administratives : normes, bilan carbone, certification. Le sentiment d'être jugé par des gens qui ne connaissent pas le métier est présent, mais il reste secondaire."
+   },
+   {
+    "id": "E06-6",
+    "code": "ECONOMIE",
+    "extrait": "le foin que j'ai acheté l'an dernier il a mangé tout ce que j'ai gagné",
+    "justification": "Il parle de revenus et de coûts : le broutard se vend bien, mais l'achat de foin a absorbé tout le gain. Il évoque aussi la dépendance à la banque et au marchand d'aliment."
+   }
+  ]
+ }
+}

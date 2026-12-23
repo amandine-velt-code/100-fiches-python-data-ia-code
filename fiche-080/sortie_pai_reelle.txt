@@ -1,0 +1,2 @@
+Verdict(equipe='Plantes', taux=8.9, trop_eleve=True)
+3 requêtes, 3 appels d'outils

@@ -1,0 +1,12 @@
+semaine    S1    S2    S3
+plante                   
+P01      12.1  25.4  42.5
+P02      10.8  22.0  38.0
+P03      13.0  27.9  45.1
+P04      11.6   NaN  44.9
+Index contains duplicate entries, cannot reshape
+semaine
+S1    13.1
+S2    25.4
+S3    42.5
+Name: P01, dtype: float64

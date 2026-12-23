@@ -1,0 +1,4 @@
+pente sans le sol : -2.19
+pente à sol égal  : 0.90
+faux positifs, 1 variable : 0.051
+faux positifs, meilleure / 5 : 0.233

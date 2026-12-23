@@ -1,0 +1,12 @@
+{"id": "q1", "question": "À quelle profondeur semer le blé ?", "attendus": ["ble-semis"], "valeur": "3 cm"}
+{"id": "q2", "question": "Quand traiter la septoriose ?", "attendus": ["ble-septo"], "valeur": "printemps"}
+{"id": "q3", "question": "Quelle dose d'azote pour le blé ?", "attendus": ["ble-azote"], "valeur": "200 kg"}
+{"id": "q4", "question": "Quelles maladies favorisent les pluies ?", "attendus": ["ble-septo", "vigne-mildiou"], "valeur": "mildiou"}
+{"id": "q5", "question": "Quand tailler les vignes ?", "attendus": ["vigne-taille"], "valeur": "décembre"}
+{"id": "q6", "question": "En quelle unité exprime-t-on la conductivité ?", "attendus": ["sol-ce"], "valeur": "dS/m"}
+{"id": "q7", "question": "Pourquoi ne pas rouler sur une terre mouillée ?", "attendus": ["sol-tasse"], "valeur": "tass"}
+{"id": "q8", "question": "Combien irriguer le maïs ?", "attendus": ["mais-eau"], "valeur": "30 mm"}
+{"id": "q9", "question": "Quand récolter le colza ?", "attendus": ["colza"], "valeur": "juillet"}
+{"id": "q10", "question": "Comment corriger un sol trop acide ?", "attendus": ["sol-ph"], "valeur": "chaulage"}
+{"id": "q11", "question": "Quel est le prix du blé en 2026 ?", "attendus": [], "valeur": null}
+{"id": "q12", "question": "Quand semer le tournesol ?", "attendus": [], "valeur": null}

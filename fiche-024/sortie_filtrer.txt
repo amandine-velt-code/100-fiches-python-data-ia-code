@@ -1,0 +1,7 @@
+  plante  hauteur_cm
+2    P03        45.1
+4    P05        51.2
+5    P06        47.8
+['P01', 'P05']
+1 manquante
+['P05', 'P06', 'P03']

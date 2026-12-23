@@ -1,0 +1,4 @@
+# Fichier .env : jamais dans Git
+ANTHROPIC_API_KEY=sk-ant-test-123456
+DOSSIER_DONNEES=mesures/2026
+SEUIL=0.01

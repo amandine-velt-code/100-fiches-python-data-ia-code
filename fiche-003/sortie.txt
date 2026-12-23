@@ -1,0 +1,10 @@
+(6, 5)
+               type  manquantes
+parcelle        str           0
+date            str           0
+espece          str           0
+hauteur_cm  float64           1
+traitement      str           0
+  parcelle        date espece  hauteur_cm traitement
+0      P01  2026-05-04    Blé        42.5     témoin
+1      P02  2026-05-04    Blé        45.1    engrais

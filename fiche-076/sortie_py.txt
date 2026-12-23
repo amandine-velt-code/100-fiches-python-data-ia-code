@@ -1,0 +1,14 @@
+tour 0 : decrire({})
+   -> 1670 échantillons ; équipes : Génomique,
+      Microbio, Neuro, Plantes
+tour 1 : taux_echec({'equipe': 'plantes'})
+   -> équipe inconnue : 'plantes' ; choisir parmi
+      ['Génomique', 'Microbio', 'Neuro', 'Plantes']
+tour 2 : taux_echec({'equipe': 'Plantes'})
+   -> 8.9 % (417 échantillons)
+tour 2 : taux_echec({'equipe': 'toutes'})
+   -> 4.0 % (1670 échantillons)
+Oui : 8,9 % d'échecs pour Plantes (417
+échantillons), plus du double des 4,0 % de
+l'ensemble.
+tokens : 3540

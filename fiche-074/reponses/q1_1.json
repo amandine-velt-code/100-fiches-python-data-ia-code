@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-22T15:06:34+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "d6614637-7ea6-494b-b4aa-ddab711686d4",
+ "cout_usd": 0.012296,
+ "duree_ms": 1218,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1336,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 80
+ },
+ "cible": "q1",
+ "empreinte_prompt": "f847af75cd3e9569ad9d0d6a2bf2b6770d77dfb7d841aa699885ebeee03fe26b",
+ "prompt": {
+  "systeme": "Fidèle = toute affirmation est dans les extraits. Ignore ce que tu sais.",
+  "message": "Question : À quelle profondeur semer le blé ?\n[ble-semis] Le blé tendre se sème en octobre, à 2 ou 3 cm de profondeur.\n[sol-ph] Un pH du sol inférieur à 5,5 limite le rendement du blé. Le chaulage remonte le pH.\n[sol-ce] La conductivité électrique du sol mesure les sels dissous. Elle s'exprime en dS/m.\nRéponse : À 2 ou 3 cm de profondeur, en octobre [ble-semis].",
+  "schema": {
+   "type": "object",
+   "title": "Verdict",
+   "properties": {
+    "hors_extraits": {
+     "type": "array",
+     "title": "Hors Extraits",
+     "items": {
+      "type": "string"
+     }
+    },
+    "fidele": {
+     "type": "boolean",
+     "title": "Fidele"
+    }
+   },
+   "additionalProperties": false,
+   "required": [
+    "hors_extraits",
+    "fidele"
+   ]
+  }
+ },
+ "reponse": {
+  "hors_extraits": [],
+  "fidele": true
+ }
+}

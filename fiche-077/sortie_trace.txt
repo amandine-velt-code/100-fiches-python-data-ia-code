@@ -1,0 +1,1 @@
+{"tour": 1, "req": "req_77_1", "arret": "tool_use", "tokens": 1430, "appels": [["relancer", {"ident": "E01518"}]], "res": ["refusé : ne pas retenter"]}

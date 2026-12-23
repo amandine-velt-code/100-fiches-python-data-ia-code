@@ -1,0 +1,4 @@
+modifié : eau/2026-03.parquet
+joker : Invalid Input Error: No magic bytes found
+version 3 : (25920, 16.85)
+version 6 : (52128, 16.87)

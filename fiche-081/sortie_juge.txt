@@ -1,0 +1,2 @@
+repond : accord 16/16, humain non 0, écarts []
+fondee : accord 15/16, humain non 4, écarts [1]

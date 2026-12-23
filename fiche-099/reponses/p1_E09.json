@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22T14:32:30+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "4a5cbbaa-e2e7-4567-b560-66c30387ae4a",
+ "cout_usd": 0.0409032,
+ "jetons": {
+  "entree": 2650,
+  "sortie": 1491
+ },
+ "cible": "E09",
+ "empreinte_prompt": "e5910c45569e9dd3625d271532b9b3d9ddf81dd1bb3637ec406112169ff8032d",
+ "reponse": {
+  "segments": [
+   {
+    "id": "E09-1",
+    "code": "AVENIR",
+    "extrait": "Moi je veux faire évoluer le domaine pour qu'il soit encore viable quand mes enfants auront mon âge.",
+    "justification": "Le segment parle surtout de la reprise du domaine familial et de sa viabilité pour la génération suivante. C'est un enjeu de transmission et d'avenir de l'exploitation. La présence du père est une remarque secondaire."
+   },
+   {
+    "id": "E09-2",
+    "code": "ADAPTATION",
+    "extrait": "On a commencé à vendanger la nuit, pour garder la fraîcheur des raisins.",
+    "justification": "Le segment décrit plusieurs pratiques nouvelles : vendanges de nuit, cépages résistants et agroforesterie. Le changement de regard du père reste secondaire."
+   },
+   {
+    "id": "E09-3",
+    "code": "CONSTAT",
+    "extrait": "Sur certaines parcelles sur les coteaux, les vieilles vignes elles souffrent, on voit des ceps qui meurent",
+    "justification": "L'inquiétude est dite, mais l'essentiel du segment décrit des changements observés : grêle plus violente, étés plus longs et mortalité de ceps jamais vue avant."
+   },
+   {
+    "id": "E09-4",
+    "code": "INSTITUTIONS",
+    "extrait": "Pour l'irrigation de la vigne, c'est interdit chez nous sauf dérogation",
+    "justification": "Le segment porte sur la réglementation : interdiction de l'irrigation sauf dérogation, et lenteur de l'évolution des règles sur les cépages."
+   },
+   {
+    "id": "E09-5",
+    "code": "ECONOMIE",
+    "extrait": "Les exportations ont baissé, les gens boivent moins de vin",
+    "justification": "Le segment traite des débouchés, des ventes et de la hausse des coûts (bouteilles, énergie). La grêle y apparaît seulement comme une cause de pertes économiques."
+   },
+   {
+    "id": "E09-6",
+    "code": "VECU",
+    "extrait": "on me regarde comme si c'était ma faute, comme si mon père aurait fait mieux",
+    "justification": "Le segment parle du regard des autres sur une jeune femme dans un milieu d'hommes, d'un sentiment d'injustice et d'épuisement. La mention du climat ne remet en cause ni sa gravité ni son origine humaine, donc le code DOUTE ne s'applique pas."
+   }
+  ]
+ }
+}

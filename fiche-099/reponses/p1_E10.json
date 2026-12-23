@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22T14:32:42+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "9e947ea2-b455-4faf-a650-8fc9f95bbfd4",
+ "cout_usd": 0.0368872,
+ "jetons": {
+  "entree": 2618,
+  "sortie": 1303
+ },
+ "cible": "E10",
+ "empreinte_prompt": "3477651f628c0c84c9afc5b025a7c5eac337eb5e4a9ba7bd9481b51f892735a7",
+ "reponse": {
+  "segments": [
+   {
+    "id": "E10-1",
+    "code": "CONSTAT",
+    "extrait": "il fait plus chaud, les récoltes sont plus précoces, il y a des années à rendement record",
+    "justification": "La personne décrit ce qu'elle observe : plus de chaleur, des récoltes plus précoces et des rendements très variables. La phrase « personne le conteste » confirme ces changements au lieu de les mettre en doute."
+   },
+   {
+    "id": "E10-2",
+    "code": "DOUTE",
+    "extrait": "Mais que ce soit l'homme qui fasse tout ça, j'en suis pas certain.",
+    "justification": "La personne doute que l'homme soit la cause du changement climatique (« le climat il a toujours bougé ») et juge qu'on en exagère la gravité. Selon la règle 2, DOUTE l'emporte."
+   },
+   {
+    "id": "E10-3",
+    "code": "ECONOMIE",
+    "extrait": "Moi je vends à terme une partie de la récolte pour sécuriser, et je stocke le reste.",
+    "justification": "Le segment parle surtout de prix, de marché mondial, de vente à terme, de stockage et de revenu. La phrase « c'est pas le climat de chez nous » concerne les prix, pas la réalité du changement climatique : ce n'est pas un DOUTE."
+   },
+   {
+    "id": "E10-4",
+    "code": "INSTITUTIONS",
+    "extrait": "on nous impose des choses au nom du climat, les surfaces d'intérêt écologique, la rotation obligatoire",
+    "justification": "Le segment critique la réglementation : surfaces d'intérêt écologique, rotation obligatoire, interdiction de produits. Il dénonce aussi une différence de normes avec les importations. Le sentiment d'injustice est présent, mais il reste secondaire par rapport à la critique des règles."
+   },
+   {
+    "id": "E10-5",
+    "code": "AVENIR",
+    "extrait": "Les terres, je vais les louer à un jeune du coin, il s'installe.",
+    "justification": "Le segment porte sur le départ à la retraite et la transmission des terres à un jeune qui s'installe."
+   },
+   {
+    "id": "E10-6",
+    "code": "ADAPTATION",
+    "extrait": "je fais du semis direct sur une partie, sans labour, ça garde l'humidité dans le sol.",
+    "justification": "La personne décrit les pratiques qu'elle a changées : semis direct sans labour pour garder l'humidité du sol, et blés précoces pour échapper aux coups de chaud."
+   }
+  ]
+ }
+}

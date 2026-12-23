@@ -1,0 +1,4 @@
+époque    1  perte 0.606 / 0.597  exact. 0.72
+époque  100  perte 0.245 / 0.266  exact. 0.90
+époque 1000  perte 0.087 / 0.094  exact. 0.95
+époque 2000  perte 0.078 / 0.096  exact. 0.95

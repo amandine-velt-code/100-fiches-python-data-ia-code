@@ -1,0 +1,10 @@
+{
+  "projet": "essai blé",
+  "annee": 2026,
+  "parcelles": [
+    "P01",
+    "P02"
+  ],
+  "irrigation": null
+}
+True P01

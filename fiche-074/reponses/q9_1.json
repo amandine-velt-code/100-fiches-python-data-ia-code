@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-22T15:07:02+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "0b78d75c-9d10-4f69-9177-2a9d1c5bc9fb",
+ "cout_usd": 0.0165606,
+ "duree_ms": 5268,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 760,
+  "cache_read_input_tokens": 563,
+  "output_tokens": 518
+ },
+ "cible": "q9",
+ "empreinte_prompt": "837ab2f3b18814128ddf68b46be02e9352842613f6e66a04745e3fbd8cb372a2",
+ "prompt": {
+  "systeme": "Fidèle = toute affirmation est dans les extraits. Ignore ce que tu sais.",
+  "message": "Question : Quand récolter le colza ?\n[colza] Le colza se sème fin août et se récolte en juillet de l'année suivante.\n[sol-ph] Un pH du sol inférieur à 5,5 limite le rendement du blé. Le chaulage remonte le pH.\n[vigne-mildiou] Le mildiou de la vigne progresse après la pluie. On surveille les feuilles dès le débourrement.\nRéponse : En juillet de l'année qui suit le semis [ble-semis].",
+  "schema": {
+   "type": "object",
+   "title": "Verdict",
+   "properties": {
+    "hors_extraits": {
+     "type": "array",
+     "title": "Hors Extraits",
+     "items": {
+      "type": "string"
+     }
+    },
+    "fidele": {
+     "type": "boolean",
+     "title": "Fidele"
+    }
+   },
+   "additionalProperties": false,
+   "required": [
+    "hors_extraits",
+    "fidele"
+   ]
+  }
+ },
+ "reponse": {
+  "hors_extraits": [],
+  "fidele": true
+ }
+}

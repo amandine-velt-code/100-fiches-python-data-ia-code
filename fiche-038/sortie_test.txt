@@ -1,0 +1,5 @@
+Reçus = 175 | -38
+Délai médian (j) = 14.0 | 3.0
+Échecs (%) = 4.1 | -0.6
+Mois : 2026-11 · équipes : Plantes
+Délai médian (j) = 15.0

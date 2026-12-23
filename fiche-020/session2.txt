@@ -1,0 +1,7 @@
+git switch -c seuil
+#EDIT
+git diff
+git commit -am "Relève le seuil à 50 cm"
+git switch main
+git merge seuil
+git log --oneline

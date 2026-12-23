@@ -1,0 +1,4 @@
+cepage,sol,humidite,temp,malade
+merlot,argile,,21.3,1
+pinot,argile,52.0,17.4,0
+syrah,calcaire,67.5,21.6,0

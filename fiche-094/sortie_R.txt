@@ -1,0 +1,10 @@
+           exp(coef) lower .95 upper .95
+traitement      0.60      0.45      0.80
+age             1.05      1.03      1.07
+avance          1.95      1.48      2.57
+[1] 391
+           chisq df    p
+traitement 0.174  1 0.68
+age        1.777  1 0.18
+avance     1.668  1 0.20
+GLOBAL     3.516  3 0.32

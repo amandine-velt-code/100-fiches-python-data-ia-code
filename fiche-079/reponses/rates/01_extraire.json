@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-22T15:35:51+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "c3152fa1-9a22-463c-a698-5c766f757af9",
+ "numero": 1,
+ "role": "extraire",
+ "cout_usd": 0.011608,
+ "duree_api_ms": 1308,
+ "duree_claude_p_s": 2.6,
+ "jetons": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1170,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 112
+ },
+ "empreinte_prompt": "16bf776f29cc32bac707a7b1cc0ab13c637da7777a64038c31ef4e7bf926e9b4",
+ "prompt": {
+  "systeme": "Extrais de la note un JSON avec run, echantillons, cause.",
+  "message": "Run R118 du 3 novembre : 12 échantillons de l'équipe Plantes en échec, cause probable : une flow cell défectueuse. Relance prévue le 6 novembre.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "run": {
+     "type": "string"
+    },
+    "cause": {
+     "type": "string"
+    },
+    "echantillons": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "run",
+    "cause",
+    "echantillons"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "reponse": "{\"run\": \"R118\", \"cause\": \"flow cell défectueuse (cause probable)\", \"echantillons\": 12}",
+ "erreur": null
+}

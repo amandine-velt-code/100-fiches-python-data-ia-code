@@ -1,0 +1,9 @@
+7    2026-13-11
+Name: date, dtype: str
+  plante  hauteur_cm
+6    P06        4.78
+9 -> 8 lignes
+variete
+Renan     4
+Apache    4
+Name: count, dtype: int64

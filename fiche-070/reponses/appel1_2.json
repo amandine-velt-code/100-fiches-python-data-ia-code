@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-22T15:02:30+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "2e28858f-cc5a-44b1-b69a-c59335bed9c1",
+ "cout_usd": 0.0034457999999999997,
+ "duree_ms": 1652,
+ "jetons": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1289,
+  "output_tokens": 159
+ },
+ "cible": "appel1",
+ "empreinte_prompt": "3e3e1d33f18c882b8be171e760042e87eb697da21112059f30d9ee7a3ffbf818",
+ "prompt": {
+  "systeme": "",
+  "message": "Extrais le relevé : Parcelle P12, blé, récolté le 8 juillet 2026 : 7,4 t/ha, un peu de septoriose.",
+  "schema": {
+   "type": "object",
+   "title": "Releve",
+   "properties": {
+    "parcelle": {
+     "type": "string",
+     "title": "Parcelle"
+    },
+    "culture": {
+     "enum": [
+      "blé",
+      "maïs",
+      "vigne"
+     ],
+     "title": "Culture"
+    },
+    "jour": {
+     "type": "string",
+     "title": "Jour",
+     "format": "date"
+    },
+    "rendement": {
+     "type": "number",
+     "title": "Rendement",
+     "description": "{maximum: 25, minimum: 0}"
+    },
+    "maladies": {
+     "type": "array",
+     "title": "Maladies",
+     "items": {
+      "type": "string"
+     },
+     "description": "{default: []}"
+    }
+   },
+   "additionalProperties": false,
+   "required": [
+    "parcelle",
+    "culture",
+    "jour",
+    "rendement"
+   ]
+  }
+ },
+ "reponse": {
+  "parcelle": "P12",
+  "culture": "blé",
+  "jour": "2026-07-08",
+  "rendement": 7.4,
+  "maladies": [
+   "septoriose"
+  ]
+ }
+}

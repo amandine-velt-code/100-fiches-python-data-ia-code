@@ -1,0 +1,2 @@
+6a0ede3 Ignore les -99 (non mesuré)
+c727919 Gain moyen par groupe

@@ -1,0 +1,4 @@
+delai.html : 4.8 Mo
+traces : ['Génomique', 'Microbio', 'Neuro', 'Plantes']
+titre : Délai médian de rendu par équipe
+avec "cdn" : 12 ko

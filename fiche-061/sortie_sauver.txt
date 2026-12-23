@@ -1,0 +1,2 @@
+AUC test : 0.832 ; mêmes prédictions : True
+refusé : version 1.10.0, ici 1.11.0

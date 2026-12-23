@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-22T15:07:04+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "8bb3c0f0-4de4-4921-bc34-6b922645aafc",
+ "cout_usd": 0.0082606,
+ "duree_ms": 1240,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 775,
+  "cache_read_input_tokens": 563,
+  "output_tokens": 97
+ },
+ "cible": "q12",
+ "empreinte_prompt": "0f36e4649dd407c86f796b6e8102b128de7084a5b77a67c45cd06921d83c6f90",
+ "prompt": {
+  "systeme": "Fidèle = toute affirmation est dans les extraits. Ignore ce que tu sais.",
+  "message": "Question : Quand semer le tournesol ?\n[sol-tasse] Un sol tassé retient mal l'eau et gêne les racines. On évite de rouler sur un sol humide.\n[sol-ph] Un pH du sol inférieur à 5,5 limite le rendement du blé. Le chaulage remonte le pH.\n[mais-eau] Le maïs a surtout besoin d'eau à la floraison : on irrigue d'environ 30 mm par semaine en juillet.\nRéponse : Le tournesol se sème en avril [colza].",
+  "schema": {
+   "type": "object",
+   "title": "Verdict",
+   "properties": {
+    "hors_extraits": {
+     "type": "array",
+     "title": "Hors Extraits",
+     "items": {
+      "type": "string"
+     }
+    },
+    "fidele": {
+     "type": "boolean",
+     "title": "Fidele"
+    }
+   },
+   "additionalProperties": false,
+   "required": [
+    "hors_extraits",
+    "fidele"
+   ]
+  }
+ },
+ "reponse": {
+  "hors_extraits": [
+   "Le tournesol se sème en avril [colza]."
+  ],
+  "fidele": false
+ }
+}

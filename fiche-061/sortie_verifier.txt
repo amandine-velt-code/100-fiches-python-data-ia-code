@@ -1,0 +1,5 @@
+1. InconsistentVersionWarning : oui
+2. octet modifié refusé : oui
+3. code exécuté au chargement
+4. gamay prédit sans erreur : 0.851
+5. PSI stable : moyenne 0.023, q99 0.051, max 0.060

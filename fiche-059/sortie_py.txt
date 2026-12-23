@@ -1,0 +1,7 @@
+variance gardée : [0.36 0.19] = 0.55
+k = 2 : silhouette 0.268
+k = 3 : silhouette 0.285
+k = 4 : silhouette 0.246
+k = 5 : silhouette 0.203
+k = 6 : silhouette 0.196
+accord avec les cépages (ARI) : 0.90

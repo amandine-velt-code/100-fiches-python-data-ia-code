@@ -1,0 +1,5 @@
+degré  1 : RMSE app 1.00 | validation 1.07
+degré  2 : RMSE app 0.49 | validation 0.54
+degré 15 : RMSE app 0.42 | validation 0.72
+moyenne : MAE 0.94 RMSE 1.10 R² -0.00
+degré 2 : MAE 0.56 RMSE 0.67 R² 0.63

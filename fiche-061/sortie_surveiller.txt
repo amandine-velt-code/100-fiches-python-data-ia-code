@@ -1,0 +1,10 @@
+lot      variable  D     p-val   PSI
+stable   humidite  0.03  9e-01  0.02 
+stable   temp      0.08  1e-02  0.08 
+  prédit 38%, observé 42%, AUC 0.84 
+capteur  humidite  0.32  9e-37  0.56 ALERTE
+capteur  temp      0.06  2e-01  0.03 
+  prédit 53%, observé 37%, AUC 0.84 
+souche   humidite  0.05  2e-01  0.02 
+souche   temp      0.03  9e-01  0.02 
+  prédit 36%, observé 41%, AUC 0.76 ALERTE

@@ -1,0 +1,3 @@
+différence 4.2 cm, IC à 95 % [1.0 ; 7.4]
+t = 2.75, ddl = 21.4, p = 0.0120
+d de Cohen = 1.12, g de Hedges = 1.08

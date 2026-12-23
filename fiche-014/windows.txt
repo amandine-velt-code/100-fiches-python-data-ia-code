@@ -1,0 +1,5 @@
+py -m venv .venv
+# une fois, si PowerShell refuse les scripts :
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+.venv\Scripts\Activate.ps1
+python -m pip install pandas

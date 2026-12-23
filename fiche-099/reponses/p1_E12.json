@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22T14:33:08+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "0bac2293-9e7d-4353-b71f-d33e61f5571e",
+ "cout_usd": 0.0383352,
+ "jetons": {
+  "entree": 2619,
+  "sortie": 1375
+ },
+ "cible": "E12",
+ "empreinte_prompt": "0d73915b8713cc30c877ca97a3545a50fef83841c32ea71ac0c6822012a20a92",
+ "reponse": {
+  "segments": [
+   {
+    "id": "E12-1",
+    "code": "ADAPTATION",
+    "extrait": "On a mis des brumisateurs dans la chèvrerie et on a refait la toiture avec un isolant",
+    "justification": "La plus grande partie du segment décrit des pratiques changées face à la chaleur : sortir les chèvres à d'autres heures, installer des brumisateurs, isoler la toiture. La baisse de lait observée est seulement mentionnée."
+   },
+   {
+    "id": "E12-2",
+    "code": "ECONOMIE",
+    "extrait": "En vente directe on s'en sort, les fromages fermiers ça se vend bien",
+    "justification": "Le segment parle surtout des débouchés et des ventes (vente directe, marché, épiceries). Il souligne aussi le décalage entre la baisse de production et la période où la demande des touristes est la plus forte."
+   },
+   {
+    "id": "E12-3",
+    "code": "CONSTAT",
+    "extrait": "Il fait chaud dès mai et jusqu'en octobre maintenant",
+    "justification": "L'éleveuse décrit des changements du climat qu'elle a observés : des étés plus longs, six mois de chaleur au lieu de trois et des orages plus violents."
+   },
+   {
+    "id": "E12-4",
+    "code": "DOUTE",
+    "extrait": "Peut-être qu'on exagère, peut-être que c'est un cycle, je sais pas",
+    "justification": "Elle met en doute la gravité du changement climatique (« on exagère ») et son origine (« c'est un cycle »). Selon la règle 2, DOUTE l'emporte sur les autres codes."
+   },
+   {
+    "id": "E12-5",
+    "code": "INSTITUTIONS",
+    "extrait": "La DDPP elle est passée deux fois cette année, c'est stressant",
+    "justification": "Le thème principal est la réglementation et l'administration : normes sanitaires, contrôles, passages de la DDPP, absence d'aide publique. Le stress et le coût sont mentionnés, mais toujours en lien avec ces exigences."
+   },
+   {
+    "id": "E12-6",
+    "code": "VECU",
+    "extrait": "je me sens fatiguée, à cinquante ans j'ai mal au dos, aux genoux",
+    "justification": "Le segment développe surtout le vécu : l'attachement aux bêtes, la fatigue, les douleurs physiques, l'absence de vacances. La question de l'avenir n'apparaît que dans la dernière phrase."
+   }
+  ]
+ }
+}

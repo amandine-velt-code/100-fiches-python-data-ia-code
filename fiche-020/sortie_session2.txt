@@ -1,0 +1,29 @@
+$ git switch -c seuil
+Switched to a new branch 'seuil'
+# (dans l'éditeur : 45.0 devient 50.0)
+$ git diff
+diff --git a/analyse/mesures.py b/analyse/mesures.py
+index 8f62148..9360622 100644
+--- a/analyse/mesures.py
++++ b/analyse/mesures.py
+@@ -1,6 +1,6 @@
+ """Calculs sur les hauteurs de plantes."""
+ 
+-SEUIL_CM = 45.0          # constante du module
++SEUIL_CM = 50.0          # constante du module
+ 
+ 
+ def moyenne(valeurs):
+$ git commit -am "Relève le seuil à 50 cm"
+[seuil c9c7bdd] Relève le seuil à 50 cm
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git switch main
+Switched to branch 'main'
+$ git merge seuil
+Updating f44ba58..c9c7bdd
+Fast-forward
+ analyse/mesures.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git log --oneline
+c9c7bdd Relève le seuil à 50 cm
+f44ba58 Premier état du projet

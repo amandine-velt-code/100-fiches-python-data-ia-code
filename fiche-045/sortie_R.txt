@@ -1,0 +1,4 @@
+Pearson r = 0.86, p = 7.7e-10
+Spearman rho = 0.85
+ordonnée a = 1.51 g, pente b = 0.0417 g par mg/kg
+IC à 95 % de b [0.0323 ; 0.0511], R² = 0.75

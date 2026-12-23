@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-22T15:02:51+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "542399d2-e98c-449e-a5c0-b51beb05e0bd",
+ "cout_usd": 0.008464,
+ "duree_ms": 2019,
+ "jetons": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 667,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 156
+ },
+ "cible": "consigne",
+ "empreinte_prompt": "6c6ddf410725b03e3941b0d332c7681860fc9c2456eb7f4d7859e4151e7487d7",
+ "prompt": {
+  "systeme": "",
+  "message": "Extrais le relevé en JSON, avec les champs parcelle, culture (blé, maïs ou vigne), jour (AAAA-MM-JJ), rendement (t/ha) et maladies (liste) : Parcelle P12, blé, récolté le 8 juillet 2026 : 7,4 t/ha, un peu de septoriose.",
+  "schema": null
+ },
+ "reponse": "```json\n{\n  \"parcelle\": \"P12\",\n  \"culture\": \"blé\",\n  \"jour\": \"2026-07-08\",\n  \"rendement\": 7.4,\n  \"maladies\": [\"septoriose\"]\n}\n```\n\nL'intensité (« un peu ») n'a pas de champ dédié, elle n'apparaît donc pas dans le JSON. Si vous voulez la conserver, on peut ajouter un champ, par exemple `\"intensite\": \"faible\"`."
+}

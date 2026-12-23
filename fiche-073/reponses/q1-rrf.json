@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-22T15:54:33+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "147c2f48-3cbc-41d4-99fe-e015d775dfe4",
+ "cout_usd": 0.014604,
+ "duree_ms": 1187,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1592,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 93
+ },
+ "cible": "q1-rrf",
+ "empreinte_prompt": "1d1b995358f97fe67d701f7343655b7b158a97cefeb94b2bc8c31661db68f19d",
+ "prompt": {
+  "systeme": "Classe les extraits du plus utile au moins utile pour répondre à la question. Ne réponds pas à la question. Rends chaque identifiant une fois.",
+  "message": "Question : Quelle étape se fait à 12 000 g ?\n[p03] Ajouter 700 µL de chloroforme, mélanger par retournement, puis centrifuger 10 min à 12 000 g.\n[p24] Centrifuger la culture 10 min à 4 000 g pour récupérer les cellules.\n[p16] La température d'hybridation se règle environ 5 °C sous le Tm des amorces.\n[p28] La hotte à flux laminaire se nettoie à l'éthanol à 70 % avant et après usage.\n[p20] Charger 5 µL de marqueur de taille à côté des échantillons pour estimer la longueur des fragments.\n[p26] Étiqueter chaque tube avec la date, le nom de l'échantillon et les initiales.\n[p25] Le kit de miniprep lyse les bactéries par la soude et le SDS, puis purifie le plasmide sur colonne.\n[p23] Suivre la croissance à 600 nm : on récolte la culture quand la DO600 atteint 0,6.\n[p18] Couler un gel d'agarose à 1,5 % dans du tampon TAE et migrer 40 min à 100 V.\n[p01] Broyer 100 mg de feuilles congelées dans l'azote liquide.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "ordre": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "p03",
+       "p24",
+       "p16",
+       "p28",
+       "p20",
+       "p26",
+       "p25",
+       "p23",
+       "p18",
+       "p01"
+      ]
+     }
+    }
+   },
+   "required": [
+    "ordre"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "reponse": {
+  "ordre": [
+   "p03",
+   "p24",
+   "p01",
+   "p25",
+   "p23",
+   "p18",
+   "p20",
+   "p16",
+   "p26",
+   "p28"
+  ]
+ }
+}

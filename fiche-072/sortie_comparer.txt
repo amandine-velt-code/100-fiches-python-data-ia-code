@@ -1,0 +1,4 @@
+fixe      4/6 | 15/22 ratent
+phrases   6/6 |  0/22 ratent
+fixe + 30 6/6 |  7/22 ratent
+titres    6/6

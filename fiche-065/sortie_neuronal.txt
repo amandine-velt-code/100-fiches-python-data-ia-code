@@ -1,0 +1,3 @@
+0.70  le blé souffre de la sécheresse
+0.57  l'eau de pluie favorise le mildiou
+0.25  le mildiou attaque la vigne

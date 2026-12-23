@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Si vous réutilisez ce code, citez-le ainsi."
+title: "Thèse, chapitre 3 : le sel et la racine (code)"
+authors:
+  - family-names: "Doctorante"
+    given-names: "Prénom"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT

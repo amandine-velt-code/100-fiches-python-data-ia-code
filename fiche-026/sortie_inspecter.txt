@@ -1,0 +1,26 @@
+plante            str
+variete           str
+date              str
+hauteur_cm    float64
+dtype: object
+plante        0
+variete       0
+date          0
+hauteur_cm    2
+dtype: int64
+1
+variete
+Apache    4
+Renan     2
+RENAN     2
+renan     1
+Name: count, dtype: int64
+count     7.0
+mean     38.5
+std      15.9
+min       4.8
+25%      37.2
+50%      42.5
+75%      48.2
+max      51.2
+Name: hauteur_cm, dtype: float64

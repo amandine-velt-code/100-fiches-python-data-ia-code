@@ -1,0 +1,6 @@
+Releve(code='P01', hauteur=42.5, notes=['RAS'])
+True
+0.38
+['P02', 'P01']
+{'code': 'P02', 'hauteur': 38.0, 'notes': ['jaunit']}
+FrozenInstanceError

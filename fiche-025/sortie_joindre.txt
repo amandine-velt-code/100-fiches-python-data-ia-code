@@ -1,0 +1,12 @@
+_merge
+both          6
+left_only     2
+right_only    0
+Name: count, dtype: int64
+  plante parcelle  sol
+6    P07        C  NaN
+7    P08        C  NaN
+azote     non   oui
+variete            
+Apache   44.9  46.4
+Renan    37.2  46.8

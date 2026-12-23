@@ -1,0 +1,1 @@
+{"question": "Relance les échecs de Plantes.", "tours": 2, "jetons": 1470, "appels": [["relancer", {"equipe": "Plantes"}]], "resultats": ["Error: Tool 'relancer' not found"], "erreurs": 1, "arret": "end_turn", "reponse": "Je ne peux pas relancer : je n'ai pas cet outil."}

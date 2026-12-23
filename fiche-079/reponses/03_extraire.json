@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-22T15:37:26+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "3bc5ce3b-5211-44a9-9b9f-f7cab7373023",
+ "numero": 3,
+ "role": "extraire",
+ "cout_usd": 0.007196,
+ "duree_api_ms": 1314,
+ "duree_claude_p_s": 2.6,
+ "jetons": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 633,
+  "cache_read_input_tokens": 520,
+  "output_tokens": 101
+ },
+ "empreinte_prompt": "e98e58153520ac9eee4bb8503f4078b9ed9b435acc36e59842825ad94a9ae68b",
+ "prompt": {
+  "systeme": "Extrais de la note un JSON avec run, echantillons, cause.",
+  "message": "Run R121 du 9 novembre : 7 échantillons de l'équipe Microbio en échec ; la cause est encore inconnue.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "run": {
+     "type": "string"
+    },
+    "cause": {
+     "type": "string"
+    },
+    "echantillons": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "run",
+    "cause",
+    "echantillons"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "reponse": "{\"run\": \"R121\", \"cause\": \"inconnue\", \"echantillons\": 7}",
+ "erreur": null
+}

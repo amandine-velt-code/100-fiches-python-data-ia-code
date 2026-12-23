@@ -1,0 +1,19 @@
+# Paquets Python (versions testées le 16/12/2026)
+matplotlib==3.11.2
+pyyaml==6.0.3
+pillow==13.0.0
+# Analyse (code des fiches ; mis à jour le 21/12/2026 pour les fiches 20 à 30)
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+seaborn==0.13.2
+statsmodels==0.15.0
+scikit-learn==1.10.0
+tiktoken==0.14.0
+# Fiches ajoutées pour le livre à 90 fiches (22/12/2026)
+python-dotenv==1.2.4
+pydantic-settings==2.16.4
+streamlit==1.69.0
+shiny==1.11.0
+pytest==9.2.0
+pytest-playwright==0.10.0

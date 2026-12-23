@@ -1,0 +1,14 @@
+ Groups   Name        Variance Corr  
+ plante   (Intercept) 7.18240        
+          sem_c       0.33522  0.458 
+ Residual             1.38923        
+              Estimate Std. Error df      p
+(Intercept)      17.55       0.79 22 <0.001
+sem_c             2.83       0.19 22 <0.001
+engrais           2.47       1.11 22  0.037
+sem_c:engrais     1.18       0.26 22 <0.001
+              2.5 % 97.5 %
+(Intercept)   16.01  19.09
+sem_c          2.47   3.20
+engrais        0.29   4.64
+sem_c:engrais  0.66   1.69

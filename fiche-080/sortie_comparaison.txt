@@ -1,0 +1,12 @@
+                              SDK seul  Pydantic AI
+lignes de code non vides            64           53
+octets, requête 1                  747         1043
+octets, requête 2                  274         1337
+octets, requête 3                  313         1674
+octets, requête 4                  317         2157
+octets, total                     1651         6211
+messages dans la requête 4           1            7
+champs du SDK seul : thread
+champs de Pydantic AI seul : output_config,
+    stream (False), tool_choice (auto)
+output_config : json_schema, schéma de Verdict

@@ -1,0 +1,13 @@
+  plante variete  hauteur_cm
+0    P05   Renan        51.2
+1    P06  Apache        47.8
+2    P03  Apache        45.1 
+
+  variete  lignes  n  moyenne
+0  Apache       4  3     45.9 
+
+  plante parcelle   sol
+0    P07        C  None
+1    P08        C  None 
+
+['P03', 'P04', 'P06', 'P08']

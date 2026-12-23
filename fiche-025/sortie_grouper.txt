@@ -1,0 +1,11 @@
+                moyenne  n
+parcelle azote            
+A        non       38.0  1
+         oui       43.8  2
+B        non        NaN  0
+         oui       49.5  2
+C        non       40.6  2
+  plante variete  ecart
+0    P01   Renan    0.5
+1    P02   Renan   -4.0
+2    P03  Apache   -0.8

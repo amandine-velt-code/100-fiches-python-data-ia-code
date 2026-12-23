@@ -1,0 +1,1 @@
+2026-12-22 16:06:32,463 {"humidite": 82.0, "temp": 25.0, "cepage": "pinot", "proba": 0.929, "modele": "cbfb005f"}

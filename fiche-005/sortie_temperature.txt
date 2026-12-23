@@ -1,0 +1,3 @@
+T = 0.2 : canapé 92% lit 8% toit 0% clavier 0%
+T = 1.0 : canapé 55% lit 34% toit 8% clavier 3%
+T = 2.0 : canapé 42% lit 33% toit 15% clavier 10%

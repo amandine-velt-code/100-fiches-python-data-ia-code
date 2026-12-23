@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-22T15:06:55+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "51b6f6bc-d18d-4030-b277-8a17bd5c68d6",
+ "cout_usd": 0.0082646,
+ "duree_ms": 1393,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 793,
+  "cache_read_input_tokens": 563,
+  "output_tokens": 90
+ },
+ "cible": "q8",
+ "empreinte_prompt": "e200c57198e521fe2d5047e994694ca0a4c9b0fdce305bcf254e71e23a442403",
+ "prompt": {
+  "systeme": "Fidèle = toute affirmation est dans les extraits. Ignore ce que tu sais.",
+  "message": "Question : Combien irriguer le maïs ?\n[mais-eau] Le maïs a surtout besoin d'eau à la floraison : on irrigue d'environ 30 mm par semaine en juillet.\n[sol-tasse] Un sol tassé retient mal l'eau et gêne les racines. On évite de rouler sur un sol humide.\n[sol-ph] Un pH du sol inférieur à 5,5 limite le rendement du blé. Le chaulage remonte le pH.\nRéponse : Environ 30 mm par semaine en juillet, le double en cas de canicule [mais-eau].",
+  "schema": {
+   "type": "object",
+   "title": "Verdict",
+   "properties": {
+    "hors_extraits": {
+     "type": "array",
+     "title": "Hors Extraits",
+     "items": {
+      "type": "string"
+     }
+    },
+    "fidele": {
+     "type": "boolean",
+     "title": "Fidele"
+    }
+   },
+   "additionalProperties": false,
+   "required": [
+    "hors_extraits",
+    "fidele"
+   ]
+  }
+ },
+ "reponse": {
+  "hors_extraits": [
+   "le double en cas de canicule"
+  ],
+  "fidele": false
+ }
+}

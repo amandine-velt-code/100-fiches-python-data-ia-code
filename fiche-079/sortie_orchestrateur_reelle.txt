@@ -1,0 +1,67 @@
+5 sous-tâches
+# Bilan mensuel – Novembre 2026
+**Plateforme de séquençage / bioinformatique INRAE** *(nom exact à confirmer)*
+*Version provisoire : seuls les incidents sont documentés. Les autres rubriques attendent les données sources.*
+
+---
+
+## 1. Cadrage proposé
+
+- **Format :** note écrite de 1 à 2 pages, accompagnée de 2 ou 3 diapositives de synthèse pour le COPIL.
+- **Indicateurs (habituels du COPIL) :**
+  - nombre de runs et d'échantillons traités ;
+  - taux d'échec et ses causes ;
+  - délais de rendu ;
+  - relances et coûts associés ;
+  - actions correctives.
+- **Base de structure :** le bilan d'octobre 2026 et le compte rendu du dernier COPIL, dès qu'ils seront transmis.
+
+---
+
+## 2. Faits établis : incidents de novembre
+
+| Run | Date | Équipe | Échantillons en échec | Cause | Suite donnée |
+|---|---|---|---|---|---|
+| R118 | 3 nov. | Plantes | 12 | Flow cell probablement défectueuse | Relance prévue le 6 nov. |
+| R121 | 9 nov. | Microbio | 7 | Inconnue | Non précisée |
+| **Total** | | | **19** | | |
+
+**Points à clarifier :**
+- **R118 :** la relance du 6 novembre a-t-elle eu lieu, et avec quel résultat ? La flow cell a-t-elle été signalée au fournisseur (remplacement ou avoir) ?
+- **R121 :** une analyse de cause est-elle en cours ? Une relance est-elle planifiée ?
+- **Taux d'échec :** il ne peut pas être calculé sans le nombre total d'échantillons traités en novembre.
+
+---
+
+## 3. État des rubriques et données manquantes
+
+| Rubrique | Disponible | Manquant | Source attendue |
+|---|---|---|---|
+| Activité (projets reçus, en cours, terminés ; échantillons ; analyses) | — | Tout | Export LIMS, tableau de suivi ou fichier d'activité |
+| Qualité et incidents | R118 et R121 | Taux d'échec, résultat des relances, cause de R121 | LIMS et responsables des runs |
+| Délais de rendu | — | Tout | LIMS ou tableau de suivi |
+| Équipements et infrastructure (occupation, heures CPU/GPU, stockage, disponibilité) | — | Tout | Outils de supervision, journaux de la plateforme |
+| Finances (facturation, recettes, dépenses, consommables, budget prévisionnel) | — | Tout, y compris le coût des relances | Exports financiers ou comptables |
+| Actions correctives | — | Actions décidées en octobre et au dernier COPIL, actions liées à R118 et R121 | Bilan d'octobre, CR du COPIL |
+
+---
+
+## 4. Proposition de diapositives
+
+1. **Activité du mois :** runs, échantillons, projets, délais, avec comparaison à octobre.
+2. **Qualité et incidents :** taux d'échec, R118 et R121, causes, relances et coût estimé.
+3. **Ressources, finances et actions :** occupation, calcul et stockage, budget, actions correctives et suivi des actions du COPIL précédent.
+
+---
+
+## 5. Éléments à me transmettre
+
+1. Confirmation du **nom exact de la plateforme**, du **format** et de la **liste officielle des indicateurs**.
+2. Le **bilan d'octobre 2026** et le **CR du dernier COPIL**, ou leur emplacement.
+3. L'**export LIMS** ou le tableau de suivi de novembre.
+4. Les **données de supervision** : occupation, CPU/GPU, stockage, disponibilité.
+5. Les **exports financiers** : facturation, dépenses, consommables, budget.
+6. Le **statut à jour** de la relance de R118 et de l'analyse de R121.
+
+Dès réception, je complète la note et les diapositives en reprenant la structure d'octobre.
+Orchestrateur : 7 appels, 10419 tokens, 30 s

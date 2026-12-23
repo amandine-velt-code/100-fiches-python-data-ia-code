@@ -1,0 +1,6 @@
+pandas, CSV entier          181
+pandas, Parquet entier      303
+pandas, 3 colonnes          211
+pandas, colonnes + filtre    97
+Polars, paresseux            36
+DuckDB, SQL                  42

@@ -1,0 +1,5 @@
+repr  k  rappel  préc.  ratés
+mots  1  0.75    0.80  q4 q5 q10
+mots  3  0.90    0.33  q5
+car.  1  0.85    0.90  q4 q10
+car.  3  1.00    0.37  aucun

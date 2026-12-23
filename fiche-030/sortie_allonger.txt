@@ -1,0 +1,10 @@
+  plante variete  semaine  hauteur_cm
+0    P01   Renan        1        12.1
+4    P01   Renan        2        25.4
+8    P01   Renan        3        42.5
+1    P02   Renan        1        10.8
+4 -> 12 lignes
+semaine     1     2     3
+variete                  
+Apache   12.3  27.9  45.0
+Renan    11.4  23.7  40.2

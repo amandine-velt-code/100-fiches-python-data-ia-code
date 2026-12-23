@@ -1,0 +1,2 @@
+sélection avant : 0.85
+dans le pipeline : 0.53

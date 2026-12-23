@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-22T14:57:29+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "29ecdf5a-9def-4cf9-9eed-4cfa0ace1a94",
+ "cout_usd": 0.0028472000000000003,
+ "duree_ms": 1811,
+ "jetons": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 696,
+  "output_tokens": 135
+ },
+ "cible": "appel1",
+ "empreinte_prompt": "ad667bf7f500cc8b049de095ff1bb103743e1797901d423ee712f9009b949b2e",
+ "prompt": {
+  "systeme": "Tu es l'assistant d'un service de conseil agronomique. Réponds en français,\nen deux phrases au plus, et dis « je ne sais pas » si la réponse n'est pas\nétablie. (Dans un vrai projet, ce bloc contiendrait plusieurs milliers de\ntokens de consignes et de documents de référence : c'est ce qui rend le cache\nrentable.)",
+  "message": "Qui cause le mildiou de la vigne ?"
+ },
+ "reponse": "Le mildiou de la vigne est causé par *Plasmopara viticola*, un oomycète (organisme apparenté aux algues brunes et non un vrai champignon) originaire d'Amérique du Nord. Il attaque les organes verts de la vigne, surtout par temps chaud et humide, en provoquant les « taches d'huile » sur les feuilles et le dessèchement des grappes."
+}

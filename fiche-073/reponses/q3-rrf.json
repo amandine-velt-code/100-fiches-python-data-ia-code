@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-22T15:54:46+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "91097ce0-c802-47e8-b763-67746eb8de3a",
+ "cout_usd": 0.014756,
+ "duree_ms": 1494,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1611,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 93
+ },
+ "cible": "q3-rrf",
+ "empreinte_prompt": "6aaad554f05ff00234d51b6a2dc833c5717339bd7e360027f134a7f12670f8e9",
+ "prompt": {
+  "systeme": "Classe les extraits du plus utile au moins utile pour répondre à la question. Ne réponds pas à la question. Rends chaque identifiant une fois.",
+  "message": "Question : Quelle concentration de MgCl2 ?\n[p13] Mélange de PCR pour 25 µL : 1,5 mM de MgCl2, 0,2 mM de chaque dNTP et 0,5 µM de chaque amorce.\n[p16] La température d'hybridation se règle environ 5 °C sous le Tm des amorces.\n[p24] Centrifuger la culture 10 min à 4 000 g pour récupérer les cellules.\n[p10] Conserver les extraits à −20 °C et préparer des aliquotes pour éviter les congélations répétées.\n[p11] Le chloroforme est toxique par inhalation : le manipuler sous sorbonne, avec des gants en nitrile.\n[p17] Toujours inclure un témoin négatif sans ADN pour repérer une contamination.\n[p03] Ajouter 700 µL de chloroforme, mélanger par retournement, puis centrifuger 10 min à 12 000 g.\n[p01] Broyer 100 mg de feuilles congelées dans l'azote liquide.\n[p20] Charger 5 µL de marqueur de taille à côté des échantillons pour estimer la longueur des fragments.\n[p06] Le tampon TE contient 10 mM de Tris-HCl et 1 mM d'EDTA, à pH 8,0.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "ordre": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "p13",
+       "p16",
+       "p24",
+       "p10",
+       "p11",
+       "p17",
+       "p03",
+       "p01",
+       "p20",
+       "p06"
+      ]
+     }
+    }
+   },
+   "required": [
+    "ordre"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "reponse": {
+  "ordre": [
+   "p13",
+   "p06",
+   "p16",
+   "p17",
+   "p20",
+   "p03",
+   "p10",
+   "p11",
+   "p24",
+   "p01"
+  ]
+ }
+}

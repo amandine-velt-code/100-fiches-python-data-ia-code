@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Avant chaque commit, quel que soit l'outil :
+# aucun secret ni donnée réelle, tests verts.
+set -eu  # pas de pipefail : grep -q coupe le tube
+interdits='(^|/)\.env$|^donnees/reelles/'
+if git diff --cached --name-only \
+     | grep -qE "$interdits"; then
+  echo "refusé : .env ou donnée réelle" >&2
+  exit 1
+fi
+python -m pytest -q || {
+  echo "refusé : tests en échec" >&2; exit 1; }

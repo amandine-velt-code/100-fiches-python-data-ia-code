@@ -1,0 +1,13 @@
+OK   quand traite-t-on la septoriose  ble.txt
+OK   que faire contre le mildiou      vigne.txt
+OK   que mesure la conductivité       sol.txt
+RATÉ quand semer les céréales         aucun
+Réponds avec ces extraits seulement et cite-les
+    [n]. Sinon, dis « je ne sais pas ».
+[1] (ble.txt) La septoriose est due à un
+    champignon. On la traite au printemps si les
+    pluies sont fréquentes.
+[2] (vigne.txt) On surveille les feuilles dès le
+    débourrement. On traite selon le modèle de
+    risque.
+Question : quand traite-t-on la septoriose

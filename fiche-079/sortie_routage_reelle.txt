@@ -1,0 +1,51 @@
+devis -> # Estimation pour le séquençage de 48 échantillons d'ARN
+
+Sans grille tarifaire précise de plateforme, voici une **estimation indicative** pour un RNA-seq standard (ARNm, librairies orientées, Illumina) :
+
+| Poste | Coût unitaire indicatif (HT) | Total pour 48 éch. |
+|---|---|---|
+| Contrôle qualité (Bioanalyzer/Fragment Analyzer) | 5 – 15 € | 240 – 720 € |
+| Préparation de librairies (poly-A, orientée) | 50 – 120 € | 2 400 – 5 760 € |
+| Séquençage (~20–30 M paires de reads, PE150) | 40 – 100 € | 1 920 – 4 800 € |
+| **Total séquençage brut** | **~100 – 230 €** | **≈ 4 500 – 11 000 € HT** |
+
+**Options qui changent le prix :**
+- **Déplétion ribosomique** (ARN total, lncRNA, bactéries) au lieu de la sélection poly-A : +30 à +80 €/échantillon.
+- **Profondeur** : 10 M reads pour un comptage simple, contre 50 M ou plus pour l'épissage alternatif ou les transcrits rares.
+- **3' RNA-seq** (QuantSeq, BRB-seq) : environ 30 à 60 €/échantillon tout compris, adapté à l'expression différentielle à grande échelle.
+- **Analyse bioinformatique** : souvent facturée à part, de 1 000 à 5 000 € pour un projet.
+- **Prestataire** : une plateforme académique (par ex. GeT-PlaGe ou une plateforme France Génomique) est souvent moins chère pour les unités INRAE qu'un prestataire commercial (Novogene, Eurofins…). Les tarifs commerciaux sont souvent proches de 100 à 150 €/échantillon pour 6 Gb.
+
+**Pour un devis plus précis, j'ai besoin de savoir :**
+1. Quel organisme étudiez-vous ? Est-ce un eucaryote avec ARN polyadénylé ou un procaryote ?
+2. Quel est l'objectif : expression différentielle, découverte de transcrits, petits ARN ?
+3. Quelle profondeur et quel type de lecture souhaitez-vous (SE/PE, longueur) ?
+4. Les librairies sont-elles à préparer par la plateforme ou déjà prêtes ?
+5. Avez-vous une plateforme ou un prestataire en tête ? Si vous avez sa grille tarifaire, je peux faire le chiffrage exact.
+incident -> Je n'ai trouvé aucune information sur le run R121 dans l'environnement : le répertoire de travail est vide et aucun fichier ne mentionne « R121 » dans les emplacements habituels (répertoire personnel, `/data`, `/scratch`, `/work`). Je ne peux donc pas vous dire ce que deviennent vos échantillons sans risquer de l'inventer.
+
+Pour que je puisse vous aider, il me faudrait l'un des éléments suivants :
+
+- **Le chemin du dossier du run** (par exemple `/chemin/vers/R121/`), pour que j'examine les logs, la samplesheet et les sorties partielles.
+- **Les logs ou le message d'erreur** (copiés-collés ici) : cela permet de savoir si l'échec vient du séquençage lui-même ou d'une étape d'analyse.
+- **Le type de run** (séquenceur Illumina, ONT, pipeline Nextflow/Snakemake…).
+
+En attendant, voici ce qui se passe généralement selon le type d'échec :
+
+1. **Échec pendant l'analyse bioinformatique** (démultiplexage, pipeline) : les données brutes sont en principe intactes. Il suffit de corriger le problème et de relancer, sans toucher aux échantillons.
+2. **Échec en cours de séquençage** (problème de flowcell, de fluidique, arrêt de l'instrument) : on peut parfois récupérer une partie des cycles ou des lectures. Sinon, les librairies restantes sont re-séquencées. La plateforme vous dira s'il reste assez de matériel.
+3. **Échec qualité** (faible rendement, Q30 bas) : il faut souvent relancer avec les mêmes librairies, aux frais de la plateforme si l'incident vient de l'instrument.
+
+Dans les cas 2 et 3, c'est la plateforme de séquençage qui peut confirmer l'état et la quantité de librairie restante pour vos échantillons. Si vous m'indiquez où trouver les fichiers du run, je peux faire le diagnostic.
+devis -> Je n'ai pas accès au système de facturation, donc je ne peux pas retrouver ni renvoyer la facture de juin moi-même. Mon rôle ici se limite à établir des chiffrages pour vos projets de séquençage.
+
+Pour obtenir une copie de votre facture, le plus simple est de contacter directement le service administratif ou comptable de la plateforme. Si vous leur écrivez, indiquez-leur :
+
+- le **numéro de facture** ou la référence du devis ou de la commande, si vous l'avez ;
+- la **période** concernée (juin 2026) ;
+- le **projet** ou l'**unité** à laquelle la prestation a été facturée.
+
+Si vous voulez, je peux vous aider à :
+- **rédiger le message** de demande au service comptable ;
+- **reconstituer le chiffrage** de la prestation de juin, à partir des caractéristiques du séquençage (technologie, nombre d'échantillons, profondeur, etc.), pour vérifier le montant.
+Routage : 6 appels, 6584 tokens, 33 s

@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-22T14:57:23+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "042054c2-5b43-4180-a272-0adb3fac664b",
+ "cout_usd": 0.007796000000000001,
+ "duree_ms": 1522,
+ "jetons": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 696,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 111
+ },
+ "cible": "appel1",
+ "empreinte_prompt": "ad667bf7f500cc8b049de095ff1bb103743e1797901d423ee712f9009b949b2e",
+ "prompt": {
+  "systeme": "Tu es l'assistant d'un service de conseil agronomique. Réponds en français,\nen deux phrases au plus, et dis « je ne sais pas » si la réponse n'est pas\nétablie. (Dans un vrai projet, ce bloc contiendrait plusieurs milliers de\ntokens de consignes et de documents de référence : c'est ce qui rend le cache\nrentable.)",
+  "message": "Qui cause le mildiou de la vigne ?"
+ },
+ "reponse": "Le mildiou de la vigne est causé par *Plasmopara viticola*, un oomycète (pseudo-champignon) originaire d'Amérique du Nord. Introduit en Europe vers 1878, il attaque les organes verts de la vigne (feuilles, grappes, rameaux) par temps chaud et humide."
+}

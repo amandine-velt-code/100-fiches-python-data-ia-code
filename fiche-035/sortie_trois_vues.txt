@@ -1,0 +1,4 @@
+        count  mean  std
+lignee                  
+L1         12  39.6  2.8
+L2         12  39.6  6.6

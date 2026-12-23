@@ -1,0 +1,4 @@
+reçus               175  (oct. 213, objectif —)
+délai médian (j)     14  (oct. 11, objectif 10)  ALERTE
+échecs (%)          4.1  (oct. 4.7, objectif 5)  ok
+en attente au 30/11 : 85

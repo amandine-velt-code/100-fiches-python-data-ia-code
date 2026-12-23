@@ -1,0 +1,10 @@
+Nous avons utilisé Claude Opus 5.6 (Anthropic,
+claude.ai), du 16/12/2026 au 18/12/2026, pour :
+relire le plan d'analyse, écrire le code de
+description, choisir le test ; Claude Sonnet 5.6
+(Anthropic, Claude Code), le 19/12/2026, pour :
+relire le script final. Vérifications : relu par les
+deux auteurs, sorties comparées en R et en Python,
+plan relu par un statisticien, valeur p recalculée à
+la main. Les auteurs ont relu et validé le code et
+le texte, et en assument la responsabilité.

@@ -1,0 +1,6 @@
+[[1. 0. 0.]
+ [0. 0. 1.]
+ [0. 1. 0.]
+ [0. 0. 1.]]
+['cepage_merlot' 'cepage_pinot' 'cepage_syrah']
+[0. 2. 1. 0.]

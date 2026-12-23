@@ -1,0 +1,3 @@
+3 sous-tâches
+19 échecs : relancer R118, expliquer R121.
+Orchestrateur : 5 appels, 335 tokens, 3 s

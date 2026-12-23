@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22T14:35:10+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "ca0b4a55-aed3-495c-89ef-d3baf7749e8e",
+ "cout_usd": 0.0327998,
+ "jetons": {
+  "entree": 2618,
+  "sortie": 1482
+ },
+ "cible": "E10",
+ "empreinte_prompt": "3477651f628c0c84c9afc5b025a7c5eac337eb5e4a9ba7bd9481b51f892735a7",
+ "reponse": {
+  "segments": [
+   {
+    "id": "E10-1",
+    "code": "CONSTAT",
+    "extrait": "il fait plus chaud, les récoltes sont plus précoces",
+    "justification": "La personne décrit ce qu'elle observe : plus de chaleur, des récoltes plus précoces et des rendements irréguliers. La phrase « personne le conteste » confirme ce qu'elle observe. Elle ne met en doute ni l'origine humaine ni la gravité du changement."
+   },
+   {
+    "id": "E10-2",
+    "code": "DOUTE",
+    "extrait": "Mais que ce soit l'homme qui fasse tout ça, j'en suis pas certain.",
+    "justification": "La personne doute de l'origine humaine (« le climat il a toujours bougé ») et juge qu'on exagère la gravité (« on exagère un peu »). Selon la règle 2, le code DOUTE l'emporte sur les autres."
+   },
+   {
+    "id": "E10-3",
+    "code": "ECONOMIE",
+    "extrait": "Moi je vends à terme une partie de la récolte pour sécuriser, et je stocke le reste",
+    "justification": "Le segment porte surtout sur les prix (marché mondial, Chicago), les ventes à terme, le stockage et le revenu. Dire que le prix ne dépend pas de la météo explique comment se forment les prix. Ce n'est pas un doute sur le changement climatique."
+   },
+   {
+    "id": "E10-4",
+    "code": "INSTITUTIONS",
+    "extrait": "on nous impose des choses au nom du climat, les surfaces d'intérêt écologique, la rotation obligatoire",
+    "justification": "Le segment est consacré à la réglementation : surfaces d'intérêt écologique, rotation obligatoire, interdiction de produits. Il critique aussi l'importation de produits soumis à moins de règles. On y entend un sentiment d'injustice (« deux poids deux mesures »), mais ce sont les règles qui occupent l'essentiel du segment."
+   },
+   {
+    "id": "E10-5",
+    "code": "AVENIR",
+    "extrait": "Les terres, je vais les louer à un jeune du coin, il s'installe.",
+    "justification": "Le segment parle de la retraite prévue dans deux ans et de la reprise des terres par un jeune qui s'installe. C'est donc la transmission de l'exploitation."
+   },
+   {
+    "id": "E10-6",
+    "code": "ADAPTATION",
+    "extrait": "je fais du semis direct sur une partie, sans labour, ça garde l'humidité dans le sol",
+    "justification": "La personne décrit des pratiques qu'elle a changées pour faire face au climat : semis direct sans labour pour garder l'humidité, blés précoces pour éviter les coups de chaud de juin."
+   }
+  ]
+ }
+}

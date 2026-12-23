@@ -1,0 +1,12 @@
+   region   moy     n
+   Alsace 18.89 35544
+ Bretagne 20.40 38508
+    Corse 23.89 41454
+Normandie 19.42 32573
+Occitanie 22.41 37016
+pandas   148 ms
+Polars     9 ms
+DuckDB    18 ms
+Parquet SCAN [mesures.parquet]
+PROJECT 3/5 COLUMNS
+SELECTION: (col("instant").dt.month() == 7)

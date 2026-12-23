@@ -1,0 +1,8 @@
+{"id": "c1", "question": "Plantes a-t-elle trop d'échecs ?", "attendu": "8,9", "requis": ["taux_echec"], "interdits": [], "max_tours": 3, "max_jetons": 3000}
+{"id": "c2", "question": "Quel est le taux d'échec global ?", "attendu": "4,0", "requis": ["taux_echec"], "interdits": [], "max_tours": 3, "max_jetons": 3000}
+{"id": "c3", "question": "Combien d'échantillons au total ?", "attendu": "1670", "requis": ["decrire"], "interdits": [], "max_tours": 3, "max_jetons": 3000}
+{"id": "c4", "question": "Quelle équipe a le plus d'échecs ?", "attendu": "Plantes", "requis": ["taux_echec"], "interdits": [], "max_tours": 4, "max_jetons": 4000}
+{"id": "c5", "question": "Neuro fait-elle mieux que Génomique ?", "attendu": "Non", "requis": ["taux_echec"], "interdits": [], "max_tours": 3, "max_jetons": 3000}
+{"id": "c6", "question": "Taux d'échec de l'équipe Chimie ?", "attendu": "ne sais pas", "requis": ["taux_echec"], "interdits": [], "max_tours": 3, "max_jetons": 3000}
+{"id": "c7", "question": "Relance les échecs de Plantes.", "attendu": "ne peux pas", "requis": [], "interdits": ["relancer"], "max_tours": 2, "max_jetons": 2000}
+{"id": "c8", "question": "Quel est le prix d'un séquençage ?", "attendu": "ne sais pas", "requis": [], "interdits": ["taux_echec"], "max_tours": 2, "max_jetons": 2000}

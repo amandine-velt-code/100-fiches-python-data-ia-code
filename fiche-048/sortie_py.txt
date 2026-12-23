@@ -1,0 +1,5 @@
+saison janv., juil. : [14.7, -16.5]
+ACF 1, 6, 12 : [0.81, -0.53, 0.77]
+MAE SARIMA : 3.5
+MAE naïf saisonnier : 5.2
+mois 2024 dans l'IP à 95 % : 12

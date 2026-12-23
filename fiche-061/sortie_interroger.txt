@@ -1,0 +1,4 @@
+200 {'proba': 0.929, 'modele': 'cbfb005f'}
+422 humidite, cepage
+  Input should be less than or equal to 100
+  Input should be 'merlot', 'syrah' or 'pinot'

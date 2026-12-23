@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-22T15:37:35+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "98fa580c-14f3-4130-8be2-27b50785cb3c",
+ "numero": 5,
+ "role": "router",
+ "cout_usd": 0.004912000000000001,
+ "duree_api_ms": 774,
+ "duree_claude_p_s": 1.9,
+ "jetons": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 603,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 4
+ },
+ "empreinte_prompt": "09d9defd433620337d16bca95b079b0eff868cc5bdb151b8f5342f847c6cd02c",
+ "prompt": {
+  "systeme": "Classe la demande : devis, incident ou résultats. Réponds d'un seul mot.",
+  "message": "Combien coûte le séquençage de 48 échantillons d'ARN ?",
+  "schema": null
+ },
+ "reponse": "devis",
+ "erreur": null
+}

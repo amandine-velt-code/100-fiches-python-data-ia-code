@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-22T15:06:45+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "746f8ffc-9e37-4e39-b8f6-6b34527516e7",
+ "cout_usd": 0.0078806,
+ "duree_ms": 1103,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 770,
+  "cache_read_input_tokens": 563,
+  "output_tokens": 80
+ },
+ "cible": "q5",
+ "empreinte_prompt": "bde9deeea2f5044a216d279797c14fd1d63b3d9b15e9c6c1d275e136dbd97b8b",
+ "prompt": {
+  "systeme": "Fidèle = toute affirmation est dans les extraits. Ignore ce que tu sais.",
+  "message": "Question : Quand tailler les vignes ?\n[vigne-taille] La vigne se taille pendant le repos hivernal, entre décembre et mars.\n[vigne-mildiou] Le mildiou de la vigne progresse après la pluie. On surveille les feuilles dès le débourrement.\n[sol-tasse] Un sol tassé retient mal l'eau et gêne les racines. On évite de rouler sur un sol humide.\nRéponse : Pendant le repos hivernal, entre décembre et mars [vigne-taille].",
+  "schema": {
+   "type": "object",
+   "title": "Verdict",
+   "properties": {
+    "hors_extraits": {
+     "type": "array",
+     "title": "Hors Extraits",
+     "items": {
+      "type": "string"
+     }
+    },
+    "fidele": {
+     "type": "boolean",
+     "title": "Fidele"
+    }
+   },
+   "additionalProperties": false,
+   "required": [
+    "hors_extraits",
+    "fidele"
+   ]
+  }
+ },
+ "reponse": {
+  "hors_extraits": [],
+  "fidele": true
+ }
+}

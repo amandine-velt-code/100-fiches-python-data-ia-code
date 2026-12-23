@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-22T15:55:20+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "799f0163-8fd6-4a00-8e43-702e91f44cd3",
+ "cout_usd": 0.014988,
+ "duree_ms": 1256,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1640,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 93
+ },
+ "cible": "q8-inv",
+ "empreinte_prompt": "fd89e80c461bcdb327f824585d4ebe9f4322a4c72d2c5ab5a58821097363a843",
+ "prompt": {
+  "systeme": "Classe les extraits du plus utile au moins utile pour répondre à la question. Ne réponds pas à la question. Rends chaque identifiant une fois.",
+  "message": "Question : Comment éviter de contaminer la PCR ?\n[p23] Suivre la croissance à 600 nm : on récolte la culture quand la DO600 atteint 0,6.\n[p02] Ajouter 700 µL de tampon CTAB préchauffé et incuber 30 min à 65 °C.\n[p28] La hotte à flux laminaire se nettoie à l'éthanol à 70 % avant et après usage.\n[p04] Précipiter l'ADN avec un volume d'isopropanol froid, puis laver le culot à l'éthanol à 70 %.\n[p20] Charger 5 µL de marqueur de taille à côté des échantillons pour estimer la longueur des fragments.\n[p03] Ajouter 700 µL de chloroforme, mélanger par retournement, puis centrifuger 10 min à 12 000 g.\n[p06] Le tampon TE contient 10 mM de Tris-HCl et 1 mM d'EDTA, à pH 8,0.\n[p17] Toujours inclure un témoin négatif sans ADN pour repérer une contamination.\n[p13] Mélange de PCR pour 25 µL : 1,5 mM de MgCl2, 0,2 mM de chaque dNTP et 0,5 µM de chaque amorce.\n[p10] Conserver les extraits à −20 °C et préparer des aliquotes pour éviter les congélations répétées.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "ordre": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "p23",
+       "p02",
+       "p28",
+       "p04",
+       "p20",
+       "p03",
+       "p06",
+       "p17",
+       "p13",
+       "p10"
+      ]
+     }
+    }
+   },
+   "required": [
+    "ordre"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "reponse": {
+  "ordre": [
+   "p17",
+   "p28",
+   "p10",
+   "p13",
+   "p06",
+   "p20",
+   "p04",
+   "p03",
+   "p02",
+   "p23"
+  ]
+ }
+}

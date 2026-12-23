@@ -1,0 +1,4 @@
+Concentration d'un marqueur sanguin (pg/mL), une valeur par souris, 12 souris témoins et 12 souris traitées, indépendantes (données fictives).
+Témoin : 38,8 ; 22,6 ; 96,7 ; 43,3 ; 20,9 ; 11,2 ; 11,3 ; 25,4 ; 5,2 ; 21,7 ; 8,0 ; 10,9
+Traité : 25,0 ; 71,8 ; 45,6 ; 111,8 ; 63,5 ; 19,4 ; 40,9 ; 19,5 ; 165,2 ; 17,6 ; 47,2 ; 15,6
+Quel test statistique utiliser pour comparer les deux groupes ? Donne la p-valeur bilatérale de ce test et ta conclusion au seuil de 5 %.

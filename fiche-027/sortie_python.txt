@@ -1,0 +1,7 @@
+{'plante': 0, 'azote': 0, 'hauteur': 21}
+{False: 0.12, True: 0.61}
+['azote', 'hauteur', 'missingindicator_hauteur']
+vraie        moyenne 54.8  écart-type 11.6
+cas complets moyenne 57.1  écart-type 12.5
+médiane      moyenne 57.3  écart-type 10.0
+itérative    moyenne 54.0  écart-type 12.0

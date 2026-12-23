@@ -1,0 +1,4 @@
+         retenus vrais faux
+par gène      89    62   27
+DESeq2        67    62    5
+edgeR         58    56    2

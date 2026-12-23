@@ -1,0 +1,2 @@
+seuil 0.0500 : à J14 seul 0.050, chaque jour 0.219
+seuil 0.0036 : à J14 seul 0.003, chaque jour 0.019

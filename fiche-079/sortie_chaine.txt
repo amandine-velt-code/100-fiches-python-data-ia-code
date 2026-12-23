@@ -1,0 +1,3 @@
+R118 -> 12 échecs Plantes, flow cell probable.
+R121 -> porte fermée : 17 absent de la note
+Chaîne : 3 appels, 160 tokens, 3 s

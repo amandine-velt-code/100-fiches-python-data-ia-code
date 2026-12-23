@@ -1,0 +1,4 @@
+git init
+git add .
+git status --short
+git commit -q -m "Premier état du projet"

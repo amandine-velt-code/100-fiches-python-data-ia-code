@@ -1,0 +1,12 @@
+(8, 6)
+  plante parcelle variete       date  hauteur_cm azote
+0    P01        A   Renan 2026-05-04        42.5   oui
+1    P02        A   Renan 2026-05-04        38.0   non
+2    P03        A  Apache 2026-05-04        45.1   oui
+plante                   str
+parcelle                 str
+variete                  str
+date          datetime64[us]
+hauteur_cm           float64
+azote                    str
+dtype: object

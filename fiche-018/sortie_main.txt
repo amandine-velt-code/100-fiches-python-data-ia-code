@@ -1,0 +1,3 @@
+module chargé, __name__ = analyse.mesures
+Moyenne : 51.7 cm
+Seuil importé : 45.0

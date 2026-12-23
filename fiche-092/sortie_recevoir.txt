@@ -1,0 +1,2 @@
+eau/2026-01.parquet 31677 octets : OK
+eau/2026-03.parquet 31678 octets : DIFFÉRENT

@@ -1,0 +1,8 @@
+rapport.html : Bilan 2026-11, toutes équipes
+  175 reçus, délai médian 14 j, échecs 4,1 %.
+  Données : SHA-256 6449e442a8a0.
+rapport-Plantes.html : Bilan 2026-11, Plantes
+  45 reçus, délai médian 15 j, échecs 4,9 %.
+rapport-Neuro.html : Bilan 2026-11, Neuro
+  23 reçus, délai médian 15 j, échecs 4,4 %.
+rapport_r*.html : 3 sur 3 identiques à Python.

@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-22T16:26:26+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "68a5829b-99c5-472f-99cf-aa9e9751418d",
+ "duree_ms": 11427,
+ "cout_usd": 0.0257136,
+ "jetons": {
+  "entree": 1630,
+  "sortie": 1269
+ },
+ "cible": "q3",
+ "essai": 8,
+ "empreinte_prompt": "1990c7d328811b86f71823bd479ebf2c577e684ebb35ea9c64503f0fddfe1d57",
+ "prompt": {
+  "systeme": "Tu es statisticien et tu conseilles une chercheuse en biologie. Tu n'as aucun outil : fais les calculs toi-même. Les données sont fictives, pour un exemple pédagogique. Réponds uniquement selon le schéma JSON ; justification en une ou deux phrases.",
+  "message": "Concentration d'un marqueur sanguin (pg/mL), une valeur par souris, 12 souris témoins et 12 souris traitées, indépendantes (données fictives).\nTémoin : 38,8 ; 22,6 ; 96,7 ; 43,3 ; 20,9 ; 11,2 ; 11,3 ; 25,4 ; 5,2 ; 21,7 ; 8,0 ; 10,9\nTraité : 25,0 ; 71,8 ; 45,6 ; 111,8 ; 63,5 ; 19,4 ; 40,9 ; 19,5 ; 165,2 ; 17,6 ; 47,2 ; 15,6\nCompare les deux groupes avec un test de Mann-Whitney (Wilcoxon-Mann-Whitney). Donne la p-valeur bilatérale exacte de ce test et ta conclusion au seuil de 5 %."
+ },
+ "reponse": {
+  "test": "Mann-Whitney",
+  "p_valeur": 0.054,
+  "conclusion": "pas de différence significative",
+  "confiance": 75,
+  "justification": "Le groupe témoin a une somme des rangs de 116, donc U = 38 (et U' = 106) ; la valeur critique exacte bilatérale à 5 % pour 12 contre 12 est U ≤ 37, et la p-valeur exacte, estimée à la main sans logiciel à environ 0,054 (approximation normale corrigée : 0,053), est juste au-dessus de 0,05. Au seuil de 5 %, la différence n'est donc pas significative, de justesse, malgré des valeurs plutôt plus élevées chez les traitées."
+ }
+}

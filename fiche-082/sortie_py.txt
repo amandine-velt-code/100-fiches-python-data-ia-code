@@ -1,0 +1,7 @@
+lire_fichier  autorisé
+lire_fichier  refusé : hors du dossier
+supprimer     en attente : accord humain
+envoyer_mail  refusé : outil inconnu
+&lt;img src=x onerror=&quot;vol()&quot;&gt; P12 : 7,4
+[]
+[('P12', 7.4), ('P13', 6.9)]

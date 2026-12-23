@@ -1,0 +1,9 @@
+plante;parcelle;variete;date;hauteur_cm;azote
+P01;A;Renan;2026-05-04;42,5;oui
+P02;A;Renan;2026-05-04;38,0;non
+P03;A;Apache;2026-05-04;45,1;oui
+P04;B;Apache;2026-05-04;;non
+P05;B;Renan;2026-05-04;51,2;oui
+P06;B;Apache;2026-05-04;47,8;oui
+P07;C;Renan;2026-05-04;36,4;non
+P08;C;Apache;2026-05-04;44,9;non

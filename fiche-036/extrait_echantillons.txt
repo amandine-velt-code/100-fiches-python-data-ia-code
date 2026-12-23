@@ -1,0 +1,8 @@
+id,recu,rendu,equipe,resultat
+E00001,2026-01-05,2026-01-17,Génomique,ok
+E00002,2026-01-05,2026-01-23,Neuro,ok
+…
+E00062,2026-01-19,2026-01-28,Génomique,échec
+…
+E01669,2026-11-30,,Microbio,
+E01670,2026-11-30,,Microbio,

@@ -1,0 +1,9 @@
+blé colza ['orge', 'maïs']
+4 True
+inconnue
+  code = P01
+  hauteur = 43.0
+  espece = blé
+3 {'orge'}
+48.58
+lin

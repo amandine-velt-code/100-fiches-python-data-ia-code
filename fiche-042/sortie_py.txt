@@ -1,0 +1,9 @@
+t de Welch     p = 0.0120
+Mann-Whitney   p = 0.0145
+fleurie     non  oui
+traitement          
+azote         4    8
+temoin        9    3
+effectifs attendus : [6.5 5.5 6.5 5.5]
+chi-deux       p = 0.1013
+Fisher exact   p = 0.0995

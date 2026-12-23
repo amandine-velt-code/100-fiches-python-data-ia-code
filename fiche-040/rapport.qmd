@@ -1,0 +1,34 @@
+---
+title: "Plateforme de séquençage"
+lang: fr
+format: html
+embed-resources: true
+echo: false  # code masqué
+---
+
+```{python}
+#| tags: [parameters]
+equipe = "toutes équipes"  # par défaut
+mois = "2026-11"
+```
+
+```{python}
+import hashlib
+from calculs import charger, indicateurs
+d = charger("echantillons.csv")
+if equipe != "toutes équipes":
+    d = d[d["equipe"] == equipe]
+i = indicateurs(d, mois)
+fr = lambda x: f"{x:g}".replace(".", ",")
+with open("echantillons.csv", "rb") as f:
+    h = hashlib.sha256(f.read()).hexdigest()[:12]
+```
+
+## Bilan `{python} mois`, `{python} equipe`
+
+`{python} i["reçus"]` reçus,
+délai médian
+`{python} fr(i["délai médian (j)"])` j,
+échecs `{python} fr(i["échecs (%)"])` %.
+
+Données : SHA-256 `{python} h`.

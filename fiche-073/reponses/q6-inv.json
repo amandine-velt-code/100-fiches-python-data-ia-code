@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-22T15:55:08+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "00789468-f1e9-48e5-b32c-7b51dc1430ca",
+ "cout_usd": 0.014636,
+ "duree_ms": 1718,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1596,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 93
+ },
+ "cible": "q6-inv",
+ "empreinte_prompt": "a8feae5f1475d84c90292039db635bf547f4e32c18b829805969118c6367935e",
+ "prompt": {
+  "systeme": "Classe les extraits du plus utile au moins utile pour répondre à la question. Ne réponds pas à la question. Rends chaque identifiant une fois.",
+  "message": "Question : Comment se fait la stérilisation ?\n[p14] Ajouter la Taq polymérase en dernier, sur glace, à raison d'une unité par réaction.\n[p23] Suivre la croissance à 600 nm : on récolte la culture quand la DO600 atteint 0,6.\n[p28] La hotte à flux laminaire se nettoie à l'éthanol à 70 % avant et après usage.\n[p25] Le kit de miniprep lyse les bactéries par la soude et le SDS, puis purifie le plasmide sur colonne.\n[p17] Toujours inclure un témoin négatif sans ADN pour repérer une contamination.\n[p10] Conserver les extraits à −20 °C et préparer des aliquotes pour éviter les congélations répétées.\n[p21] Les bactéries poussent une nuit à 37 °C sur milieu LB gélosé avec 100 µg/mL d'ampicilline.\n[p11] Le chloroforme est toxique par inhalation : le manipuler sous sorbonne, avec des gants en nitrile.\n[p16] La température d'hybridation se règle environ 5 °C sous le Tm des amorces.\n[p22] Stériliser milieux et verrerie à l'autoclave, 20 min à 121 °C.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "ordre": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "p14",
+       "p23",
+       "p28",
+       "p25",
+       "p17",
+       "p10",
+       "p21",
+       "p11",
+       "p16",
+       "p22"
+      ]
+     }
+    }
+   },
+   "required": [
+    "ordre"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "reponse": {
+  "ordre": [
+   "p22",
+   "p28",
+   "p17",
+   "p21",
+   "p11",
+   "p25",
+   "p10",
+   "p23",
+   "p14",
+   "p16"
+  ]
+ }
+}

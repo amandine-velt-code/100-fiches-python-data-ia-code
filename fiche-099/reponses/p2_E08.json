@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22T14:34:45+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "f40f2d49-b6e9-4d6f-9c78-0059bc68f2f3",
+ "cout_usd": 0.0294634,
+ "jetons": {
+  "entree": 2636,
+  "sortie": 1315
+ },
+ "cible": "E08",
+ "empreinte_prompt": "8a2d6b5feb3c6094fe57c7ace67a2ea78c7b17c477beeea5f6d0756317564cb5",
+ "reponse": {
+  "segments": [
+   {
+    "id": "E08-1",
+    "code": "VECU",
+    "extrait": "Les voir partir dans le camion, euh, ça m'a fait quelque chose, je vous dis pas.",
+    "justification": "Le thème le plus développé est l'émotion : épuisement (« à bout ») et peine de voir partir un troupeau sélectionné pendant quinze ans. La vente des brebis est le contexte, pas le cœur du propos."
+   },
+   {
+    "id": "E08-2",
+    "code": "CONSTAT",
+    "extrait": "Les mares sont à sec en juillet, et les parcours, les collines, ils sont grillés",
+    "justification": "La personne décrit ce qu'elle observe : pluies concentrées en hiver, étés secs, mares à sec, parcours grillés."
+   },
+   {
+    "id": "E08-3",
+    "code": "ECONOMIE",
+    "extrait": "Avec moins de brebis il y a moins d'agneaux, donc moins de rentrées",
+    "justification": "Le segment porte sur les revenus en baisse, les charges fixes, un deuxième prêt de trésorerie et l'avertissement du comptable."
+   },
+   {
+    "id": "E08-4",
+    "code": "INSTITUTIONS",
+    "extrait": "Par contre les aides sécheresse, on les a touchées dix-huit mois après, quand le mal était fait.",
+    "justification": "Le segment est surtout consacré aux organismes et aides publiques : cellule d'accompagnement de la MSA et retard des aides sécheresse. Le soulagement exprimé reste secondaire."
+   },
+   {
+    "id": "E08-5",
+    "code": "ADAPTATION",
+    "extrait": "Des brebis d'une race plus rustique, qui marchent plus et qui mangent de tout.",
+    "justification": "La personne décrit des pratiques essayées : race plus rustique et pâturage des vignes en hiver chez un vigneron."
+   },
+   {
+    "id": "E08-6",
+    "code": "AVENIR",
+    "extrait": "Peut-être que je vendrai, peut-être que je ferai autre chose.",
+    "justification": "Le segment porte sur l'incertitude quant au maintien de l'exploitation dans cinq ans : vente possible ou reconversion."
+   }
+  ]
+ }
+}

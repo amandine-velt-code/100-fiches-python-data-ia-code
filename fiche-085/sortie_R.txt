@@ -1,0 +1,6 @@
+souris utilisées : 21
+écart traité-témoin : -1.15 g
+p par souris (IA) : 0.009
+p par cage (plan) : 0.080
+IC 95 % : [-2.52 ; 0.25] g
+Shapiro (résidus) : 0.87

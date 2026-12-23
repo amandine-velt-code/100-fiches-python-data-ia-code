@@ -1,0 +1,5 @@
+test_503_429_puis_200 PASSED
+test_404_sans_reessai PASSED
+test_120_s_abandon PASSED
+test_4_coupures PASSED
+4 passed

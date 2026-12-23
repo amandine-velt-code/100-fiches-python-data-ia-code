@@ -1,0 +1,9 @@
+« sécheresse et blé » :
+  0.92  le blé manque d'eau en juillet
+  0.92  la sécheresse réduit le rendement du blé
+« maladie de la vigne » :
+  0.99  la pluie favorise les maladies de la vigne
+  0.86  le mildiou attaque la vigne après la pluie
+« manque d'eau des céréales » :
+  0.98  le blé manque d'eau en juillet
+  0.80  la sécheresse réduit le rendement du blé

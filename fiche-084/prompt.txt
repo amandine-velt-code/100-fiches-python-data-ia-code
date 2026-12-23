@@ -1,0 +1,8 @@
+Voici mes données (sortie de str() ci-dessous) :
+24 souris dans 6 cages, traitement donné par
+cage, -99 = non mesuré. [dictionnaire du § 3]
+Ma question : [une phrase].
+Mon plan : [critère, modèle, seuil].
+Ne lance aucun test. Dis-moi si ce plan répond
+à la question, ce qui manque, et quelles
+valeurs du tableau te semblent suspectes.

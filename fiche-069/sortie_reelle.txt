@@ -1,0 +1,12 @@
+Le mildiou de la vigne est causé par *Plasmopara
+viticola*, un oomycète (pseudo-champignon)
+originaire d'Amérique du Nord. Introduit en Europe
+vers 1878, il attaque les organes verts de la
+vigne (feuilles, grappes, rameaux) par temps chaud
+et humide.
+                 appel 1  appel 2
+        entrée :       2        2 tokens
+ mise en cache :     696        0 tokens
+relue en cache :       0      696 tokens
+        sortie :     111      135 tokens
+  coût affiché : 0.00780  0.00285 $

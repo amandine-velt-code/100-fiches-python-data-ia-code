@@ -1,0 +1,11 @@
+                     LRT Df Pr(>Chisq)
+(1 | site:variete) 3.863  1      0.049
+ variete emmean    SE   df lower.CL upper.CL
+ Ref       7.64 0.315 6.58     6.89     8.40
+ V1        7.62 0.315 6.58     6.87     8.38
+ V2        8.22 0.315 6.58     7.47     8.98
+ V3        7.83 0.316 6.65     7.08     8.59
+  contrast estimate   df lower.CL upper.CL p.value
+1 V1 - Ref  -0.0237 14.8   -0.516    0.469  0.9938
+2 V2 - Ref   0.5796 14.8    0.087    1.072  0.0202
+3 V3 - Ref   0.1895 15.2   -0.305    0.684  0.6229

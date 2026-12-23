@@ -1,0 +1,9 @@
+F                                                [100%]
+======================= FAILURES =======================
+____________________ test_mm_en_cm _____________________
+test_convertir.py:10: in test_mm_en_cm
+    assert resultat == 45
+E   assert 4500 == 45
+=============== short test summary info ================
+FAILED test_convertir.py::test_mm_en_cm - assert 4500...
+1 failed in 0.01s

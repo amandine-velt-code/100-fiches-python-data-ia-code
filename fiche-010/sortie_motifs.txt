@@ -1,0 +1,7 @@
+['P01', 'P12']
+2026-03-14 2026 03
+[('P01', '42,5'), ('P12', '38')]
+P07 True
+P7a False
+x12 False
+trop d'espaces ici

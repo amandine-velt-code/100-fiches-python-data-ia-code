@@ -1,0 +1,10 @@
+Python 3.15.3 | pandas 3.1.2 | uid 10001
+180 mesures lues dans /donnees/mesures.csv
+         count   mean   max
+station                    
+Amont       60   9.46  13.6
+Aval        60  21.31  27.4
+Centre      60  14.16  18.5
+Absent : /donnees/mesures.csv (-v oublié ?)
+code de sortie : 1
+91599872

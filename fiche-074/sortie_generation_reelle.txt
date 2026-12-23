@@ -1,0 +1,6 @@
+q3 échec : exactitude
+q9 échec : citation
+q10 échec : refus exactitude citation
+q12 échec : refus
+q7 juge : False
+accord 9 sur 10

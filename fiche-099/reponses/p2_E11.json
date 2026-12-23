@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22T14:35:22+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "ca1d3fca-8928-439e-bf00-8b7f9f7e143c",
+ "cout_usd": 0.032397999999999996,
+ "jetons": {
+  "entree": 2609,
+  "sortie": 1462
+ },
+ "cible": "E11",
+ "empreinte_prompt": "982169be9a45af2b6d1c25d5b51d9b59381444021668b3c7995b002095f71084",
+ "reponse": {
+  "segments": [
+   {
+    "id": "E11-1",
+    "code": "INSTITUTIONS",
+    "extrait": "il y a eu un arrêté sécheresse, niveau crise, interdiction d'arroser sauf la nuit",
+    "justification": "Le segment est centré sur la réglementation publique (arrêté sécheresse, restrictions d'arrosage) et sur la démarche administrative de recours et de dérogation. La sécheresse est le contexte, mais le thème dominant est la règle et la réponse de l'administration."
+   },
+   {
+    "id": "E11-2",
+    "code": "CONSTAT",
+    "extrait": "la rivière à côté, elle était à sec en août, sur des kilomètres",
+    "justification": "La personne décrit des changements observés dans le milieu : baisse de la nappe, rivière à sec, poissons morts, et une situation qu'elle n'avait jamais vue."
+   },
+   {
+    "id": "E11-3",
+    "code": "ADAPTATION",
+    "extrait": "J'ai fait creuser une mare pour stocker l'eau de pluie de l'hiver",
+    "justification": "Le segment décrit des pratiques changées : stockage de l'eau de pluie, choix de cultures moins gourmandes en eau, plus de légumes d'hiver et décalage de la saison."
+   },
+   {
+    "id": "E11-4",
+    "code": "VECU",
+    "extrait": "Il y a un sentiment d'injustice, et ça, ça use plus que le boulot.",
+    "justification": "Le thème dominant est émotionnel : colère, sentiment d'injustice face aux golfs et aux gros irrigants, et usure. Les restrictions ne sont évoquées que comme cause de ce ressenti."
+   },
+   {
+    "id": "E11-5",
+    "code": "ECONOMIE",
+    "extrait": "J'ai emprunté pour m'installer, la serre, le tracteur, l'irrigation. Une saison ratée et je peux pas rembourser.",
+    "justification": "Le segment porte sur l'endettement : emprunts d'installation, risque de ne pas pouvoir rembourser, renégociation avec la banque et surcoût total."
+   },
+   {
+    "id": "E11-6",
+    "code": "AVENIR",
+    "extrait": "Si je devais recommencer je m'installerais peut-être ailleurs, plus au nord, là où il y a de l'eau.",
+    "justification": "La personne envisage le devenir de son exploitation : elle aurait pu s'installer ailleurs, mais décide de se maintenir sur place, en s'accrochant malgré l'incertitude."
+   }
+  ]
+ }
+}

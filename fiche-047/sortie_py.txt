@@ -1,0 +1,8 @@
+effet (e.-t.)  engrais      sem_c:engrais
+naïf           2.47 (0.50)  1.18 (0.29)
+intercept      2.47 (1.11)  1.18 (0.15)
++ pente        2.47 (1.11)  1.18 (0.26)
+       Group  sem_c
+Group   7.18   0.71
+sem_c   0.71   0.34
+résiduelle 1.39

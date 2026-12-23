@@ -1,0 +1,41 @@
+---
+title: "Séquençage, novembre 2026"
+format: dashboard
+embed-resources: true
+---
+
+```{python}
+from calculs import attentes, charger, indicateurs
+d = charger("echantillons.csv")
+i = indicateurs(d, "2026-11")
+o = indicateurs(d, "2026-10")  # octobre
+v = i["délai médian (j)"]  # np.float64
+```
+
+## Row {height=30%}
+
+::: {.valuebox icon="inbox"}
+Reçus (octobre : `{python} o["reçus"]`)
+
+`{python} i["reçus"]`
+:::
+
+```{python}
+#| content: valuebox
+#| title: "Délai médian (j), objectif 10"
+dict(value=f"{v:g}", icon="hourglass",
+     color="danger" if v > 10 else "success")
+```
+
+## Row
+
+```{python}
+#| title: Délai médian par mois de rendu
+m = d.groupby("mois_rendu")["delai"].median()
+m.plot(marker="o", figsize=(8, 3.5))
+```
+
+```{python}
+#| title: Les plus longues attentes
+attentes(d).set_index("id")
+```

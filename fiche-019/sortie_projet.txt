@@ -1,0 +1,7 @@
+test_moyenne_fixture PASSED [ 16%]
+test_moyenne_liste_vide PASSED [ 33%]
+test_en_cm[453-mm-45.3] PASSED [ 50%]
+test_en_cm[45.3-cm-45.3] PASSED [ 66%]
+test_en_cm[0.453-m-45.3] PASSED [ 83%]
+test_lire_hauteurs PASSED [100%]
+6 passed in 0.03s

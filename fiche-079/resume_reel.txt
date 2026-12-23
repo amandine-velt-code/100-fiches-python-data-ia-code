@@ -1,0 +1,7 @@
+                appels        tokens     durée (s)
+            écrit vrai  écrit   vrai   écrit  vrai
+chaîne          3    4    160   3814       3     4
+routage         5    6    168   6584       5    33
+orchestr.       5    7    335  10419       3    30
+relecteur       6    2    825   2168       6     4
+19 appels, 0,26 USD ; sans schéma : ```json 3 fois sur 3

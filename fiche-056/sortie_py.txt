@@ -1,0 +1,17 @@
+[[447   1]
+ [ 19  33]]
+              precision    recall  f1-score   support
+
+       saine       0.96      1.00      0.98       448
+      malade       0.97      0.63      0.77        52
+
+    accuracy                           0.96       500
+   macro avg       0.96      0.82      0.87       500
+weighted avg       0.96      0.96      0.96       500
+
+AUC ROC : 0.911
+AP (aire PR) : 0.821
+hasard en PR : 0.104
+seuil : 0.20
+[[438  10]
+ [ 13  39]]

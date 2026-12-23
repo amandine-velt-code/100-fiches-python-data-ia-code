@@ -1,0 +1,3 @@
+seuil 0.16 : pannes annoncées 12 / 17
+fausses alertes : 160 jours
+coût : 180000 € ; sans modèle : 340000 €

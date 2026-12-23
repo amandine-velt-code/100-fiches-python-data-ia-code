@@ -1,0 +1,6 @@
+Plante 1 : 42.5 cm, normale
+Plante 2 : 38.0 cm, normale
+Plante 3 : manquante
+Plante 4 : 81.2 cm, suspecte
+Plante 5 : 45.1 cm, haute
+Semaine 4 : 50.6 cm

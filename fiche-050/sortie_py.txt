@@ -1,0 +1,7 @@
+n par groupe : 63.8 -> 64
+puissance avec 12 par groupe : 0.22
+puissance simulée (64) : 0.81
+table 1 temoin azote temoin temoin azote azote
+table 2 temoin azote azote temoin temoin azote
+table 3 azote azote temoin temoin azote temoin
+table 4 temoin temoin temoin azote azote azote

@@ -1,0 +1,2 @@
+Moyenne : 40.5 cm
+Pas de moyenne (moyenne d'une liste vide)

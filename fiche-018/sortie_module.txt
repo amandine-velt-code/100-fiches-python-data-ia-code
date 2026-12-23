@@ -1,0 +1,2 @@
+module chargé, __name__ = __main__
+Test rapide : 45.0

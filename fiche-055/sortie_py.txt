@@ -1,0 +1,4 @@
+meilleur alpha : 10.0
+son score en VC : 0.975
+VC imbriquée : 0.977 ± 0.009
+test : 0.964

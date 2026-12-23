@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-22T15:55:50+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "be9ae1ed-090d-4bd7-9cad-4a98bfc0bc55",
+ "cout_usd": 0.0153,
+ "duree_ms": 1162,
+ "tokens": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1679,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 93
+ },
+ "cible": "q13-rrf",
+ "empreinte_prompt": "5548ec3b13b73ebe434d50b6cfaae94491b4f66a16ad473b6413a2032e96f4d2",
+ "prompt": {
+  "systeme": "Classe les extraits du plus utile au moins utile pour répondre à la question. Ne réponds pas à la question. Rends chaque identifiant une fois.",
+  "message": "Question : Comment savoir si l'extrait est propre ?\n[p10] Conserver les extraits à −20 °C et préparer des aliquotes pour éviter les congélations répétées.\n[p19] Le bromure d'éthidium (BET) est mutagène : préférer un colorant moins toxique et jeter les gels dans le fût dédié.\n[p04] Précipiter l'ADN avec un volume d'isopropanol froid, puis laver le culot à l'éthanol à 70 %.\n[p07] L'EDTA fixe le magnésium : privées de cet ion, les nucléases ne dégradent plus l'ADN.\n[p11] Le chloroforme est toxique par inhalation : le manipuler sous sorbonne, avec des gants en nitrile.\n[p20] Charger 5 µL de marqueur de taille à côté des échantillons pour estimer la longueur des fragments.\n[p27] Noter tout écart au protocole dans le cahier de laboratoire, le jour même.\n[p08] Mesurer l'absorbance à 260 et 280 nm ; un rapport A260/A280 compris entre 1,8 et 2,0 indique un ADN pur.\n[p15] Programme du thermocycleur : 3 min à 95 °C, puis 35 cycles de 30 s à 95 °C, 30 s à 58 °C et 1 min à 72 °C.\n[p03] Ajouter 700 µL de chloroforme, mélanger par retournement, puis centrifuger 10 min à 12 000 g.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "ordre": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "p10",
+       "p19",
+       "p04",
+       "p07",
+       "p11",
+       "p20",
+       "p27",
+       "p08",
+       "p15",
+       "p03"
+      ]
+     }
+    }
+   },
+   "required": [
+    "ordre"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "reponse": {
+  "ordre": [
+   "p08",
+   "p20",
+   "p04",
+   "p03",
+   "p07",
+   "p10",
+   "p15",
+   "p27",
+   "p11",
+   "p19"
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+code;espece;h
+P01;blé;42.5
+P02;orge;38.0
+
+P01 blé 43.5
+P02 orge 39.0

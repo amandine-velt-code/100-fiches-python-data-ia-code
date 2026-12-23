@@ -1,0 +1,4 @@
+devis -> Devis envoyé, sur la grille tarifaire ARN.
+incident -> Conservés, relancés une fois la cause connue.
+'facturation' -> transmis à un humain
+Routage : 5 appels, 168 tokens, 5 s

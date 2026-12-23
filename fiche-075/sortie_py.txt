@@ -1,0 +1,7 @@
+tour 0 : rendement({'parcelle': 'p12'})
+  -> erreur : KeyError('p12')
+tour 1 : rendement({'parcelle': 'P12'})
+  -> 7.4
+tour 1 : moyenne({})
+  -> 7.17
+Oui : 7,4 t/ha pour P12, contre 7,17 t/ha en moyenne.

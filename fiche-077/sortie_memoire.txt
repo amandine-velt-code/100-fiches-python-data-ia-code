@@ -1,0 +1,2 @@
+- Identifiants : E + 5 chiffres (ex. E00042).
+- Relance de E01518 refusée par l'opérateur.

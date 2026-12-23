@@ -1,0 +1,7 @@
+P01 | blé   |   42.5 cm
+P02 | orge  |   38.0 cm
+P03 | maïs  |   81.2 cm
+blé, orge, maïs
+True True
+True P01 .csv
+total=80.5

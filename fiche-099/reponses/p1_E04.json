@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22T14:31:27+00:00",
+ "outil": "claude -p (Claude Code 2.1.333), sans outils",
+ "modele": [
+  "claude-opus-5-5"
+ ],
+ "session_id": "84225245-36b1-4efc-acfd-bc1261184393",
+ "cout_usd": 0.027119200000000003,
+ "jetons": {
+  "entree": 2657,
+  "sortie": 799
+ },
+ "cible": "E04",
+ "empreinte_prompt": "f9a59520e6df5e4e206dbce3be1941eccac36d92a18aa0f598e478e9ba112d90",
+ "reponse": {
+  "segments": [
+   {
+    "id": "E04-1",
+    "code": "ADAPTATION",
+    "extrait": "j'ai tout de suite mis du goutte-à-goutte et du paillage partout, sur toutes les planches.",
+    "justification": "Le segment énumère des pratiques mises en place face à la chaleur et au manque d'eau : goutte-à-goutte, paillage, ombrières et décalage des horaires de travail."
+   },
+   {
+    "id": "E04-2",
+    "code": "CONSTAT",
+    "extrait": "Trente-huit degrés sous serre c'est plus du tout pareil que dehors, les tomates elles avortent",
+    "justification": "Le maraîcher décrit ce qu'il observe : canicules, effets de la chaleur sous serre sur les tomates et arrivée de nouveaux ravageurs (punaise)."
+   },
+   {
+    "id": "E04-3",
+    "code": "ECONOMIE",
+    "extrait": "Moi je me paie six cents euros par mois, euh, quand ça va bien.",
+    "justification": "Le segment porte sur les prix en vente directe, la baisse du pouvoir d'achat des clients, la perte de paniers et le faible revenu."
+   },
+   {
+    "id": "E04-4",
+    "code": "INSTITUTIONS",
+    "extrait": "pour le forage, il faut une autorisation, une étude, et la commune elle a mis deux ans à répondre.",
+    "justification": "Le segment parle des aides publiques (DJA), de l'autorisation administrative pour le forage, des délais de la commune et de la lourdeur des dossiers PAC."
+   },
+   {
+    "id": "E04-5",
+    "code": "VECU",
+    "extrait": "Je suis crevé. Physiquement, mais pas que.",
+    "justification": "Le maraîcher exprime sa fatigue physique et morale, un sentiment d'injustice et un doute sur le sens de son métier."
+   },
+   {
+    "id": "E04-6",
+    "code": "AVENIR",
+    "extrait": "Si dans cinq ans je me paie pas au moins le SMIC, j'arrête et je retourne salarié.",
+    "justification": "Le segment porte sur le maintien ou l'arrêt de l'exploitation dans cinq ans et sur le devenir des terres. Le revenu y sert de condition, mais le thème dominant reste la décision de continuer ou d'arrêter."
+   }
+  ]
+ }
+}

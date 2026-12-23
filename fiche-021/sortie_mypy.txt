@@ -1,0 +1,8 @@
+$ mypy .
+rapport.py:3: error: Argument 1 to "lire" has
+    incompatible type "str"; expected "Path"  [arg-type]
+rapport.py:4: error: Unsupported operand types for -
+    ("None" and "float")  [operator]
+rapport.py:4: note: Left operand is of type "float |
+    None"
+Found 2 errors in 1 file (checked 2 source files)

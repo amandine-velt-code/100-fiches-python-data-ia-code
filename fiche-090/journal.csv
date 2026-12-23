@@ -1,0 +1,5 @@
+"date","outil","objectif","decision","verification","commit","empreinte"
+"2026-12-16","Claude Opus 5.6 (Anthropic, claude.ai)","relire le plan d'analyse","plan figé avant les mesures","relu par les deux auteurs","a1b2c3d","a07cbef20df3"
+"2026-12-17","Claude Opus 5.6 (Anthropic, claude.ai)","écrire le code de description","-99 déclaré comme NA","sorties comparées en R et en Python","b4e5f6a","a07cbef20df3"
+"2026-12-18","Claude Opus 5.6 (Anthropic, claude.ai)","choisir le test","lm par cage, refus du t par souris","plan relu par un statisticien","c7d8e9f","a07cbef20df3"
+"2026-12-19","Claude Sonnet 5.6 (Anthropic, Claude Code)","relire le script final","aucune modification","valeur p recalculée à la main","d0e1f2a","a07cbef20df3"

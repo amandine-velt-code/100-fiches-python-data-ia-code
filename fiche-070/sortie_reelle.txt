@@ -1,0 +1,7 @@
+note P12, schéma d'api.py (2 appels) :
+  OK     P12 blé 2026-07-08 7.4 ['septoriose']
+  OK     P12 blé 2026-07-08 7.4 ['septoriose']
+note P7 (orge, sans date), même schéma (1 appel) :
+  OK     P7 blé 2026-12-22 6.1 []
+note P12, champs dans le prompt, sans schéma (1 appel) :
+  REFUS  (texte) : json_invalid

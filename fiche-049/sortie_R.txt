@@ -1,0 +1,5 @@
+méthode     découvertes  vraies  fausses
+none                143      94       49
+bonferroni           11      11        0
+holm                 11      11        0
+BH                   64      61        3

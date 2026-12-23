@@ -1,0 +1,4 @@
+somme des pH : 385782.18
+après la panne : 385782.18
+b écrit : database is locked
+b lit : 52128

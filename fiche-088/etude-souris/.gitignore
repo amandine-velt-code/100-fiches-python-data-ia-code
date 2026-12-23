@@ -1,0 +1,5 @@
+resultats/
+.venv/
+.Rhistory
+.Rproj.user/
+donnees/sensibles/

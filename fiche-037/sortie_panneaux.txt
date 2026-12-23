@@ -1,0 +1,1 @@
+['bar', 'scatter', 'scatter', 'scatter', 'scatter'] x2

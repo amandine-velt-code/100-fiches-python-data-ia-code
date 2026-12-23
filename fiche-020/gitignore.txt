@@ -1,0 +1,9 @@
+# Environnement Python (fiche 14)
+.venv/
+# Secrets (fiche 16) : jamais dans Git
+.env
+# Produit par le code, se régénère
+donnees/propres/
+resultats/
+__pycache__/
+*.egg-info/
