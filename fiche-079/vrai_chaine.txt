@@ -1,1 +1,1 @@
-Chaîne : 4 appels, 3814 tokens, 4 s
+Chaîne : 4 appels, 4119 tokens, 5 s

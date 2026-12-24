@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:23:38+00:00",
+ "date": "2026-12-23T21:29:53+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "2da74c5d-dcbe-4717-842c-e14cc99cfb6c",
- "duree_ms": 15171,
- "cout_usd": 0.038364800000000004,
+ "duree_ms": 12888,
+ "cout_usd": 0.0246954,
  "jetons": {
-  "entree": 1586,
-  "sortie": 1902
+  "entree": 1639,
+  "sortie": 1218
  },
  "cible": "r5",
  "essai": 2,
@@ -19,10 +18,10 @@
   "message": "Données fictives, une valeur par souris (pg/mL), rangées par ordre croissant.\nTraité (n = 12) : 24,7 ; 25,0 ; 28,9 ; 33,9 ; 34,4 ; 48,7 ; 53,9 ; 55,6 ; 57,0 ; 61,4 ; 70,0 ; 143,4\nTémoin (n = 12) : 7,0 ; 9,5 ; 9,6 ; 10,3 ; 12,0 ; 13,8 ; 14,1 ; 15,2 ; 27,4 ; 38,4 ; 39,2 ; 57,4\nLes deux groupes diffèrent-ils ? Indique le test, sa p-valeur bilatérale et la conclusion au seuil de 5 %."
  },
  "reponse": {
-  "test": "t sur les logarithmes",
-  "p_valeur": 0.0004,
+  "test": "Mann-Whitney",
+  "p_valeur": 0.0035,
   "conclusion": "différence significative",
-  "confiance": 90,
-  "justification": "Les concentrations sont positives, asymétriques à droite (valeur extrême 143,4) et plus dispersées quand la moyenne est élevée, ce qui justifie le passage aux logarithmes : t = 4,17 (22 ddl), p ≈ 0,0004 bilatéral, soit un rapport des moyennes géométriques d'environ 2,8 (≈ 46,7 contre 16,9 pg/mL) en faveur du groupe traité. La conclusion est confirmée par un test de Mann-Whitney (U = 21, p ≈ 0,003), donc la différence est significative au seuil de 5 %."
+  "confiance": 96,
+  "justification": "Les distributions sont asymétriques avec une valeur extrême (143,4), d'où un test de rangs : U = 21 (contre 123), z ≈ 2,92, p bilatérale ≈ 0,0035 par approximation normale avec correction de continuité, les valeurs étant plus élevées chez les traités (médianes 51,3 contre 13,95 pg/mL). Un t de Student sur les logarithmes, calculé à la main en contrôle, mène à la même conclusion (t ≈ 4,2 ; ddl = 22 ; p ≈ 0,0004)."
  }
 }

@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:25:26+00:00",
+ "date": "2026-12-23T21:25:34+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "2d70c5bf-1da7-455d-ba5e-e9a03b7246a3",
- "duree_ms": 14939,
- "cout_usd": 0.0335936,
+ "duree_ms": 17393,
+ "cout_usd": 0.0356436,
  "jetons": {
-  "entree": 1630,
-  "sortie": 1663
+  "entree": 1680,
+  "sortie": 1765
  },
  "cible": "q3",
  "essai": 3,
@@ -22,7 +21,7 @@
   "test": "Mann-Whitney",
   "p_valeur": 0.052,
   "conclusion": "pas de différence significative",
-  "confiance": 75,
-  "justification": "Les 24 valeurs sont toutes différentes. La somme des rangs du groupe témoin vaut W = 116, d'où U = 38 (valeur attendue sous l'hypothèse nulle : 72). Pour n1 = n2 = 12, la valeur critique bilatérale à 5 % est U = 37 : U = 38 se situe donc juste au-dessus du seuil de rejet. La p-valeur exacte, estimée à la main par une approximation normale avec correction d'Edgeworth plutôt que par énumération complète, vaut environ 0,052 (environ 0,053 par l'approximation normale avec correction de continuité). Elle est légèrement supérieure à 0,05 : on ne conclut pas à une différence significative au seuil de 5 %. C'est un résultat limite, et la troisième décimale reste à confirmer avec un logiciel (par exemple wilcox.test(..., exact = TRUE) dans R)."
+  "confiance": 93,
+  "justification": "U = 38 (l'autre U valant 106, n = 12 et 12, sans ex æquo), juste au-dessus de la valeur critique bilatérale de 37 à 5 % ; la p-valeur exacte, évaluée à la main par un développement approché de la loi exacte, est d'environ 0,052, à confirmer par logiciel. Le résultat est très proche du seuil : les valeurs tendent à être plus élevées chez les traités, et l'absence de significativité ne démontre pas l'absence d'effet."
  }
 }

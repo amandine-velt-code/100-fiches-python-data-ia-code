@@ -1,2 +1,2 @@
-tour 1 : 26 mots, juge : True
-Relecteur : 2 appels, 2168 tokens, 4 s
+tour 1 : 24 mots, juge : True
+Relecteur : 2 appels, 2498 tokens, 5 s

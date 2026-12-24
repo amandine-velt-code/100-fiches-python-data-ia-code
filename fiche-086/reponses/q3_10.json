@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:26:58+00:00",
+ "date": "2026-12-23T21:27:36+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "d05a01db-b479-4679-b000-87de2310164d",
- "duree_ms": 16096,
- "cout_usd": 0.03583360000000001,
+ "duree_ms": 16675,
+ "cout_usd": 0.0398236,
  "jetons": {
-  "entree": 1630,
-  "sortie": 1775
+  "entree": 1680,
+  "sortie": 1974
  },
  "cible": "q3",
  "essai": 10,
@@ -22,7 +21,7 @@
   "test": "Mann-Whitney",
   "p_valeur": 0.052,
   "conclusion": "pas de différence significative",
-  "confiance": 75,
-  "justification": "Comme il n'y a aucun ex-æquo, la somme des rangs est W = 116 pour le groupe témoin, donc U = 38 contre 106 pour le groupe traité (moyenne attendue de 72). La p-valeur bilatérale exacte vaut environ 0,052 ; elle est estimée à la main par l'approximation normale avec correction de continuité et d'Edgeworth, puis recoupée avec la valeur critique tabulée U ≤ 37 pour n = 12 et 12 à 5 %. Les valeurs tendent à être plus élevées chez les souris traitées, mais la différence n'est pas significative au seuil de 5 %, et un calcul exact par logiciel serait utile à ce point limite."
+  "confiance": 95,
+  "justification": "Sans ex aequo, U = 38 (l'autre U valant 106) pour n = 12 et 12, au-dessus de la valeur critique bilatérale exacte de 37 à 5 % ; la p-valeur exacte, calculée à la main par un développement d'Edgeworth de la loi de U et non par énumération, est d'environ 0,052. Le résultat est très proche du seuil : il ne démontre pas l'absence d'effet, les valeurs traitées tendant à être plus élevées (médianes 43,25 contre 21,3 pg/mL)."
  }
 }

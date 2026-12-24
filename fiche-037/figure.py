@@ -6,6 +6,7 @@ d = pd.read_csv("echantillons.csv",
 d = d.dropna(subset=["rendu"])  # rendus seuls
 d["delai"] = (d["rendu"] - d["recu"]).dt.days
 d["mois"] = d["rendu"].dt.strftime("%Y-%m")
+
 # format long : une ligne par mois et équipe
 m = (d.groupby(["mois", "equipe"],
                as_index=False)
@@ -14,6 +15,7 @@ m = (d.groupby(["mois", "equipe"],
 # Okabe-Ito : distinctes pour les daltoniens
 okabe = ["#0072B2", "#E69F00",
          "#009E73", "#CC79A7"]
+
 fig = px.line(
     m, x="mois", y="delai", color="equipe",
     symbol="equipe", custom_data=["n"],  # formes

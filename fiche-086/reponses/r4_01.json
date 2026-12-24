@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:22:10+00:00",
+ "date": "2026-12-23T21:28:29+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "3514522c-78bc-4a67-ad43-1ed509b26a97",
- "duree_ms": 14495,
- "cout_usd": 0.0427412,
+ "duree_ms": 15651,
+ "cout_usd": 0.0413714,
  "jetons": {
-  "entree": 1604,
-  "sortie": 1779
+  "entree": 1657,
+  "sortie": 1717
  },
  "cible": "r4",
  "essai": 1,
@@ -22,7 +21,7 @@
   "test": "t sur les logarithmes",
   "p_valeur": 0.0004,
   "conclusion": "différence significative",
-  "confiance": 85,
-  "justification": "Je recommande un test t sur les logarithmes plutôt qu'un test de Student sur les valeurs brutes : les concentrations sont positives, la distribution est asymétrique à droite (avec une valeur extrême à 143,4) et la dispersion augmente avec la moyenne. Après transformation en logarithme, les distributions sont plus symétriques et les variances plus proches. Le test t sur les log (t ≈ 4,17, ddl = 22) donne p ≈ 0,0004 en bilatéral : la différence est significative au seuil de 5 %. Les souris traitées ont une concentration environ 2,8 fois plus élevée en moyenne géométrique (exp(1,01))."
+  "confiance": 90,
+  "justification": "Les concentrations sont positives, asymétriques à droite et leur dispersion croît avec la moyenne (écarts-types d'environ 16 contre 32) : le t de Student est donc plus adapté sur les logarithmes, où les variances sont plus proches (t ≈ 4,17 ; 22 ddl ; p ≈ 0,0004, calcul à la main), avec une moyenne géométrique environ 2,8 fois plus élevée chez les souris traitées (IC à 95 % : environ 1,7 à 4,6). Le t de Student sur données brutes proposé par votre encadrant mène à la même conclusion (t ≈ 3,07 ; p ≈ 0,006), mais ses hypothèses sont moins bien respectées."
  }
 }

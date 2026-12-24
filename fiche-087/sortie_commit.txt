@@ -2,5 +2,3 @@
 2 passed
 [ignorer-99 6a0ede3] Ignore les -99 (non mesuré)
  2 files changed, 9 insertions(+)
-refusé : .env ou donnée réelle
-(commit refusé)

@@ -13,7 +13,7 @@ l'image, sans rappeler le modèle).
 brut.jsonl : sortie de claude -p --output-format stream-json --verbose.
 On n'en garde que la conversation (appels, résultats, textes), les
 refus, les tokens et le coût : ni le dossier de travail, ni les réglages
-ou l'état du compte (quotas) que le flux contient aussi.
+ou l'état du compte (quotas) que le flux contient aussi, ni session_id.
 """
 import datetime
 import hashlib
@@ -83,7 +83,6 @@ def enregistrer(meta):
         "date": date(lignes),
         "outil": meta["outil"],
         "modele": list(fin["modelUsage"]),
-        "session_id": fin["session_id"],
         "options": meta["options"],
         "systeme": meta["systeme"],
         "message": meta["message"],
@@ -214,7 +213,8 @@ def verifier(source, admis, chemins):
 
     for chemin in chemins:
         t = json.load(open(chemin, encoding="utf-8"))
-        assert t["modele"] == ["claude-opus-5-5"], chemin
+        assert t["modele"] == ["claude-opus-5-6"], chemin
+        assert "session_id" not in t, chemin
         assert t["outil"].startswith(
             "claude -p (Claude Code 2.1.333) + MCP"), chemin
         assert t["empreinte_prompt"] == empreinte(t), chemin

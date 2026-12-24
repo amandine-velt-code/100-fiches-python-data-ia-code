@@ -1,20 +1,19 @@
 {
- "date": "2026-12-22T15:37:49+00:00",
+ "date": "2026-12-23T21:27:48+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "4346459c-de00-4af6-98c1-85284a37174a",
  "numero": 6,
  "role": "devis",
- "cout_usd": 0.03004,
- "duree_api_ms": 12540,
- "duree_claude_p_s": 13.7,
+ "cout_usd": 0.02824,
+ "duree_api_ms": 10683,
+ "duree_claude_p_s": 12.1,
  "jetons": {
   "input_tokens": 2,
-  "cache_creation_input_tokens": 584,
+  "cache_creation_input_tokens": 639,
   "cache_read_input_tokens": 0,
-  "output_tokens": 1268
+  "output_tokens": 1156
  },
  "empreinte_prompt": "b10151c6fa5801d54a849c87ba9d883476d0a2ea0450843aed0dc4d5c4776403",
  "prompt": {
@@ -22,6 +21,6 @@
   "message": "Combien coûte le séquençage de 48 échantillons d'ARN ?",
   "schema": null
  },
- "reponse": "# Estimation pour le séquençage de 48 échantillons d'ARN\n\nSans grille tarifaire précise de plateforme, voici une **estimation indicative** pour un RNA-seq standard (ARNm, librairies orientées, Illumina) :\n\n| Poste | Coût unitaire indicatif (HT) | Total pour 48 éch. |\n|---|---|---|\n| Contrôle qualité (Bioanalyzer/Fragment Analyzer) | 5 – 15 € | 240 – 720 € |\n| Préparation de librairies (poly-A, orientée) | 50 – 120 € | 2 400 – 5 760 € |\n| Séquençage (~20–30 M paires de reads, PE150) | 40 – 100 € | 1 920 – 4 800 € |\n| **Total séquençage brut** | **~100 – 230 €** | **≈ 4 500 – 11 000 € HT** |\n\n**Options qui changent le prix :**\n- **Déplétion ribosomique** (ARN total, lncRNA, bactéries) au lieu de la sélection poly-A : +30 à +80 €/échantillon.\n- **Profondeur** : 10 M reads pour un comptage simple, contre 50 M ou plus pour l'épissage alternatif ou les transcrits rares.\n- **3' RNA-seq** (QuantSeq, BRB-seq) : environ 30 à 60 €/échantillon tout compris, adapté à l'expression différentielle à grande échelle.\n- **Analyse bioinformatique** : souvent facturée à part, de 1 000 à 5 000 € pour un projet.\n- **Prestataire** : une plateforme académique (par ex. GeT-PlaGe ou une plateforme France Génomique) est souvent moins chère pour les unités INRAE qu'un prestataire commercial (Novogene, Eurofins…). Les tarifs commerciaux sont souvent proches de 100 à 150 €/échantillon pour 6 Gb.\n\n**Pour un devis plus précis, j'ai besoin de savoir :**\n1. Quel organisme étudiez-vous ? Est-ce un eucaryote avec ARN polyadénylé ou un procaryote ?\n2. Quel est l'objectif : expression différentielle, découverte de transcrits, petits ARN ?\n3. Quelle profondeur et quel type de lecture souhaitez-vous (SE/PE, longueur) ?\n4. Les librairies sont-elles à préparer par la plateforme ou déjà prêtes ?\n5. Avez-vous une plateforme ou un prestataire en tête ? Si vous avez sa grille tarifaire, je peux faire le chiffrage exact.",
+ "reponse": "**Comptez environ 5 000 à 14 000 € HT pour 48 échantillons en RNA-seq classique** (ARNm polyA, ~30 M de paires de lectures, 2×150 pb), soit 100 à 300 € par échantillon, préparation des banques comprise.\n\nCe sont des ordres de grandeur, pas un devis : les tarifs varient selon le prestataire et l'année.\n\n| Approche | Par échantillon | Pour 48 |\n|---|---|---|\n| 3' RNA-seq (expression génique seule, 5-10 M lectures) | 40-100 € | 2 000-5 000 € |\n| ARNm polyA, ~30 M paires | 100-300 € | 5 000-14 000 € |\n| ARN total avec déplétion ribosomique, 40-50 M paires | 180-400 € | 9 000-19 000 € |\n| Petits ARN (miARN) | 100-250 € | 5 000-12 000 € |\n\nLe single-cell relève d'un tout autre budget, souvent plus de 1 000 € par échantillon.\n\n**Ce qui fait varier le prix**\n- **Profondeur :** 20-30 M de paires suffisent en général pour l'expression différentielle. L'épissage ou l'assemblage de novo en demandent davantage.\n- **Qualité et quantité d'ARN :** un ARN dégradé ou en faible quantité impose des kits plus chers.\n- **Prestataire :** une plateforme académique applique souvent un tarif réduit aux équipes publiques, et les grands prestataires privés sont parfois très compétitifs.\n\n**Postes souvent oubliés**\n- Extraction de l'ARN : 5-20 € par échantillon\n- Contrôle qualité (RIN, dosage) : 5-15 € par échantillon\n- Analyse bio-informatique : de 0 € en interne à plusieurs milliers d'euros\n- Transport en carboglace, stockage des données et TVA\n- Marge de 5 à 10 % pour les échantillons à refaire\n\nPour comparer les gènes exprimés entre conditions chez un organisme au génome bien annoté, le 3' RNA-seq est souvent le meilleur rapport qualité-prix. Sinon, l'ARNm polyA est le choix par défaut. Demandez 2 ou 3 devis à cahier des charges identique : nombre de paires garanti, type de banque, contrôle qualité inclus et conditions de reprise en cas d'échec.\n\nPour affiner, quels sont l'organisme, l'objectif (expression, isoformes, petits ARN) et l'état des échantillons (ARN déjà extrait ou non) ?",
  "erreur": null
 }

@@ -24,7 +24,7 @@ REPONSES = [
     'Voici le JSON : {"parcelle": "P9"}',
 ]
 
-# 3. Valider chacune (ignoré si api.py importe)
+# 3. Valider chacune (lancé seul, pas importé)
 if __name__ == "__main__":
     schema = Releve.model_json_schema()
     print("requis :", schema["required"])

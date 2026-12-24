@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22T15:43:44+00:00",
+ "date": "2026-12-23T21:40:50+00:00",
  "outil": "claude -p (Claude Code 2.1.333) + MCP (serveur_mcp.py, FastMCP 4.2.11)",
  "systeme": "Tu aides un service de séquençage.\nDeux phrases au plus. Chaque chiffre vient d'un\noutil, sinon dis que tu ne sais pas.",
  "message": "Plantes a-t-elle trop d'échecs ?",
@@ -30,7 +30,7 @@
  ],
  "options": [
   "--model",
-  "claude-opus-5-5",
+  "claude-opus-5-6",
   "--strict-mcp-config",
   "--tools",
   "",
@@ -48,10 +48,9 @@
   "--verbose"
  ],
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "19234d84-6b8f-4dbf-a1a4-37d5d9737725",
- "empreinte_prompt": "03d71f84fd9228fb70fcbf06b8c516a1f8cece08009211572c2f025b09cd43db",
+ "empreinte_prompt": "fcac4588ba4eae823a4fe46e3df5a425e5e4386e6c7377c5144be72e1ba256de",
  "outils_vus": [
   "StructuredOutput",
   "mcp__labo__decrire",
@@ -69,7 +68,7 @@
     "type": "tool_use",
     "name": "decrire",
     "input": {},
-    "id": "toolu_01TA8N2LQdLrsB6LuULqaPdv"
+    "id": "toolu_01FutF81WeypDeGiqRervgsn"
    }
   ],
   [
@@ -79,7 +78,7 @@
     "input": {
      "equipe": "Plantes"
     },
-    "id": "toolu_017jHKixyQsjwzM4dALV25Rf"
+    "id": "toolu_01BFkMzeHdiPVQezrnwvoBrG"
    },
    {
     "type": "tool_use",
@@ -87,7 +86,31 @@
     "input": {
      "equipe": "toutes"
     },
-    "id": "toolu_01UhUsY5KQ5Tvy1hQdBSzLte"
+    "id": "toolu_01WhVC9QUYgrR8zqUq9wxmxo"
+   },
+   {
+    "type": "tool_use",
+    "name": "taux_echec",
+    "input": {
+     "equipe": "Génomique"
+    },
+    "id": "toolu_011wZTbqdq2cS1sxYUZaKD7X"
+   },
+   {
+    "type": "tool_use",
+    "name": "taux_echec",
+    "input": {
+     "equipe": "Microbio"
+    },
+    "id": "toolu_01N34Uc7KbKQsgFcyhQ9SYpZ"
+   },
+   {
+    "type": "tool_use",
+    "name": "taux_echec",
+    "input": {
+     "equipe": "Neuro"
+    },
+    "id": "toolu_017J9vPKFnPgesR4qGXX71To"
    }
   ],
   [
@@ -99,24 +122,36 @@
      "taux": 8.9,
      "trop_eleve": true
     },
-    "id": "toolu_0142mkzQ2J8tnmwdWXLhefGL"
+    "id": "toolu_0153PFWV43FyUdP6SQNPG9BB"
    }
   ]
  ],
  "resultats": {
-  "toolu_01TA8N2LQdLrsB6LuULqaPdv": {
+  "toolu_01FutF81WeypDeGiqRervgsn": {
    "contenu": "1670 échantillons ; équipes : Génomique, Microbio, Neuro, Plantes",
    "erreur": false
   },
-  "toolu_017jHKixyQsjwzM4dALV25Rf": {
+  "toolu_01BFkMzeHdiPVQezrnwvoBrG": {
    "contenu": "8.9 % (417 échantillons)",
    "erreur": false
   },
-  "toolu_01UhUsY5KQ5Tvy1hQdBSzLte": {
+  "toolu_01WhVC9QUYgrR8zqUq9wxmxo": {
    "contenu": "4.0 % (1670 échantillons)",
    "erreur": false
   },
-  "toolu_0142mkzQ2J8tnmwdWXLhefGL": {
+  "toolu_011wZTbqdq2cS1sxYUZaKD7X": {
+   "contenu": "2.6 % (581 échantillons)",
+   "erreur": false
+  },
+  "toolu_01N34Uc7KbKQsgFcyhQ9SYpZ": {
+   "contenu": "1.5 % (412 échantillons)",
+   "erreur": false
+  },
+  "toolu_017J9vPKFnPgesR4qGXX71To": {
+   "contenu": "3.1 % (260 échantillons)",
+   "erreur": false
+  },
+  "toolu_0153PFWV43FyUdP6SQNPG9BB": {
    "contenu": "Structured output provided successfully",
    "erreur": false
   }
@@ -133,11 +168,11 @@
   "tool_use"
  ],
  "est_erreur": false,
- "duree_api_ms": 5718,
+ "duree_api_ms": 7489,
  "jetons": {
-  "entree": 4661,
-  "dont_cache_lu": 2907,
-  "sortie": 483
+  "entree": 5140,
+  "dont_cache_lu": 3015,
+  "sortie": 566
  },
- "cout_usd": 0.0242494
+ "cout_usd": 0.028899
 }

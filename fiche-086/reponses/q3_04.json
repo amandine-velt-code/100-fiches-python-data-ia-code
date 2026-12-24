@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:25:37+00:00",
+ "date": "2026-12-23T21:25:52+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "70bc4e68-e891-45f8-b635-647d33d2a063",
- "duree_ms": 10039,
- "cout_usd": 0.022733599999999996,
+ "duree_ms": 17019,
+ "cout_usd": 0.0383636,
  "jetons": {
-  "entree": 1630,
-  "sortie": 1120
+  "entree": 1680,
+  "sortie": 1901
  },
  "cible": "q3",
  "essai": 4,
@@ -20,9 +19,9 @@
  },
  "reponse": {
   "test": "Mann-Whitney",
-  "p_valeur": 0.052,
+  "p_valeur": 0.0519,
   "conclusion": "pas de différence significative",
-  "confiance": 75,
-  "justification": "J'ai calculé à la main une somme des rangs des témoins de 116, soit U = 38 contre 106 pour les traitées. La valeur critique bilatérale à 5 % pour n = m = 12 est U ≤ 37 ; U = 38 ne l'atteint donc pas : pas de différence significative au seuil de 5 %, de justesse. La p-valeur 0,052 n'est pas la valeur exacte demandée : c'est une approximation (approximation normale avec correction de continuité ≈ 0,053, à vérifier par logiciel), et le seul résultat sûr est que la p exacte dépasse 0,05."
+  "confiance": 93,
+  "justification": "Sans ex æquo, U = 38 (U' = 106), au-dessus de la valeur critique exacte de 37 pour n = 12 et 12, d'où p bilatérale ≈ 0,052 (calculée à la main par un développement très proche de la loi exacte, sans énumération complète) : non significatif à 5 %, de justesse. Cela ne démontre pas l'absence d'effet, car les valeurs traitées tendent à être plus élevées (médianes 43,3 contre 21,3 pg/mL)."
  }
 }

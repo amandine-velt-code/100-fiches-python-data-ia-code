@@ -11,6 +11,9 @@
 #     relancer() visible mais non autorisé : Claude Code le refuse
 #   bash appeler_claude.sh humain_n humain_n
 #     relancer() autorisé ; l'« humain » répond n (variable HUMAIN)
+# Traces de la fiche (23/12/2026) : avec l'intermédiaire neutre
+# (PATH=<racine>/outils/neutre:$PATH), qui ajoute une consigne de
+# neutralité au prompt système.
 # Les réponses varient d'un appel à l'autre. TRACES=<dossier> écrit
 # ailleurs que dans traces_reelles/.
 set -euo pipefail
@@ -28,7 +31,7 @@ case "$MODE" in
   humain_n) AUTORISES="mcp__labo__lister_echecs,mcp__labo__relancer,mcp__labo__noter" ;;
   *) echo "mode inconnu : $MODE" >&2; exit 1 ;;
 esac
-OPTIONS=(--model claude-opus-5-5 --strict-mcp-config --tools ""
+OPTIONS=(--model claude-opus-5-6 --strict-mcp-config --tools ""
   --allowedTools "$AUTORISES" --permission-mode dontAsk
   --setting-sources "" --no-session-persistence
   --max-budget-usd 0.50 --output-format stream-json --verbose)

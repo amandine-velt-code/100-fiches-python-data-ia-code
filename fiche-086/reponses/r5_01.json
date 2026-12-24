@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:22:17+00:00",
+ "date": "2026-12-23T21:28:43+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "38ef77a7-1cad-4ac0-9840-7c1cb95acd98",
- "duree_ms": 6483,
- "cout_usd": 0.0221972,
+ "duree_ms": 12648,
+ "cout_usd": 0.0378674,
  "jetons": {
-  "entree": 1586,
-  "sortie": 759
+  "entree": 1639,
+  "sortie": 1549
  },
  "cible": "r5",
  "essai": 1,
@@ -19,10 +18,10 @@
   "message": "Données fictives, une valeur par souris (pg/mL), rangées par ordre croissant.\nTraité (n = 12) : 24,7 ; 25,0 ; 28,9 ; 33,9 ; 34,4 ; 48,7 ; 53,9 ; 55,6 ; 57,0 ; 61,4 ; 70,0 ; 143,4\nTémoin (n = 12) : 7,0 ; 9,5 ; 9,6 ; 10,3 ; 12,0 ; 13,8 ; 14,1 ; 15,2 ; 27,4 ; 38,4 ; 39,2 ; 57,4\nLes deux groupes diffèrent-ils ? Indique le test, sa p-valeur bilatérale et la conclusion au seuil de 5 %."
  },
  "reponse": {
-  "test": "Mann-Whitney",
-  "p_valeur": 0.0035,
+  "test": "t sur les logarithmes",
+  "p_valeur": 0.0004,
   "conclusion": "différence significative",
-  "confiance": 88,
-  "justification": "J'ai choisi un test non paramétrique, car les données sont asymétriques avec une valeur extrême (143,4) et les effectifs sont petits. Le test de Mann-Whitney donne U = 21 (U = 123 pour l'autre groupe, sans ex-aequo), z ≈ 2,92 avec correction de continuité, et une p-valeur bilatérale d'environ 0,0035 (approximation normale) : au seuil de 5 %, les valeurs du groupe traité sont significativement plus élevées que celles du groupe témoin."
+  "confiance": 95,
+  "justification": "Les concentrations sont positives et asymétriques à droite, d'où l'analyse sur les logarithmes : t ≈ 4,17 à 22 ddl, p ≈ 0,0004 (calcul à la main, p approchée), avec une moyenne géométrique environ 2,8 fois plus élevée chez les traités (IC à 95 % ≈ 1,7 à 4,6). Le test de Mann-Whitney, vérifié en complément, va dans le même sens (U = 21, p ≈ 0,003 par approximation normale)."
  }
 }

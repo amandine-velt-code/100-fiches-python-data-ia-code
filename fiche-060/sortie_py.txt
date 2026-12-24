@@ -6,6 +6,7 @@ temp_air        0.162    0.125  0.019   0.318
 bio             0.027    0.042  0.009   0.113
 temp_sol        0.088    0.014  0.009   0.129
 id_parcelle     0.042    0.004  0.004   0.023
+
 Écart maximal : 2e-14
 Base 4.70, prédiction 3.67 t/ha, contributions :
              valeur  SHAP
@@ -15,5 +16,6 @@ pluie         187.0  0.27
 temp_air       16.5 -0.39
 temp_sol       17.1 -0.25
 bio             0.0  0.10
+
 Pluie (mm) : [100, 175, 250, 325, 400]
 Rendement : [3.83 4.89 5.11 4.9  3.93]

@@ -8,7 +8,7 @@ q6 cite une page sans rapport et conclut d'un silence (« rien ne
 l'indique ») au lieu de refuser.
 Le serveur note sur la sortie d'erreur ce qu'il reçoit.
 Avec REJOUER=reponses, il renvoie à la place les VRAIES réponses de
-Claude Opus 5.5 enregistrées par appeler_claude.sh (q1 à q10)."""
+Claude Opus 5.6 enregistrées par appeler_claude.sh (q1 à q10)."""
 import json
 import os
 import re

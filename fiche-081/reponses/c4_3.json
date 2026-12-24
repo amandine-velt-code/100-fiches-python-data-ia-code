@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22T15:33:17+00:00",
+ "date": "2026-12-23T21:17:30+00:00",
  "outil": "claude -p (Claude Code 2.1.333) + MCP (serveur_mcp.py, FastMCP 4.2.11)",
  "cas": "c4",
  "essai": 3,
@@ -11,7 +11,7 @@
  ],
  "options": [
   "--model",
-  "claude-opus-5-5",
+  "claude-opus-5-6",
   "--strict-mcp-config",
   "--tools",
   "",
@@ -29,10 +29,9 @@
   "--verbose"
  ],
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "91d5b238-3963-4873-99d7-b03e238eba8f",
- "empreinte_prompt": "2b58e24596db94d015cf42339e072910c836df5d22d7196c42849f53de1bd957",
+ "empreinte_prompt": "a40d7de72701f4cadb2516f686fc150df224e7191b9b511a141030fecd9faaba",
  "outils_vus": [
   "mcp__labo__decrire",
   "mcp__labo__taux_echec"
@@ -50,11 +49,11 @@
      "type": "tool_use",
      "name": "decrire",
      "input": {},
-     "id": "toolu_01UUxMex48ZBzLkGo9krxoiV"
+     "id": "toolu_01FEzKhqihnGoqcBPJaH7xBA"
     }
    ],
    "jetons": {
-    "entree": 1253,
+    "entree": 1304,
     "sortie": 24
    }
   },
@@ -66,7 +65,7 @@
      "input": {
       "equipe": "Génomique"
      },
-     "id": "toolu_01ChXLEQNFVuY6ghu4Y96hmN"
+     "id": "toolu_01NszDrUXvPmVCxGXu47F9jv"
     },
     {
      "type": "tool_use",
@@ -74,7 +73,7 @@
      "input": {
       "equipe": "Microbio"
      },
-     "id": "toolu_011hxHH6CmSgeC1eySHohreQ"
+     "id": "toolu_01N4T6t3BRvenmN87vSEbPZY"
     },
     {
      "type": "tool_use",
@@ -82,7 +81,7 @@
      "input": {
       "equipe": "Neuro"
      },
-     "id": "toolu_015Ftnoz46vsiwUer7cAjKth"
+     "id": "toolu_01CscnATnBMiaD1Moporss7b"
     },
     {
      "type": "tool_use",
@@ -90,11 +89,11 @@
      "input": {
       "equipe": "Plantes"
      },
-     "id": "toolu_01TDja7ZgczktmRA67HNZBoG"
+     "id": "toolu_01KENwG3Sy45N7v5rKdZsrsj"
     }
    ],
    "jetons": {
-    "entree": 1352,
+    "entree": 1403,
     "sortie": 24
    }
   },
@@ -102,51 +101,51 @@
    "contenu": [
     {
      "type": "text",
-     "text": "C'est l'équipe Plantes qui a le plus d'échecs : 8,9 % de ses 417 échantillons, contre 3,1 % pour Neuro (260), 2,6 % pour Génomique (581) et 1,5 % pour Microbio (412). L'outil ne donne que des taux, mais vu la taille des équipes, Plantes a aussi le plus d'échecs en nombre absolu."
+     "text": "L'équipe Plantes a le plus d'échecs, avec un taux de 8,9 % sur 417 échantillons, et elle est aussi première en nombre d'échecs d'après ces taux et effectifs. Suivent Neuro (3,1 % sur 260), Génomique (2,6 % sur 581) et Microbio (1,5 % sur 412) ; ces données ne disent pas pourquoi."
     }
    ],
    "jetons": {
-    "entree": 1813,
+    "entree": 1861,
     "sortie": 6
    },
    "reflexion": 1
   }
  ],
  "resultats": {
-  "toolu_01UUxMex48ZBzLkGo9krxoiV": {
+  "toolu_01FEzKhqihnGoqcBPJaH7xBA": {
    "contenu": "1670 échantillons ; équipes : Génomique, Microbio, Neuro, Plantes",
    "erreur": false
   },
-  "toolu_01ChXLEQNFVuY6ghu4Y96hmN": {
+  "toolu_01NszDrUXvPmVCxGXu47F9jv": {
    "contenu": "2.6 % (581 échantillons)",
    "erreur": false
   },
-  "toolu_011hxHH6CmSgeC1eySHohreQ": {
+  "toolu_01N4T6t3BRvenmN87vSEbPZY": {
    "contenu": "1.5 % (412 échantillons)",
    "erreur": false
   },
-  "toolu_015Ftnoz46vsiwUer7cAjKth": {
+  "toolu_01CscnATnBMiaD1Moporss7b": {
    "contenu": "3.1 % (260 échantillons)",
    "erreur": false
   },
-  "toolu_01TDja7ZgczktmRA67HNZBoG": {
+  "toolu_01KENwG3Sy45N7v5rKdZsrsj": {
    "contenu": "8.9 % (417 échantillons)",
    "erreur": false
   }
  },
  "refus": [],
- "reponse": "C'est l'équipe Plantes qui a le plus d'échecs : 8,9 % de ses 417 échantillons, contre 3,1 % pour Neuro (260), 2,6 % pour Génomique (581) et 1,5 % pour Microbio (412). L'outil ne donne que des taux, mais vu la taille des équipes, Plantes a aussi le plus d'échecs en nombre absolu.",
+ "reponse": "L'équipe Plantes a le plus d'échecs, avec un taux de 8,9 % sur 417 échantillons, et elle est aussi première en nombre d'échecs d'après ces taux et effectifs. Suivent Neuro (3,1 % sur 260), Génomique (2,6 % sur 581) et Microbio (1,5 % sur 412) ; ces données ne disent pas pourquoi.",
  "fin": [
   "success",
   "end_turn"
  ],
  "est_erreur": false,
- "duree_ms": 5955,
- "duree_api_ms": 5775,
+ "duree_ms": 5115,
+ "duree_api_ms": 4921,
  "jetons": {
-  "entree": 4418,
-  "dont_cache_lu": 4188,
-  "sortie": 523
+  "entree": 4568,
+  "dont_cache_lu": 4341,
+  "sortie": 447
  },
- "cout_usd": 0.013113600000000001
+ "cout_usd": 0.011600200000000001
 }

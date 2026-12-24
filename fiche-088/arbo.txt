@@ -2,7 +2,7 @@ etude-souris/
 ├── README.md         quoi, d'où, comment relancer
 ├── LICENSE           droits de réutilisation
 ├── tout_relancer.sh  relance tout
-├── journal.md        journal d'analyse
+├── journal.csv       journal d'analyse
 ├── donnees/brutes/   lecture seule
 ├── scripts/          01_nettoyer.R
 │                     02_resumer.py

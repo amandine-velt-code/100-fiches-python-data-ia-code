@@ -1,5 +1,9 @@
 """Certificat de reproduction : compare les résultats
 aux empreintes de référence (reference.txt).
+Le verdict porte sur les chiffres. La figure n'est
+identique au pixel près que dans le même
+environnement (rendu des polices, bibliothèques du
+système) : elle est comparée, mais hors verdict.
 --figer : écrit reference.txt (au dépôt de la thèse)."""
 import subprocess
 import sys
@@ -11,7 +15,9 @@ import pandas as pd
 from empreintes import empreinte
 
 RES = Path("resultats")
-SUIVIS = ["mesures.csv", "chiffres.csv", "figure1.png"]
+CHIFFRES = ["mesures.csv", "chiffres.csv"]
+FIGURE = "figure1.png"
+SUIVIS = CHIFFRES + [FIGURE]
 REF = Path("reference.txt")
 
 
@@ -49,13 +55,15 @@ print(f"Python   : {sys.version.split()[0]} (pandas "
       f"{matplotlib.__version__})")
 print(f"R, Quarto: {r}, {q}")
 ok = 0
-for f in SUIVIS:
+for f in CHIFFRES:
     same = emp[f] == ref.get(f)
     ok += same
-    quoi = " (pixels)" if f.endswith(".png") else ""
-    print(f"  {f:<13}{'identique' if same else 'DIFFÉRENT'}"
-          f"{quoi}")
-verdict = "REPRODUIT" if ok == len(SUIVIS) and propre \
+    print(f"  {f:<13}{'identique' if same else 'DIFFÉRENT'}")
+fig = emp[FIGURE] == ref.get(FIGURE)
+print(f"  {FIGURE:<13}"
+      f"{'identique' if fig else 'différente'}"
+      " (pixels, hors verdict)")
+verdict = "REPRODUIT" if ok == len(CHIFFRES) and propre \
     else "NON REPRODUIT"
-print(f"Verdict  : {verdict} ({ok}/{len(SUIVIS)})")
+print(f"Verdict  : {verdict} (chiffres {ok}/{len(CHIFFRES)})")
 sys.exit(0 if verdict == "REPRODUIT" else 1)

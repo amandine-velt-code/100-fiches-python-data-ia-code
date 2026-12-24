@@ -1,5 +1,5 @@
 PLAN D'ANALYSE · fixé le 18/12/2026, avant
-de comparer les groupes (commit n° a1b2c3d)
+de comparer les groupes (Git : tag plan-v1)
 Question   T réduit-il le gain de poids à J28 ?
 Critère    gain = poids_j28 - poids_j0, en g
 Unité      la cage : 3 cages par groupe

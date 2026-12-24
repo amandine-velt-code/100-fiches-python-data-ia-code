@@ -1,14 +1,13 @@
 {
- "date": "2026-12-22T14:33:43+00:00",
+ "date": "2026-12-23T21:32:25+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "6f487408-2c57-4e0f-8e71-75f9b764ead6",
- "cout_usd": 0.0317842,
+ "cout_usd": 0.023446400000000003,
  "jetons": {
-  "entree": 2640,
-  "sortie": 1431
+  "entree": 2692,
+  "sortie": 1021
  },
  "cible": "E03",
  "empreinte_prompt": "e6d5b52eb0362ce93c6be7b874f94ee4b61902ff326e00315881e7f03d382286",
@@ -18,37 +17,37 @@
     "id": "E03-1",
     "code": "CONSTAT",
     "extrait": "Les vendanges on les a avancées d'un mois en trente ans",
-    "justification": "Le segment décrit des changements observés : vendanges avancées d'un mois et hausse des degrés d'alcool (de 12 à 15°)."
+    "justification": "Le segment décrit des changements observés sur trente ans : dates de vendange avancées et hausse des degrés d'alcool. L'avancée des vendanges est présentée comme un effet du climat, pas comme une stratégie d'adaptation."
    },
    {
     "id": "E03-2",
     "code": "CONSTAT",
-    "extrait": "Des millésimes réguliers, des raisins mûrs tous les ans, ça se vend bien.",
-    "justification": "Le segment décrit surtout des effets observés du réchauffement : millésimes réguliers, raisins mûrs, fin des années de pourriture. Les ventes ne sont évoquées qu'en passant (ECONOMIE secondaire). Ce n'est pas un DOUTE : la personne ne nie ni l'origine ni la gravité du réchauffement, elle dit qu'il l'a arrangée « pour l'instant ». Cas limite à vérifier à deux codeurs."
+    "extrait": "Les grosses années de pourriture qu'on avait avant, c'est fini.",
+    "justification": "Le plus développé est l'observation d'effets favorables du climat : millésimes réguliers, raisins mûrs, fin de la pourriture. La vente n'est évoquée que brièvement (ECONOMIE écarté). Cas limite pour DOUTE : il dit que le réchauffement l'a arrangé « pour l'instant », sans en nier l'origine humaine ni la gravité."
    },
    {
     "id": "E03-3",
     "code": "ADAPTATION",
-    "extrait": "J'ai planté deux hectares de cépages plus tardifs, du mourvèdre",
-    "justification": "Le segment décrit des pratiques nouvelles : cépages plus tardifs, plus de feuilles pour l'ombre, enherbement un rang sur deux."
+    "extrait": "J'ai planté deux hectares de cépages plus tardifs, du mourvèdre, et un peu de grenache blanc.",
+    "justification": "Le segment énumère des pratiques changées ou essayées : cépages plus tardifs, feuillage conservé pour l'ombre, enherbement un rang sur deux."
    },
    {
     "id": "E03-4",
     "code": "INSTITUTIONS",
     "extrait": "il faut des années pour qu'ils rentrent dans le cahier des charges",
-    "justification": "Le thème dominant est la contrainte de l'appellation : cahier des charges, essais, commissions, lenteur pour autoriser de nouveaux cépages."
+    "justification": "Le thème dominant est la réglementation de l'appellation et la lenteur de ses procédures (essais, commissions). Les cépages résistants ne sont évoqués que comme objet de cette contrainte."
    },
    {
     "id": "E03-5",
     "code": "VECU",
     "extrait": "je me suis assis dans la voiture et j'ai pleuré",
-    "justification": "La grêle n'est que le déclencheur. Le segment porte surtout sur l'émotion ressentie et sur le silence entre vignerons."
+    "justification": "La grêle sert de point de départ, mais le segment développe surtout l'émotion ressentie et le silence entre vignerons sur ces moments."
    },
    {
     "id": "E03-6",
     "code": "AVENIR",
     "extrait": "Mon neveu il est intéressé, on verra, je lui laisserai pas une exploitation en mauvais état",
-    "justification": "Le segment se projette dans vingt ans (autres cultures possibles) et parle d'une transmission possible au neveu."
+    "justification": "Le segment porte sur la projection à vingt ans et la transmission possible au neveu. Les autres cépages et l'olivier sont des hypothèses futures, non des pratiques déjà engagées."
    }
   ]
  }

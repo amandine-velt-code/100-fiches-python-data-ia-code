@@ -2,5 +2,3 @@
 mesures.csv 83.2 Mo
 mesures.parquet 4.3 Mo
 datetime64[us]
-CSV + dates  579 ms
-Parquet       70 ms

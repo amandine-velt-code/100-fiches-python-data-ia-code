@@ -5,7 +5,7 @@ agrégation), pas la qualité d'un vrai modèle. Deux verdicts diffèrent
 volontairement de l'annotation humaine (q7 plus strict que l'humain,
 q8 trop indulgent). Le serveur note sur la sortie d'erreur ce qu'il reçoit.
 Avec REJOUER=reponses, il renvoie à la place les VRAIS verdicts de
-Claude Opus 5.5 enregistrés par appeler_claude.sh (un par question)."""
+Claude Opus 5.6 enregistrés par appeler_claude.sh (un par question)."""
 import json
 import os
 import re

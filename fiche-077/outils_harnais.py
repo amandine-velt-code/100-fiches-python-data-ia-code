@@ -9,11 +9,11 @@ ECHECS = DF[DF.resultat == "échec"]
 @beta_tool
 def lister_echecs(equipe: str) -> str:
     """Nombre d'échecs et les 3 plus récents."""
-    d = ECHECS[ECHECS.equipe == equipe]
-    if d.empty:
+    lot = ECHECS[ECHECS.equipe == equipe]
+    if lot.empty:
         raise ToolError(f"{equipe!r} sans échec")
-    ids = ", ".join(d.id.tail(3))  # résultat court
-    return f"{len(d)} échecs ; derniers : {ids}"
+    ids = ", ".join(lot.id.tail(3))  # court
+    return f"{len(lot)} échecs ; derniers : {ids}"
 
 @beta_tool
 def relancer(ident: str) -> str:
@@ -35,3 +35,8 @@ def noter(fait: str) -> str:
     with NOTES.open("a") as f:
         f.write(f"- {fait}\n".replace("<", "‹"))
     return "noté"
+
+def tokens(usage):  # pas un outil : cache compris
+    return (usage.input_tokens + usage.output_tokens
+        + (usage.cache_read_input_tokens or 0)
+        + (usage.cache_creation_input_tokens or 0))

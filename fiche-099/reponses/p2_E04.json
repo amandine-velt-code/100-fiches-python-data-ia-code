@@ -1,14 +1,13 @@
 {
- "date": "2026-12-22T14:33:55+00:00",
+ "date": "2026-12-23T21:32:32+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "5eecd3fe-599c-4436-9f77-d24f43db0009",
- "cout_usd": 0.030727600000000004,
+ "cout_usd": 0.0175898,
  "jetons": {
-  "entree": 2657,
-  "sortie": 1378
+  "entree": 2709,
+  "sortie": 728
  },
  "cible": "E04",
  "empreinte_prompt": "f9a59520e6df5e4e206dbce3be1941eccac36d92a18aa0f598e478e9ba112d90",
@@ -18,37 +17,37 @@
     "id": "E04-1",
     "code": "ADAPTATION",
     "extrait": "j'ai tout de suite mis du goutte-à-goutte et du paillage partout, sur toutes les planches",
-    "justification": "Le segment décrit uniquement des pratiques adoptées face à la chaleur et au manque d'eau : irrigation goutte-à-goutte, paillage, ombrières et travail plus tôt le matin."
+    "justification": "Le segment énumère des pratiques mises en place face à la chaleur et au manque d'eau : goutte-à-goutte, paillage, ombrières, horaires décalés."
    },
    {
     "id": "E04-2",
     "code": "CONSTAT",
-    "extrait": "Trente-huit degrés sous serre c'est plus du tout pareil que dehors, les tomates elles avortent",
-    "justification": "La personne décrit ce qu'elle observe : canicules, chaleur sous serre, effets sur les tomates et arrivée de nouveaux ravageurs comme la punaise."
+    "extrait": "il y a des nouveaux ravageurs, la punaise, des trucs qu'on voyait pas ici il y a dix ans",
+    "justification": "La personne décrit des changements observés : canicules, avortement des tomates sous serre, arrivée de nouveaux ravageurs."
    },
    {
     "id": "E04-3",
     "code": "ECONOMIE",
-    "extrait": "Moi je me paie six cents euros par mois, euh, quand ça va bien.",
-    "justification": "Le segment porte sur les prix en vente directe, la baisse du pouvoir d'achat des clients, la perte de paniers et un revenu faible."
+    "extrait": "Moi je me paie six cents euros par mois, euh, quand ça va bien",
+    "justification": "Le segment porte sur les prix, la baisse des ventes et des paniers, et le faible revenu."
    },
    {
     "id": "E04-4",
     "code": "INSTITUTIONS",
-    "extrait": "pour le forage, il faut une autorisation, une étude, et la commune elle a mis deux ans à répondre",
-    "justification": "Le thème dominant est l'administration : aide à l'installation (DJA), autorisation de forage, lenteur de la commune et dossiers PAC jugés disproportionnés. Le forage est un projet d'adaptation, mais le segment parle surtout des démarches."
+    "extrait": "il faut une autorisation, une étude, et la commune elle a mis deux ans à répondre",
+    "justification": "Le thème dominant est le rapport aux administrations et aux aides publiques : DJA, autorisation de forage, dossiers PAC."
    },
    {
     "id": "E04-5",
     "code": "VECU",
-    "extrait": "Il y a des jours où je me demande pourquoi je fais ça, honnêtement.",
-    "justification": "Le segment exprime l'épuisement physique et moral, le sentiment que les efforts sont réduits à néant et une perte de sens. La canicule n'est citée que comme cause."
+    "extrait": "Il y a des jours où je me demande pourquoi je fais ça, honnêtement",
+    "justification": "La personne exprime sa fatigue physique et morale et son découragement ; la canicule n'est évoquée que comme cause de cet état."
    },
    {
     "id": "E04-6",
     "code": "AVENIR",
-    "extrait": "Si dans cinq ans je me paie pas au moins le SMIC, j'arrête et je retourne salarié.",
-    "justification": "Le segment porte sur la poursuite ou l'arrêt de l'exploitation dans cinq ans et sur le devenir des terres. Le revenu est le critère de la décision, mais le thème dominant est l'avenir."
+    "extrait": "Si dans cinq ans je me paie pas au moins le SMIC, j'arrête et je retourne salarié",
+    "justification": "Le segment porte sur le maintien ou l'arrêt de l'exploitation à cinq ans et le devenir des terres ; le revenu n'intervient que comme critère de décision."
    }
   ]
  }

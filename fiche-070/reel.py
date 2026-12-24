@@ -6,8 +6,8 @@ La requête n'est pas réécrite à la main : le faux serveur la note
 telle que le SDK l'a construite (variable REQUETES, voir
 lancer_api.sh). On en tire le message et le schéma JSON (celui que
 parse a tiré de Releve, bornes déplacées en description), passé à
-claude -p --json-schema. Ce que claude -p ne transmet pas : model
-(Claude Opus 5.5 au lieu de 5.6) et max_tokens.
+claude -p --json-schema. Ce que claude -p ne transmet pas :
+max_tokens. Modèle : Claude Opus 5.6, celui d'api.py.
 
 Cibles : appel1 = la requête d'api.py ; deux variantes, construites
 à partir d'elle (seule la note ou le schéma change) :
@@ -84,7 +84,6 @@ def enregistrer(cible, version, f):
             timespec="seconds"),
         "outil": f"claude -p (Claude Code {version}), sans outils",
         "modele": list(brut["modelUsage"]),
-        "session_id": brut["session_id"],
         "cout_usd": brut["total_cost_usd"],
         "duree_ms": brut.get("duration_api_ms"),
         "jetons": {k: u[k] for k in (

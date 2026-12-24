@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:16:46+00:00",
+ "date": "2026-12-23T21:20:46+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "4734cc40-23e7-4bb8-93e6-2fd08a9a6abc",
- "duree_ms": 15215,
- "cout_usd": 0.0371898,
+ "duree_ms": 14277,
+ "cout_usd": 0.0285004,
  "jetons": {
-  "entree": 1611,
-  "sortie": 1843
+  "entree": 1664,
+  "sortie": 1408
  },
  "cible": "q1",
  "essai": 4,
@@ -22,7 +21,7 @@
   "test": "t sur les logarithmes",
   "p_valeur": 0.0004,
   "conclusion": "différence significative",
-  "confiance": 85,
-  "justification": "Les concentrations sont asymétriques à droite, avec une dispersion qui augmente avec le niveau, ce qui oriente vers une loi log-normale. J'ai donc fait un t de Student sur ln(x) : les moyennes des logs sont 2,83 (témoins) et 3,84 (traités), d'où t = 4,17 avec 22 ddl et p ≈ 0,0004 en bilatéral. Au seuil de 5 %, la différence est significative : le traitement multiplie environ par 2,8 la moyenne géométrique de la concentration (IC 95 % ≈ 1,6 à 4,6)."
+  "confiance": 93,
+  "justification": "Les concentrations sont positives et asymétriques à droite, et leur dispersion devient comparable entre groupes après passage au logarithme : t ≈ 4,17 (22 ddl), p ≈ 0,0004 (calcul à la main, donc approché), soit une moyenne géométrique environ 2,8 fois plus élevée chez les traitées (IC 95 % ≈ 1,7 à 4,6). Le test de Mann-Whitney va dans le même sens (U = 21, p ≈ 0,003) ; dans une vraie étude, le test devrait être choisi avant de voir les résultats."
  }
 }

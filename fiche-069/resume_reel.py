@@ -1,6 +1,6 @@
 """Résume les vraies réponses enregistrées par appeler_claude.sh, dans
 la présentation d'appel.py (non imprimé ; écrit sortie_reelle.txt).
-Coût : celui qu'affiche claude -p (tarif de Claude Opus 5.5)."""
+Coût : celui qu'affiche claude -p (tarif de Claude Opus 5.6)."""
 import json
 import textwrap
 from pathlib import Path

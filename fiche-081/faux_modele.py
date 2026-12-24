@@ -16,7 +16,7 @@ Deux usages :
 Jetons factices : 600 + 150 par tour en entrée, 60 en sortie.
 REQUETES=<fichier> : note chaque requête reçue (pour reel.py).
 REJOUER=reponses : rend à la place les VRAIES réponses de Claude
-Opus 5.5 (claude -p, voir appeler_claude.sh) : pour chaque question,
+Opus 5.6 (claude -p, voir appeler_claude.sh) : pour chaque question,
 les 5 essais réels dans l'ordre (appels d'outils et texte de chaque
 requête, jetons comptés par Claude Code ; blocs de réflexion non
 rejoués), et les vrais verdicts du juge."""

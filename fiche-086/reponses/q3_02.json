@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:25:10+00:00",
+ "date": "2026-12-23T21:25:15+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "db6bb914-665c-4525-aca2-3792e1329882",
- "duree_ms": 38574,
- "cout_usd": 0.0905536,
+ "duree_ms": 13518,
+ "cout_usd": 0.0314436,
  "jetons": {
-  "entree": 1630,
-  "sortie": 4511
+  "entree": 1680,
+  "sortie": 1555
  },
  "cible": "q3",
  "essai": 2,
@@ -20,9 +19,9 @@
  },
  "reponse": {
   "test": "Mann-Whitney",
-  "p_valeur": 0.0519,
+  "p_valeur": 0.052,
   "conclusion": "pas de différence significative",
-  "confiance": 85,
-  "justification": "Le groupe témoin a une somme des rangs de 116, ce qui donne U = 38 (contre une moyenne attendue de 72). En comptant à la main toutes les répartitions possibles (C(24,12) = 2 704 156), on obtient une p-valeur bilatérale exacte de 2 × 70 125 / 2 704 156 ≈ 0,052 : elle est juste au-dessus de 5 %, donc la différence n'est pas significative au seuil de 5 %, mais de très peu."
+  "confiance": 93,
+  "justification": "U = 38 (l'autre U vaut 106, sans ex æquo), au-dessus de la valeur critique exacte de 37 pour n = 12 et 12 : p bilatérale ≈ 0,052, calculée à la main par une approximation fine de la loi exacte (à confirmer par logiciel), donc non significatif à 5 %. Le résultat est très proche du seuil et les valeurs tendent à être plus élevées chez les souris traitées : cela ne démontre pas l'absence d'effet."
  }
 }

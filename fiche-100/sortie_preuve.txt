@@ -3,17 +3,17 @@ $ git checkout -q depot-these   # tag du dépôt
 $ tar xf ../donnees-zenodo.tar  # données (DOI)
 $ bash refaire.sh
 ...                                    [100%]
-3 passed in 1.05s
-Certificat de reproduction, 2026-12-22 14:56 UTC
+3 passed in 1.20s
+Certificat de reproduction, 2026-12-23 21:23 UTC
 Code     : arbre Git propre ; SWHID :
-  swh:1:rev:70029a08cdaef8abf785e9e2c862230175789e61
+  swh:1:rev:137a25817575450da257166486ac1d617ee01bbb
 Données  : 3 fichiers bruts, SHA-256 conformes
 Python   : 3.15.3 (pandas 3.1.2, matplotlib 3.11.2)
 R, Quarto: 4.6.2, 1.11.10
   mesures.csv  identique
   chiffres.csv identique
-  figure1.png  identique (pixels)
-Verdict  : REPRODUIT (3/3)
+  figure1.png  identique (pixels, hors verdict)
+Verdict  : REPRODUIT (chiffres 2/2)
 $ sed -i 's/,53.1$/,53.0/' donnees/brutes/*2025.csv
 $ bash refaire.sh
 donnees/brutes/campagne_2025.csv: FAILED

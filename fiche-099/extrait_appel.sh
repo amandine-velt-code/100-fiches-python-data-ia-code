@@ -5,7 +5,7 @@ sch="$(python3 -I preparer.py schema $e)"   # schéma
 msg="$(python3 -I preparer.py message $e)"  # texte
 NEUTRE="$(mktemp -d)"  # dossier vide : rien à lire
 cd "$NEUTRE" && claude -p "$msg" \
-  --model claude-opus-5-5 --output-format json \
+  --model claude-opus-5-6 --output-format json \
   --system-prompt "$sys" --json-schema "$sch" \
   --tools "" --strict-mcp-config \
   --setting-sources "" --no-session-persistence

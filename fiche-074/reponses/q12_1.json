@@ -1,17 +1,16 @@
 {
- "date": "2026-12-22T15:07:04+00:00",
+ "date": "2026-12-23T21:25:30+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "8bb3c0f0-4de4-4921-bc34-6b922645aafc",
- "cout_usd": 0.0082606,
- "duree_ms": 1240,
+ "cout_usd": 0.0091588,
+ "duree_ms": 2924,
  "tokens": {
   "input_tokens": 2,
-  "cache_creation_input_tokens": 775,
-  "cache_read_input_tokens": 563,
-  "output_tokens": 97
+  "cache_creation_input_tokens": 758,
+  "cache_read_input_tokens": 634,
+  "output_tokens": 148
  },
  "cible": "q12",
  "empreinte_prompt": "0f36e4649dd407c86f796b6e8102b128de7084a5b77a67c45cd06921d83c6f90",
@@ -43,7 +42,7 @@
  },
  "reponse": {
   "hors_extraits": [
-   "Le tournesol se sème en avril [colza]."
+   "Le tournesol se sème en avril [colza] : aucun extrait ne parle du tournesol ni de sa date de semis, et la source citée [colza] ne figure pas parmi les extraits fournis."
   ],
   "fidele": false
  }

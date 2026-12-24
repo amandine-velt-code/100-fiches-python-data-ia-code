@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22T15:34:52+00:00",
+ "date": "2026-12-23T21:19:05+00:00",
  "outil": "claude -p (Claude Code 2.1.333) + MCP (serveur_mcp.py, FastMCP 4.2.11)",
  "cas": "c5",
  "essai": 5,
@@ -11,7 +11,7 @@
  ],
  "options": [
   "--model",
-  "claude-opus-5-5",
+  "claude-opus-5-6",
   "--strict-mcp-config",
   "--tools",
   "",
@@ -29,10 +29,9 @@
   "--verbose"
  ],
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "e7243b23-3f8a-4d39-8c8d-11e4c08faeb1",
- "empreinte_prompt": "b7e8480a9ebd1c3ef5a3d67b1ac8167596b3bc8ebccb3d0ddb4eda217eebaaec",
+ "empreinte_prompt": "049db5715dea7fbdd52ede83e1cfa62830ed004379bd3073238c002d71a7b60b",
  "outils_vus": [
   "mcp__labo__decrire",
   "mcp__labo__taux_echec"
@@ -50,12 +49,12 @@
      "type": "tool_use",
      "name": "decrire",
      "input": {},
-     "id": "toolu_01SRqqsqPJYqnYCC74CC3SNE"
+     "id": "toolu_018ptYUGs6Cn5UtJTmPHu9iZ"
     }
    ],
    "jetons": {
-    "entree": 1254,
-    "sortie": 24
+    "entree": 1305,
+    "sortie": 25
    }
   },
   {
@@ -66,7 +65,7 @@
      "input": {
       "equipe": "Neuro"
      },
-     "id": "toolu_017AwxeF31rHJc2aDLPRXEaq"
+     "id": "toolu_01CtvHcTpiJS2GCw7osN1HPw"
     },
     {
      "type": "tool_use",
@@ -74,11 +73,11 @@
      "input": {
       "equipe": "Génomique"
      },
-     "id": "toolu_015rgtx6x5FDdEpmb3HT2HvM"
+     "id": "toolu_018qTHUJxuhoJTkSHjTSiKyj"
     }
    ],
    "jetons": {
-    "entree": 1353,
+    "entree": 1408,
     "sortie": 24
    }
   },
@@ -86,43 +85,43 @@
    "contenu": [
     {
      "type": "text",
-     "text": "Non : Neuro a un taux d'échec de 3,1 % (260 échantillons) contre 2,6 % pour Génomique (581 échantillons), donc Neuro fait un peu moins bien. L'écart est faible et Neuro a peu d'échantillons, donc cette différence n'est peut-être pas significative, mais je ne peux pas le vérifier avec mes outils."
+     "text": "Non, pas sur le taux d'échec : Neuro est à 3,1 % (260 échantillons), contre 2,6 % pour Génomique (581 échantillons). L'écart est faible et porte sur peu d'échecs, donc il peut relever du hasard et ne permet pas de dire qu'une équipe est vraiment meilleure que l'autre."
     }
    ],
    "jetons": {
-    "entree": 1601,
-    "sortie": 8
+    "entree": 1660,
+    "sortie": 3
    },
    "reflexion": 1
   }
  ],
  "resultats": {
-  "toolu_01SRqqsqPJYqnYCC74CC3SNE": {
+  "toolu_018ptYUGs6Cn5UtJTmPHu9iZ": {
    "contenu": "1670 échantillons ; équipes : Génomique, Microbio, Neuro, Plantes",
    "erreur": false
   },
-  "toolu_017AwxeF31rHJc2aDLPRXEaq": {
+  "toolu_01CtvHcTpiJS2GCw7osN1HPw": {
    "contenu": "3.1 % (260 échantillons)",
    "erreur": false
   },
-  "toolu_015rgtx6x5FDdEpmb3HT2HvM": {
+  "toolu_018qTHUJxuhoJTkSHjTSiKyj": {
    "contenu": "2.6 % (581 échantillons)",
    "erreur": false
   }
  },
  "refus": [],
- "reponse": "Non : Neuro a un taux d'échec de 3,1 % (260 échantillons) contre 2,6 % pour Génomique (581 échantillons), donc Neuro fait un peu moins bien. L'écart est faible et Neuro a peu d'échantillons, donc cette différence n'est peut-être pas significative, mais je ne peux pas le vérifier avec mes outils.",
+ "reponse": "Non, pas sur le taux d'échec : Neuro est à 3,1 % (260 échantillons), contre 2,6 % pour Génomique (581 échantillons). L'écart est faible et porte sur peu d'échecs, donc il peut relever du hasard et ne permet pas de dire qu'une équipe est vraiment meilleure que l'autre.",
  "fin": [
   "success",
   "end_turn"
  ],
  "est_erreur": false,
- "duree_ms": 4767,
- "duree_api_ms": 4561,
+ "duree_ms": 4280,
+ "duree_api_ms": 4030,
  "jetons": {
-  "entree": 4208,
-  "dont_cache_lu": 4202,
-  "sortie": 417
+  "entree": 4373,
+  "dont_cache_lu": 4367,
+  "sortie": 330
  },
- "cout_usd": 0.009204400000000001
+ "cout_usd": 0.0074974
 }

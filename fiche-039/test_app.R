@@ -4,6 +4,6 @@ testServer(shinyAppDir("."), {   # sans navigateur
               "Plantes")
   session$setInputs(mois = "2026-11", eq = toutes)
   stopifnot(output$delai == "14 (+3)")
-  session$setInputs(eq = "Plantes")   # filtre
-  cat(output$delai, "\n")   # 15 (+5)
+  session$setInputs(eq = "Plantes")   # seule
+  stopifnot(output$delai == "15 (+5)")
 })

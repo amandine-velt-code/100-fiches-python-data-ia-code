@@ -1,14 +1,13 @@
 {
- "date": "2026-12-22T14:32:56+00:00",
+ "date": "2026-12-23T21:31:54+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "e9cd0766-c566-42e7-aa31-762c2de2612e",
- "cout_usd": 0.044015200000000004,
+ "cout_usd": 0.026081399999999998,
  "jetons": {
-  "entree": 2609,
-  "sortie": 1663
+  "entree": 2664,
+  "sortie": 772
  },
  "cible": "E11",
  "empreinte_prompt": "982169be9a45af2b6d1c25d5b51d9b59381444021668b3c7995b002095f71084",
@@ -17,38 +16,38 @@
    {
     "id": "E11-1",
     "code": "INSTITUTIONS",
-    "extrait": "On a fait un recours avec d'autres maraîchers, on a obtenu une dérogation fin août, trop tard.",
-    "justification": "Le segment porte surtout sur l'arrêté sécheresse (réglementation), le recours et la dérogation. La sécheresse n'en est que le contexte."
+    "extrait": "il y a eu un arrêté sécheresse, niveau crise, interdiction d'arroser sauf la nuit et deux jours par semaine",
+    "justification": "Le segment porte surtout sur la réglementation de l'eau : arrêté, restrictions, recours et dérogation obtenue trop tard. La sécheresse n'est que le contexte."
    },
    {
     "id": "E11-2",
     "code": "CONSTAT",
-    "extrait": "Et la rivière à côté, elle était à sec en août, sur des kilomètres",
-    "justification": "Il décrit des changements qu'il a vus dans son milieu : la nappe baisse, la rivière est à sec et des poissons sont morts."
+    "extrait": "elle était à sec en août, sur des kilomètres, avec les poissons morts",
+    "justification": "La personne décrit des changements du milieu qu'elle a observés : baisse de la nappe et rivière à sec, jamais vue ainsi. La pompe descendue chaque année sert d'indice de cette baisse."
    },
    {
     "id": "E11-3",
     "code": "ADAPTATION",
-    "extrait": "J'ai fait creuser une mare pour stocker l'eau de pluie de l'hiver",
-    "justification": "Il présente des pratiques nouvelles : stockage de l'eau, cultures moins gourmandes en eau et calendrier décalé."
+    "extrait": "J'ai fait creuser une mare pour stocker l'eau de pluie de l'hiver, avec les gouttières des serres",
+    "justification": "Le segment énumère des pratiques modifiées : stockage de l'eau, choix de cultures moins gourmandes en eau et décalage de la saison."
    },
    {
     "id": "E11-4",
     "code": "VECU",
-    "extrait": "Il y a un sentiment d'injustice, et ça, ça use plus que le boulot.",
-    "justification": "La colère, le sentiment d'injustice et l'usure morale dominent le segment."
+    "extrait": "Il y a un sentiment d'injustice, et ça, ça use plus que le boulot",
+    "justification": "La colère, le sentiment d'injustice et l'usure dominent. Les restrictions d'eau sont évoquées comme cause de ce ressenti."
    },
    {
     "id": "E11-5",
     "code": "ECONOMIE",
-    "extrait": "Une saison ratée et je peux pas rembourser.",
-    "justification": "Il parle d'emprunts, de difficultés à rembourser et d'une renégociation bancaire qui coûte plus cher."
+    "extrait": "Une saison ratée et je peux pas rembourser",
+    "justification": "Le segment est consacré à l'emprunt d'installation, au risque de ne pas rembourser et au coût de la renégociation avec la banque."
    },
    {
     "id": "E11-6",
     "code": "AVENIR",
-    "extrait": "Si je devais recommencer je m'installerais peut-être ailleurs, plus au nord, là où il y a de l'eau.",
-    "justification": "Il réfléchit à l'avenir de l'exploitation : il envisage de partir mais choisit de rester."
+    "extrait": "Alors on va s'accrocher, on verra bien",
+    "justification": "La personne envisage une installation ailleurs, puis explique pourquoi elle reste : le thème dominant est le maintien de l'exploitation. L'attachement aux proches et la résignation sont secondaires."
    }
   ]
  }

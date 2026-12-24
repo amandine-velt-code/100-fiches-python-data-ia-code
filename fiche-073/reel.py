@@ -40,7 +40,6 @@ def enregistrer(cible, version, f):
             timespec="seconds"),
         "outil": f"claude -p (Claude Code {version}), sans outils",
         "modele": list(brut["modelUsage"]),
-        "session_id": brut["session_id"],
         "cout_usd": brut["total_cost_usd"],
         "duree_ms": brut.get("duration_api_ms"),
         "tokens": {k: u[k] for k in (

@@ -8,7 +8,7 @@ la mécanique : qui appelle qui, combien de fois, ce qui circule.
   tokeniseur : ils servent à comparer les patrons entre eux.
 - Une ligne JSON par requête sur la sortie d'erreur : rôle reconnu,
   nombre de requêtes en cours au même moment, jetons.
-Deux autres modes, pour les VRAIES réponses (Claude Opus 5.5) :
+Deux autres modes, pour les VRAIES réponses (Claude Opus 5.6) :
 - RELAIS=<dossier> : chaque requête est passée à relais.py (sur
   l'hôte, qui appelle claude -p) par deux fichiers, attente/NN.json
   puis fait/NN.json, et sa vraie réponse est rendue au SDK ;

@@ -23,21 +23,24 @@ async def main():
         headers={"Authorization": f"Bearer {cle}"},
         timeout=httpx.Timeout(10, connect=3),
     ) as client:
-        limite = asyncio.Semaphore(4)
-        t0 = time.perf_counter()
-        for s in STATIONS:  # l'une après l'autre
-            await lire(client, s, limite)
-        t1 = time.perf_counter()
-        async with asyncio.timeout(30):  # 30 s maxi
-            async with asyncio.TaskGroup() as tg:
-                ts = [tg.create_task(
-                    lire(client, s, limite))
-                    for s in STATIONS]  # 4 au plus
-        t2 = time.perf_counter()
-        print([t.result() for t in ts][:3])
-    # durées variables : arrondies à 0,5 s près
-    print(round((t1 - t0) * 2) / 2, "s, puis",
-          round((t2 - t1) * 2) / 2, "s")
+        limite = asyncio.Semaphore(4)  # 4 au plus
+        debut = time.perf_counter()
+
+        async with (
+            asyncio.timeout(30),  # 30 s maxi
+            asyncio.TaskGroup() as groupe,
+        ):
+            taches = [
+                groupe.create_task(
+                    lire(client, station, limite))
+                for station in STATIONS]
+
+        duree = time.perf_counter() - debut
+
+    print([t.result() for t in taches][:3])
+    # durée variable : arrondie à 0,5 s près
+    secondes = round(duree * 2) / 2
+    print(f"8 requêtes en {secondes} s")
 
 
 asyncio.run(main())

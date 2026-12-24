@@ -11,10 +11,15 @@
 # donnees.py. Les réponses varient d'un appel à l'autre.
 #   bash appeler_claude.sh chaine       # un patron
 #   bash appeler_claude.sh tout         # les quatre
+#   bash appeler_claude.sh sans_schema  # 1re extraction, 3 fois sans
+#                                       # schéma JSON (après « tout »)
 # REPONSES=<dossier> écrit ailleurs que dans reponses/.
 set -euo pipefail
 ICI="$(cd "$(dirname "$0")" && pwd)"
 OUT="${REPONSES:-$ICI/reponses}"
+if [ "${1:-}" = sans_schema ]; then
+  exec python3 -I "$ICI/relais.py" sans_schema "$OUT" 3
+fi
 R="$ICI/.relais"; rm -rf "$R"; mkdir -p "$R" "$OUT"
 python3 -I "$ICI/relais.py" "$R" "$OUT" &
 RELAIS_PID=$!

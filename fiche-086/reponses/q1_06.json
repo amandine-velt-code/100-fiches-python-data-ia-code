@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:17:16+00:00",
+ "date": "2026-12-23T21:21:16+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "e9aa4c6c-ece9-4f99-b77a-f73725a98e52",
- "duree_ms": 13738,
- "cout_usd": 0.0326098,
+ "duree_ms": 14213,
+ "cout_usd": 0.0298004,
  "jetons": {
-  "entree": 1611,
-  "sortie": 1614
+  "entree": 1664,
+  "sortie": 1473
  },
  "cible": "q1",
  "essai": 6,
@@ -22,7 +21,7 @@
   "test": "t sur les logarithmes",
   "p_valeur": 0.0004,
   "conclusion": "différence significative",
-  "confiance": 85,
-  "justification": "Les concentrations sont positives et asymétriques à droite, avec des valeurs extrêmes comme 143,4 et 57,4 ; leur logarithme les rend à peu près symétriques avec des variances proches, ce qui justifie un test t de Student sur ln(x). Ce test donne t(22) ≈ 4,17 et p ≈ 0,0004 < 0,05 : le traitement augmente significativement le marqueur, d'un facteur médian d'environ 2,8 (moyenne géométrique ≈ 46,7 contre 16,9 pg/mL)."
+  "confiance": 93,
+  "justification": "Les concentrations sont positives et asymétriques à droite, avec une dispersion qui croît avec la moyenne ; le passage au logarithme rend les variances comparables (0,45 et 0,26), d'où t ≈ 4,17 à 22 ddl et p ≈ 0,0004 (calcul à la main, p approchée). La moyenne géométrique est environ 2,8 fois plus élevée chez les souris traitées (IC 95 % ≈ 1,7 à 4,6), et le test de Mann-Whitney (U = 21, p ≈ 0,002) conduit à la même conclusion."
  }
 }

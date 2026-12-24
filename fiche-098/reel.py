@@ -6,8 +6,8 @@ Les requêtes ne sont pas réécrites à la main : le faux serveur les
 note telles que le SDK les a construites (variable REQUETES, voir
 lancer.sh). On en tire la consigne (système), le message (extraits
 balisés, question) et le schéma JSON tiré de Reponse, passé à
-claude -p --json-schema. Ce que claude -p ne transmet pas : model
-(Claude Opus 5.5 au lieu de 5.6) et max_tokens.
+claude -p --json-schema. Ce que claude -p ne transmet pas :
+max_tokens (le modèle, claude-opus-5-6, est passé par --model).
 
 Cibles : q1 à q10 (les requêtes d'assistant.py, dans l'ordre de
 questions.jsonl) ; plus une variante, piege : la requête de q4 dont
@@ -86,7 +86,6 @@ def enregistrer(cible, version, f):
             timespec="seconds"),
         "outil": f"claude -p (Claude Code {version}), sans outils",
         "modele": list(brut["modelUsage"]),
-        "session_id": brut["session_id"],
         "cout_usd": brut["total_cost_usd"],
         "duree_ms": brut.get("duration_api_ms"),
         "tokens": {k: u[k] for k in (

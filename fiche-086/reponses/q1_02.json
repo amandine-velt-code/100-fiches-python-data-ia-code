@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:16:13+00:00",
+ "date": "2026-12-23T21:20:17+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "5baade93-111f-40f0-a598-a7f9d689444c",
- "duree_ms": 14729,
- "cout_usd": 0.0390862,
+ "duree_ms": 13776,
+ "cout_usd": 0.029400400000000004,
  "jetons": {
-  "entree": 1611,
-  "sortie": 1806
+  "entree": 1664,
+  "sortie": 1453
  },
  "cible": "q1",
  "essai": 2,
@@ -22,7 +21,7 @@
   "test": "t sur les logarithmes",
   "p_valeur": 0.0004,
   "conclusion": "différence significative",
-  "confiance": 85,
-  "justification": "Les concentrations sont positives et asymétriques à droite (valeur extrême de 143,4 chez les traitées), donc on compare les logarithmes. Moyennes des log : 2,829 (témoin) et 3,843 (traité), variance commune 0,354, t = 4,17 à 22 ddl, p ≈ 0,0004 < 0,05 : le traitement augmente significativement le marqueur, avec une moyenne géométrique environ 2,8 fois plus élevée."
+  "confiance": 93,
+  "justification": "Les concentrations sont positives et asymétriques à droite, avec une dispersion plus homogène en échelle log : le t bilatéral sur les logarithmes donne t ≈ 4,17 (22 ddl), p ≈ 0,0004 (calcul à la main, p approchée), soit une moyenne géométrique environ 2,8 fois plus élevée chez les traités (IC 95 % ≈ 1,7 à 4,6). Le test de Mann-Whitney (U = 21, p ≈ 0,002) mène à la même conclusion."
  }
 }

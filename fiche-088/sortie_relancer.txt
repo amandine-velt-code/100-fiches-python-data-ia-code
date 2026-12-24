@@ -1,0 +1,9 @@
+cage  groupe
+C1    temoin    4.95
+C2    temoin    4.17
+C3    temoin    3.95
+C4    traite    3.60
+C5    traite    3.00
+C6    traite    3.10
+Name: gain, dtype: float64
+Terminé : voir resultats/

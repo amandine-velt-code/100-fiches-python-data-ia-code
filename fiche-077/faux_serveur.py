@@ -29,7 +29,7 @@ def scenario(tour, refuse):
                 "E01518 relancé avec l'accord de l'opérateur.")
         return [outil("toolu_3", "noter", {"fait": fait})]
     texte = ("Je n'ai rien relancé : l'opérateur a refusé E01518, le "
-             "plus récent des 37 échecs de Plantes ; c'est noté."
+             "plus récent des 37 échecs de Plantes ; noté."
              if refuse else "E01518 est relancé ; c'est noté.")
     return [{"type": "text", "text": texte}]
 

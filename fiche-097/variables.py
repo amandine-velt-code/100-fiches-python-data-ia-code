@@ -1,23 +1,38 @@
 import pandas as pd
-S = ["vib", "temp", "pres"]  # capteurs
-c = pd.read_csv("capteurs.csv.gz", parse_dates=[1])
-j = (c.set_index("instant").groupby("machine")[S]
-     .resample("D").mean().reset_index()  # par jour
-     .rename(columns={"instant": "jour"}))
-# cible : panne suivante (date) dans 1 à 7 jours
-p = pd.read_csv("pannes.csv", parse_dates=["date"])
-d = pd.merge_asof(j.sort_values("jour"),
-                  p.sort_values("date"),
-                  left_on="jour", right_on="date",
-                  by="machine", direction="forward")
-d["y"] = (d.date - d.jour).dt.days.between(1, 7)
-# fenêtres passées, remises à zéro par panne
-cyc = d.groupby(["machine", "date"], dropna=False)
-def moy(n):     # n jours, au moins n // 3 mesurés
-    return cyc[S].transform(
+
+CAPTEURS = ["vib", "temp", "pres"]
+releves = pd.read_csv("capteurs.csv.gz",
+                      parse_dates=[1])
+
+# 1. Moyenne par jour et par machine
+par_jour = (releves.set_index("instant")
+            .groupby("machine")[CAPTEURS]
+            .resample("D").mean().reset_index()
+            .rename(columns={"instant": "jour"}))
+
+# 2. Cible : panne suivante (date) dans 1 à 7 jours
+pannes = pd.read_csv("pannes.csv",
+                     parse_dates=["date"])
+jours = pd.merge_asof(
+    par_jour.sort_values("jour"),
+    pannes.sort_values("date"),
+    left_on="jour", right_on="date",
+    by="machine", direction="forward")
+delai = (jours.date - jours.jour).dt.days
+jours["y"] = delai.between(1, 7)
+
+# 3. Fenêtres passées, remises à zéro par panne
+cycles = jours.groupby(["machine", "date"],
+                       dropna=False)
+
+def moyenne(n):  # n jours, au moins n // 3 mesurés
+    return cycles[CAPTEURS].transform(
         lambda s: s.rolling(n, n // 3).mean())
-niv = moy(7)                    # niveau sur 7 jours
-ec = (niv - moy(30)).add_suffix("_e")  # écart
-v = d[["machine", "jour", "date", "y"]]
-v = v.join(niv).join(ec)[d.jour != d.date]
-v.to_parquet("jours.parquet")   # sans jour de panne
+
+niveau = moyenne(7)  # niveau sur 7 jours
+ecart = (niveau - moyenne(30)).add_suffix("_e")
+table = jours[["machine", "jour", "date", "y"]]
+table = table.join(niveau).join(ecart)
+# sans les jours de panne eux-mêmes
+table = table[jours.jour != jours.date]
+table.to_parquet("jours.parquet")

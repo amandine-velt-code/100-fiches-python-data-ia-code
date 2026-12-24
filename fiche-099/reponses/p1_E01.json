@@ -1,14 +1,13 @@
 {
- "date": "2026-12-22T14:30:53+00:00",
+ "date": "2026-12-23T21:30:41+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "581181a0-dd3f-43d6-bb6d-14a0ad546781",
- "cout_usd": 0.049100000000000005,
+ "cout_usd": 0.03696,
  "jetons": {
-  "entree": 2691,
-  "sortie": 1379
+  "entree": 2746,
+  "sortie": 750
  },
  "cible": "E01",
  "empreinte_prompt": "df3d25f4ba0a08ab1841e8c6e8ac72b79e769e0b6b37a3a10e4a62204eeb9ece",
@@ -17,38 +16,38 @@
    {
     "id": "E01-1",
     "code": "CONSTAT",
-    "extrait": "Avant on avait des orages en juin, là ça fait quatre ans qu'on a quasiment rien entre mai et août.",
-    "justification": "La personne décrit des changements qu'elle a observés : des étés plus secs, la disparition des orages de juin et des moissons quinze jours plus tôt."
+    "extrait": "ça fait quatre ans qu'on a quasiment rien entre mai et août",
+    "justification": "La personne décrit des étés plus secs, la disparition des orages de juin et des moissons avancées de quinze jours."
    },
    {
     "id": "E01-2",
     "code": "ADAPTATION",
-    "extrait": "Le maïs j'en fais moins, j'ai remis du sorgho, ça boit moins.",
-    "justification": "Il décrit des pratiques qu'il a changées : moins de maïs, retour du sorgho et semis du blé plus tardif. Les pucerons ne sont cités que comme raison de ces choix."
+    "extrait": "Le maïs j'en fais moins, j'ai remis du sorgho, ça boit moins",
+    "justification": "Le segment porte sur les changements de cultures et de date de semis ; les pucerons et la jaunisse n'y servent qu'à expliquer le semis plus tardif."
    },
    {
     "id": "E01-3",
     "code": "INSTITUTIONS",
-    "extrait": "y a les arrêtés, la préfecture qui coupe en juillet, le tour d'eau",
-    "justification": "L'irrigation sert de point de départ, mais l'essentiel du segment porte sur les règles et les administrations : arrêtés, préfecture, tour d'eau, projet de réserve bloqué au tribunal."
+    "extrait": "maintenant y a les arrêtés, la préfecture qui coupe en juillet, le tour d'eau",
+    "justification": "L'irrigation est abordée surtout sous l'angle des arrêtés, des coupures préfectorales et du projet de réserve bloqué au tribunal ; l'attente exprimée à la fin reste secondaire."
    },
    {
     "id": "E01-4",
     "code": "ECONOMIE",
     "extrait": "les charges elles ont doublé, l'engrais, le gasoil, et le prix du blé il fait le yoyo",
-    "justification": "Le segment parle d'argent : hausse des charges, prix du blé instable, trésorerie fragile et coût de l'assurance récolte."
+    "justification": "Le segment traite des charges, du prix du blé, de la trésorerie et du coût de l'assurance récolte."
    },
    {
     "id": "E01-5",
     "code": "VECU",
-    "extrait": "Moi je dors moins bien, je vais pas vous mentir.",
-    "justification": "Il parle de son ressenti : il dort moins bien, s'inquiète en regardant le ciel, se sent impuissant et son humeur a changé, selon sa femme."
+    "extrait": "Moi je dors moins bien, je vais pas vous mentir",
+    "justification": "La personne évoque son sommeil dégradé, son sentiment d'impuissance face au ciel et son humeur ; l'absence de pluie n'est que le contexte."
    },
    {
     "id": "E01-6",
     "code": "AVENIR",
-    "extrait": "Mon fils il veut reprendre, il fait un BTS.",
-    "justification": "Le segment porte sur la reprise par son fils et sur l'avenir de la ferme. Sa phrase « je sais pas si dans vingt ans » montre une inquiétude pour l'avenir, pas un doute sur le changement climatique : DOUTE ne s'applique donc pas."
+    "extrait": "Mon fils il veut reprendre, il fait un BTS",
+    "justification": "Le segment porte sur la reprise par le fils et l'incertitude à vingt ans ; cette incertitude concerne la culture du blé, pas la réalité du changement climatique, donc DOUTE ne s'applique pas."
    }
   ]
  }

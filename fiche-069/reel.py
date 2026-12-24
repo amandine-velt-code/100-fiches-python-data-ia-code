@@ -5,8 +5,8 @@ standard seulement (tourne sur l'hôte et dans l'image).
 La requête n'est pas réécrite à la main : le faux serveur la note
 telle que le SDK l'a construite (variable REQUETES, voir lancer.sh),
 et ce script en tire le prompt système et le message. Ce que claude -p
-ne transmet pas : model (Claude Opus 5.5 au lieu de 5.6), max_tokens,
-cache_control (Claude Code gère seul son cache).
+ne transmet pas : max_tokens, cache_control (Claude Code gère seul
+son cache). Modèle : Claude Opus 5.6, celui d'appel.py.
 
   python3 reel.py cibles REQUETES            # une cible par ligne
   python3 reel.py systeme|message CIBLE REQUETES
@@ -58,7 +58,6 @@ def enregistrer(cible, version, f):
             timespec="seconds"),
         "outil": f"claude -p (Claude Code {version}), sans outils",
         "modele": list(brut["modelUsage"]),
-        "session_id": brut["session_id"],
         "cout_usd": brut["total_cost_usd"],
         "duree_ms": brut.get("duration_api_ms"),
         "jetons": {k: u[k] for k in (

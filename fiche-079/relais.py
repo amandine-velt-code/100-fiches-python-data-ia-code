@@ -8,9 +8,12 @@ dossier vide, schéma JSON imposé si la requête en impose un), enregistre
 la réponse (reponses/NN_role.json : date, modèle, coût, jetons, durée,
 prompt, empreinte) et la rend au faux serveur. Les requêtes simultanées
 (orchestrateur) partent en parallèle. Ce que claude -p ne transmet pas :
-model (Claude Opus 5.5 au lieu de 5.6) et max_tokens.
+max_tokens (le modèle, claude-opus-5-6, est passé par --model).
+« sans_schema » : la 1re requête d'extraction (REPONSES/01_extraire.json)
+renvoyée N fois SANS schéma JSON, dans REPONSES/sans_schema/.
 
   python3 relais.py DOSSIER REPONSES     # jusqu'à DOSSIER/stop
+  python3 relais.py sans_schema REPONSES N
 """
 import datetime
 import hashlib
@@ -32,7 +35,7 @@ def appeler(p, version):
     """Un appel à claude -p ; rend la sortie JSON brute."""
     with tempfile.TemporaryDirectory() as neutre:
         cmd = ["claude", "-p", p["message"],
-               "--model", "claude-opus-5-5", "--output-format", "json",
+               "--model", "claude-opus-5-6", "--output-format", "json",
                "--system-prompt", p["systeme"],
                "--tools", "", "--strict-mcp-config",
                "--setting-sources", "", "--no-session-persistence"]
@@ -46,10 +49,8 @@ def appeler(p, version):
         return json.loads(r.stdout), time.time() - t0
 
 
-def traiter(f, dossier, reponses, version):
-    req = json.loads(f.read_text("utf-8"))
-    p = {"systeme": req["systeme"], "message": req["texte"],
-         "schema": req.get("schema")}
+def repondre(p, numero, role, version):
+    """Appelle claude -p et range la réponse (dictionnaire)."""
     try:
         brut, mur = appeler(p, version)
     except (subprocess.CalledProcessError, ValueError) as e:
@@ -70,8 +71,7 @@ def traiter(f, dossier, reponses, version):
             timespec="seconds"),
         "outil": f"claude -p (Claude Code {version}), sans outils",
         "modele": list(brut.get("modelUsage", {})),
-        "session_id": brut.get("session_id"),
-        "numero": req["numero"], "role": req["role"],
+        "numero": numero, "role": role,
         "cout_usd": brut.get("total_cost_usd"),
         "duree_api_ms": brut.get("duration_api_ms"),
         "duree_claude_p_s": round(mur, 1),
@@ -83,14 +83,45 @@ def traiter(f, dossier, reponses, version):
         "reponse": texte,
         "erreur": erreur,
     }
-    nom = f"{req['numero']:02d}_{req['role']}.json"
-    (reponses / nom).write_text(
+    return sortie
+
+
+def ecrire(sortie, dossier):
+    nom = f"{sortie['numero']:02d}_{sortie['role']}.json"
+    (dossier / nom).write_text(
         json.dumps(sortie, ensure_ascii=False, indent=1) + "\n",
         "utf-8")
+    return nom
+
+
+def traiter(f, dossier, reponses, version):
+    req = json.loads(f.read_text("utf-8"))
+    p = {"systeme": req["systeme"], "message": req["texte"],
+         "schema": req.get("schema")}
+    sortie = repondre(p, req["numero"], req["role"], version)
+    nom = ecrire(sortie, reponses)
     tmp = dossier / "fait" / (f.stem + ".tmp")
     tmp.write_text(json.dumps(sortie, ensure_ascii=False), "utf-8")
     tmp.rename(dossier / "fait" / f.name)   # écriture atomique
     print(nom, sortie["cout_usd"], "USD", flush=True)
+
+
+def version_claude():
+    return subprocess.run(["claude", "--version"], capture_output=True,
+                          text=True).stdout.split()[0]
+
+
+def sans_schema(reponses, n):
+    """La 1re extraction de la chaîne, n fois, sans schéma imposé."""
+    reponses = Path(reponses)
+    r = json.loads((reponses / "01_extraire.json").read_text("utf-8"))
+    p = dict(r["prompt"], schema=None)
+    (reponses / "sans_schema").mkdir(exist_ok=True)
+    version = version_claude()
+    for i in range(1, n + 1):
+        nom = ecrire(repondre(p, i, "extraire", version),
+                     reponses / "sans_schema")
+        print("sans_schema/" + nom, flush=True)
 
 
 def main(dossier, reponses):
@@ -98,8 +129,7 @@ def main(dossier, reponses):
     for d in ("attente", "fait"):
         (dossier / d).mkdir(parents=True, exist_ok=True)
     reponses.mkdir(parents=True, exist_ok=True)
-    version = subprocess.run(["claude", "--version"], capture_output=True,
-                             text=True).stdout.split()[0]
+    version = version_claude()
     vus = set()
     while not (dossier / "stop").exists():
         for f in sorted((dossier / "attente").glob("*.json")):
@@ -111,4 +141,7 @@ def main(dossier, reponses):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:3])
+    if sys.argv[1] == "sans_schema":
+        sans_schema(sys.argv[2], int(sys.argv[3]))
+    else:
+        main(*sys.argv[1:3])

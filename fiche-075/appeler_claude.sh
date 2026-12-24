@@ -6,6 +6,9 @@
 # personnels ni outil intégré ; seuls outils : ceux d'outils.py,
 # servis par serveur_mcp.py (FastMCP, Python de l'image via dk).
 #   bash appeler_claude.sh essai_3   # -> traces_reelles/essai_3.json
+# Traces de la fiche (23/12/2026) : avec l'intermédiaire neutre
+# (PATH=<racine>/outils/neutre:$PATH), qui ajoute une consigne de
+# neutralité au prompt système.
 # Les réponses varient d'un appel à l'autre. TRACES=<dossier> écrit
 # ailleurs que dans traces_reelles/.
 set -euo pipefail
@@ -16,7 +19,7 @@ NEUTRE="$(mktemp -d)"; trap 'rm -rf "$NEUTRE"' EXIT
 VERSION="$(claude --version | cut -d' ' -f1)"
 DK="$(command -v dk)"
 AUTORISES="mcp__parcelles__rendement,mcp__parcelles__moyenne"
-OPTIONS=(--model claude-opus-5-5 --strict-mcp-config --tools ""
+OPTIONS=(--model claude-opus-5-6 --strict-mcp-config --tools ""
   --allowedTools "$AUTORISES" --permission-mode dontAsk
   --setting-sources "" --no-session-persistence
   --max-budget-usd 0.50 --output-format stream-json --verbose)

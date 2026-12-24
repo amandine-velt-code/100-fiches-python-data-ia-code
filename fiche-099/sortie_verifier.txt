@@ -1,10 +1,10 @@
 p1 : citations exactes 72/72
 p2 : citations exactes 72/72
 humain/p1 : accord 0.972, kappa 0.967
-humain/p2 : accord 0.972, kappa 0.967
-p1/p2 : accord 1.000, kappa 1.000
-extraits identiques p1/p2 : 46
+humain/p2 : accord 0.986, kappa 0.984
+p1/p2 : accord 0.986, kappa 0.984
+extraits identiques p1/p2 : 53
 DOUTE : {'humain': 4, 'p1': 4, 'p2': 4}
-             humain        p1        p2
-E03-2      ECONOMIE   CONSTAT   CONSTAT
-E05-5  INSTITUTIONS  ECONOMIE  ECONOMIE
+             humain        p1            p2
+E03-2      ECONOMIE   CONSTAT       CONSTAT
+E05-5  INSTITUTIONS  ECONOMIE  INSTITUTIONS

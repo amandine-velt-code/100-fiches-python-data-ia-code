@@ -62,9 +62,12 @@ diff <(python grouper.py) sortie_grouper.txt && echo "identique au livre"
 - **Sans clé ni frais** : ces exemples tournent contre un **faux serveur** local (`faux_serveur.py`, `faux_modele.py`,
   `serveur.py`…), un petit programme qui imite les réponses de l'API. C'est ce que montre la sortie étiquetée
   « Sortie avec un faux serveur » dans le livre. Le script de lancement de la fiche démarre ce serveur.
-- **Réponses réelles enregistrées** : quand le livre montre une « Sortie réelle, Claude Opus 5.5 », les réponses du
+- **Réponses réelles enregistrées** : quand le livre montre une « Sortie réelle, Claude Opus 5.6 », les réponses du
   vrai modèle sont enregistrées dans un dossier `reponses/` (avec date, modèle et coût) et peuvent être rejouées sans
-  rappeler le modèle (variable `REJOUER=reponses` dans les fiches qui le proposent).
+  rappeler le modèle (variable `REJOUER=reponses` dans les fiches qui le proposent). Elles ont été obtenues le
+  23/12/2026 avec Claude Code (`claude -p`), une consigne de neutralité ajoutée au prompt système (« n'utilise aucune
+  information sur l'utilisateur ou sur son compte ») : le code des fiches ne la contient pas ; elle est ajoutée
+  par l'intermédiaire `outils/neutre/claude`, à placer en tête du PATH (`PATH="$PWD/outils/neutre:$PATH"`).
 - **Avec la vraie API** : définissez la clé dans une variable d'environnement (`ANTHROPIC_API_KEY`, jamais dans un
   fichier versionné, voir la fiche 16), puis lancez le script sans le faux serveur. Les appels sont alors facturés,
   et les réponses varient d'un appel à l'autre : c'est normal (fiche 86).
@@ -153,7 +156,7 @@ ou écrivez via [amandinevelt.fr](https://amandinevelt.fr). Les corrections sont
 - [`fiche-045/`](fiche-045/) · Corrélation et régression linéaire
 - [`fiche-046/`](fiche-046/) · Modèles linéaires généralisés : logistique et Poisson
 - [`fiche-047/`](fiche-047/) · Modèles mixtes : effets aléatoires et mesures répétées
-- [`fiche-048/`](fiche-048/) · Séries temporelles : tendance, saisonnalité, autocorrélation, prévision
+- [`fiche-048/`](fiche-048/) · Séries temporelles : décomposer et prévoir
 - [`fiche-049/`](fiche-049/) · Tests multiples et corrections
 - [`fiche-050/`](fiche-050/) · Plan d'expérience et puissance statistique
 - [`fiche-051/`](fiche-051/) · Les pièges : Simpson, causalité, p-hacking

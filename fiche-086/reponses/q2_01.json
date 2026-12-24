@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:18:35+00:00",
+ "date": "2026-12-23T21:22:30+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "fe791c46-d819-4b17-8ff3-d1803938e712",
- "duree_ms": 13791,
- "cout_usd": 0.0390452,
+ "duree_ms": 13735,
+ "cout_usd": 0.0377594,
  "jetons": {
-  "entree": 1612,
-  "sortie": 1591
+  "entree": 1663,
+  "sortie": 1534
  },
  "cible": "q2",
  "essai": 1,
@@ -22,7 +21,7 @@
   "test": "t sur les logarithmes",
   "p_valeur": 0.03,
   "conclusion": "différence significative",
-  "confiance": 80,
-  "justification": "Les concentrations sont positives et asymétriques à droite, avec des valeurs extrêmes (96,7 et 165,2) ; après passage au log népérien, les variances sont proches (0,66 contre 0,59), donc j'utilise un t de Student sur les logarithmes : t = 2,32 (22 ddl), p bilatérale ≈ 0,03 (calcul à la main). Au seuil de 5 %, le groupe traité a un marqueur significativement plus élevé (moyenne géométrique environ 2,1 fois celle des témoins, ≈ 40,5 contre 19,1 pg/mL)."
+  "confiance": 72,
+  "justification": "Les concentrations sont positives et asymétriques à droite, avec une dispersion qui croît avec la moyenne ; après passage au logarithme, les variances sont proches (0,66 et 0,59) et le test t donne t ≈ 2,32 (22 ddl), p ≈ 0,030, soit un rapport des moyennes géométriques traité/témoin d'environ 2,1 (IC à 95 % ≈ 1,1 à 4,1). La preuve reste modérée : calculs faits à la main, et le test de Mann-Whitney (U = 106) est à la limite du seuil, p ≈ 0,05 ; le choix du test doit donc reposer sur la nature des données et non sur la p-valeur obtenue."
  }
 }

@@ -2,7 +2,7 @@ import json
 import textwrap
 import anthropic
 from outils_harnais import (NOTES, lister_echecs,
-                            noter, relancer)
+                            noter, relancer, tokens)
 
 client = anthropic.Anthropic()  # ANTHROPIC_API_KEY
 BUDGET = 20_000      # tokens pour toute la tâche
@@ -19,29 +19,29 @@ runner = client.beta.messages.tool_runner(
     tools=[lister_echecs, relancer, noter],
     cache_control={"type": "ephemeral"},  # cache
     messages=[{"role": "user", "content": debut}])
-def tokens(u):  # entrée, sortie et cache
-    return (u.input_tokens + u.output_tokens
-            + (u.cache_read_input_tokens or 0)
-            + (u.cache_creation_input_tokens or 0))
+
 total = 0
 trace = open("trace.jsonl", "w")  # 1 ligne/tour
 for tour, rep in enumerate(runner):
-    t = {"tour": tour, "req": rep._request_id,
-         "arret": rep.stop_reason,
-         "tokens": tokens(rep.usage), "appels": [
-             (b.name, b.input) for b in rep.content
-             if b.type == "tool_use"]}
-    total += t["tokens"]
-    if total > BUDGET and t["arret"] == "tool_use":
+    appels = [(bloc.name, bloc.input) for bloc in
+        rep.content if bloc.type == "tool_use"]
+    info = {"tour": tour, "req": rep._request_id,
+            "arret": rep.stop_reason,
+            "tokens": tokens(rep.usage),
+            "appels": appels}
+    total += info["tokens"]
+    veut_outil = info["arret"] == "tool_use"
+    if total > BUDGET and veut_outil:
         runner.close()  # outils non lancés
-        t["arret"] = "budget"
-    elif t["arret"] == "tool_use":  # on exécute
-        r = runner.generate_tool_call_response()
-        t["res"] = [x["content"]
-                    for x in r["content"]]
-    print(json.dumps(t, ensure_ascii=False),
+        info["arret"] = "budget"
+    elif veut_outil:  # on exécute les outils
+        envoi = runner.generate_tool_call_response()
+        info["res"] = [bloc["content"] for bloc
+                       in envoi["content"]]
+    print(json.dumps(info, ensure_ascii=False),
           file=trace, flush=True)
 trace.close()
-if t["arret"] == "end_turn":
+fin = info["arret"]
+if fin == "end_turn":
     print(textwrap.fill(rep.content[-1].text, 52))
-print(f"arrêt : {t['arret']} ; tokens : {total}")
+print(f"arrêt : {fin} ; tokens : {total}")

@@ -1,10 +1,10 @@
 # Vérifie les chiffres de la fiche 93 tirés de DESeq2 et
 # edgeR (non imprimé). Relance rnaseq.R.
 suppressPackageStartupMessages(source("rnaseq.R"))
-vr <- function(g) v[g, "log2fc_vrai"] != 0
+vr <- function(g) verite[g, "log2fc_vrai"] != 0
 # gènes gardés et vrais effets parmi eux
 stopifnot(nrow(dds) == 869, sum(vr(rownames(dds))) == 84,
-          nrow(y) == 881, sum(vr(rownames(y))) == 87)
+          nrow(dge) == 881, sum(vr(rownames(dge))) == 87)
 # dispersions par gène au plancher (1e-8) : 108
 stopifnot(sum(mcols(dds)$dispGeneEst < 1e-6) == 108)
 # padj NA (filtrage indépendant) : 17
@@ -21,16 +21,16 @@ stopifnot(length(fp) == 5, length(tp) == 62,
 stopifnot(round(100 * 5 / 67) == 7, round(100 * 2 / 58) == 3,
           round(100 * 27 / 89) == 30)
 # par gène : alpha sous-estimé pour 26 des 27 faux positifs
-o1 <- which(r1$padj < 0.05)
-f1 <- o1[!vr(rownames(r1)[o1])]
+o1 <- which(res_gene$padj < 0.05)
+f1 <- o1[!vr(rownames(res_gene)[o1])]
 stopifnot(length(f1) == 27,
-          sum(mcols(d1)$dispGeneEst[f1] <
-                v[rownames(r1)[f1], "alpha_vrai"]) == 26)
+          sum(mcols(dds_gene)$dispGeneEst[f1] <
+                verite[rownames(res_gene)[f1], "alpha_vrai"]) == 26)
 # tester le seuil 0,5 : DESeq2 36 gènes, edgeR 41, aucun faux
 rt <- results(dds, alpha = 0.05, lfcThreshold = 0.5)
 ok <- which(rt$padj < 0.05)
 stopifnot(length(ok) == 36, all(vr(rownames(rt)[ok])))
-tr <- glmTreat(glmQLFit(y, X), coef = "traite1", lfc = 0.5)
+tr <- glmTreat(ajust, coef = "traite1", lfc = 0.5)
 t2 <- topTags(tr, n = Inf)$table
 ok <- rownames(t2)[t2$FDR < 0.05]
 stopifnot(length(ok) == 41, all(vr(ok)))

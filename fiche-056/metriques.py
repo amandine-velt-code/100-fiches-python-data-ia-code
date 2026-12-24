@@ -23,8 +23,7 @@ print(confusion_matrix(y_test, pred))
 print(classification_report(
     y_test, pred, target_names=["saine", "malade"]))
 
-# Scores qui ne dépendent d'aucun seuil
-# Colonne 1 = probabilité de la classe 1
+# Scores sans seuil, sur la proba de « malade »
 proba = modele.predict_proba(X_test)[:, 1]
 auc = roc_auc_score(y_test, proba)
 print(f"AUC ROC : {auc:.3f}")
@@ -32,9 +31,8 @@ ap = average_precision_score(y_test, proba)
 print(f"AP (aire PR) : {ap:.3f}")
 print(f"hasard en PR : {y_test.mean():.3f}")
 
-# Seuil choisi par validation croisée,
-# sur le jeu d'apprentissage seul.
-# F2 privilégie le rappel (beta = 2)
+# Seuil choisi par validation croisée, sur
+# l'apprentissage seul ; F2 privilégie le rappel
 f2 = make_scorer(fbeta_score, beta=2)
 regle = TunedThresholdClassifierCV(
     LogisticRegression(), scoring=f2).fit(

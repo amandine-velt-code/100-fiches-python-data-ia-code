@@ -46,10 +46,11 @@ grep -qx "2 passed" "$T/vert.txt"
 printf 'y\n' | git add -p gain.py >/dev/null
 git add tests/test_gain.py
 test -z "$(git diff)"
-{ git commit -m "Ignore les -99 (non mesuré)" 2>&1
-  # 4. un .env indexé par erreur : refusé
-  echo "CLE_API=factice" > .env
-  git add -f .env
-  git commit -m "Essai" 2>&1 || echo "(commit refusé)"
-} | propre > "$OUT/sortie_commit.txt"
+git commit -m "Ignore les -99 (non mesuré)" 2>&1 | propre \
+  > "$OUT/sortie_commit.txt"
+# 4. un .env indexé par erreur : refusé
+echo "CLE_API=factice" > .env
+git add -f .env
+{ git commit -m "Essai" 2>&1 || echo "(commit refusé)"; } \
+  | propre > "$OUT/sortie_commit_env.txt"
 git log --oneline > "$OUT/sortie_log.txt"

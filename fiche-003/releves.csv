@@ -1,0 +1,7 @@
+parcelle;date;espece;hauteur_cm;traitement
+P01;2026-05-04;Blé;42.5;témoin
+P02;2026-05-04;Blé;45.1;engrais
+P03;2026-05-04;Orge;;témoin
+P04;2026-05-11;Orge;38.0;engrais
+P05;2026-05-11;Blé;47.3;engrais
+P06;2026-05-11;Orge;36.2;témoin

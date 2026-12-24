@@ -1,14 +1,13 @@
 {
- "date": "2026-12-22T14:34:08+00:00",
+ "date": "2026-12-23T21:32:40+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "3188f489-8f3d-4ef6-ad9a-a2f4764c7210",
- "cout_usd": 0.031722600000000004,
+ "cout_usd": 0.0215848,
  "jetons": {
-  "entree": 2632,
-  "sortie": 1428
+  "entree": 2684,
+  "sortie": 928
  },
  "cible": "E05",
  "empreinte_prompt": "cc8c913575aa965b4790a8cc25ac809e841051fad3b7b156d5a0c0e1e48fe66b",
@@ -18,37 +17,37 @@
     "id": "E05-1",
     "code": "CONSTAT",
     "extrait": "Les arbres fleurissent plus tôt, fin mars au lieu de mi-avril",
-    "justification": "Le segment décrit ce que la personne a observé : floraison plus précoce, gelées tardives et récoltes perdues trois années sur sept."
+    "justification": "Le segment décrit des changements observés : floraison avancée, gelées de printemps et leur fréquence récente. La perte de récolte est mentionnée comme conséquence du gel, sans développement économique."
    },
    {
     "id": "E05-2",
     "code": "ADAPTATION",
     "extrait": "On a investi dans des tours antigel, des grosses hélices qui brassent l'air",
-    "justification": "Pratiques mises en place contre le gel (tours antigel, aspersion, arrachage des variétés précoces) et leurs limites techniques."
+    "justification": "Le segment énumère les pratiques mises en place contre le gel (tours, aspersion, arrachage des variétés précoces) et leurs limites techniques."
    },
    {
     "id": "E05-3",
     "code": "ECONOMIE",
     "extrait": "Les tours, c'est quarante mille euros pièce, j'en ai trois.",
-    "justification": "Le segment porte surtout sur l'argent : coût des investissements, emprunt sur quinze ans, prix de la pomme qui stagne face à la hausse des charges. L'allusion à l'âge reste secondaire."
+    "justification": "Le coût des tours, l'emprunt sur quinze ans et le prix stagnant de la pomme dominent. L'allusion à l'âge touche à AVENIR mais reste brève."
    },
    {
     "id": "E05-4",
     "code": "AVENIR",
-    "extrait": "Le verger, je sais pas ce qu'il va devenir, probablement arraché.",
-    "justification": "Pas de repreneur, enfants partis, avenir incertain du verger qui sera probablement arraché. Une émotion est présente, mais le thème dominant est la transmission."
+    "extrait": "J'ai soixante-deux ans, pas de repreneur.",
+    "justification": "Le thème central est l'absence de repreneur et le devenir du verger, probablement arraché. Le regret exprimé (VECU) porte sur cette absence de transmission."
    },
    {
     "id": "E05-5",
-    "code": "ECONOMIE",
-    "extrait": "l'assurance elle vous indemnise sur une moyenne des années passées, qui sont déjà des mauvaises années",
-    "justification": "Cas limite. La sortie du gel du régime des calamités agricoles relève d'INSTITUTIONS, mais la partie la plus développée porte sur l'assurance privée et la baisse des indemnités, que la grille classe en ECONOMIE."
+    "code": "INSTITUTIONS",
+    "extrait": "ils nous ont sortis du dispositif, il faut passer par l'assurance privée maintenant",
+    "justification": "Le segment porte sur la sortie du régime public des calamités agricoles et ses conséquences. Cas limite avec ECONOMIE, car le calcul de l'indemnisation par l'assurance est aussi développé, mais il est présenté comme une suite du changement de dispositif."
    },
    {
     "id": "E05-6",
     "code": "VECU",
     "extrait": "C'est un deuil, je trouve pas d'autre mot.",
-    "justification": "Veilles de nuit, fatigue et chagrin devant les fleurs gelées, décrits comme un deuil : le thème dominant est l'expérience émotionnelle."
+    "justification": "Le segment raconte les nuits de veille et la douleur devant les fleurs noires, qualifiée de deuil. Le gel sert de contexte à l'expérience émotionnelle."
    }
   ]
  }

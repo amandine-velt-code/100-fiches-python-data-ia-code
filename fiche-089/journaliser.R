@@ -1,6 +1,7 @@
 # Ajoute une ligne à journal.csv (créé au besoin)
 journaliser <- function(outil, objectif, decision,
-    verification, donnees = "donnees/souris.csv") {
+    verification,
+    donnees = "donnees/brutes/souris.csv") {
   git <- function(...) system2("git", c(...),
                                stdout = TRUE)
   # Identifiant court du dernier commit Git
@@ -9,7 +10,7 @@ journaliser <- function(outil, objectif, decision,
   # Modifié depuis le commit ? on prévient
   if (length(git("status", "--porcelain", "-uno",
                  "--", ".", ":!journal.csv")))
-    warning("modifications non commitées")
+    warning("fichiers non commités")
   # Empreinte SHA-256 : change si un octet change
   sha <- unname(tools::sha256sum(donnees))
   ligne <- data.frame(
@@ -24,6 +25,6 @@ journaliser <- function(outil, objectif, decision,
 }
 # Exemple, en fin de session, après le commit :
 journaliser("Claude Opus 5.6 (claude.ai)",
-            "choisir le test du plan",
+            "coder le test du plan",
             "lm par cage, refus du t par souris",
             "p recalculé en R et en Python")

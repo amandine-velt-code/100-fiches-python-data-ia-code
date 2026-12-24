@@ -1,7 +1,8 @@
 from shiny import reactive, req
 from shiny.express import input, render, ui
+
 from calculs import indicateurs, precedent
-from globals import d, equipes, liste
+from globals import ech, equipes, liste
 
 ui.page_opts(title="Rendus à temps ?")
 with ui.sidebar():
@@ -11,16 +12,19 @@ with ui.sidebar():
 
 @reactive.calc            # recalculé seulement
 def filtre():             # si les équipes changent
-    eq = req(input.eq())  # aucune : attendre
-    return d[d["equipe"].isin(eq)]
+    eq = req(input.eq())  # aucune : on attend
+    return ech[ech["equipe"].isin(eq)]
+
 @reactive.calc
 def ind():
-    m = input.mois()
-    return (indicateurs(filtre(), m),
-            indicateurs(filtre(), precedent(m)))
+    mois = input.mois()
+    return (indicateurs(filtre(), mois),
+            indicateurs(filtre(), precedent(mois)))
+
 def tuile(cle):           # "14 (+3)"
-    i, p = ind()
+    i, p = ind()          # i : ce mois ; p : avant
     return f"{i[cle]:g} ({i[cle] - p[cle]:+g})"
+
 with ui.layout_columns():
     with ui.value_box():
         "Reçus"

@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T15:55:55+00:00",
+ "date": "2026-12-23T21:13:19+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "ccfb23be-a186-41ea-9812-44be686bddfb",
- "cout_usd": 0.014852,
- "duree_ms": 1307,
+ "cout_usd": 0.015276,
+ "duree_ms": 1980,
  "tokens": {
   "input_tokens": 2,
-  "cache_creation_input_tokens": 1623,
+  "cache_creation_input_tokens": 1676,
   "cache_read_input_tokens": 0,
   "output_tokens": 93
  },

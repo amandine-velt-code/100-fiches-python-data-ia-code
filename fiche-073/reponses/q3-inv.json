@@ -1,17 +1,16 @@
 {
- "date": "2026-12-22T15:54:50+00:00",
+ "date": "2026-12-23T21:12:07+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "7396d84a-8dff-4f38-9fa4-0537a7969ef5",
- "cout_usd": 0.014764,
- "duree_ms": 1667,
+ "cout_usd": 0.015016,
+ "duree_ms": 2249,
  "tokens": {
   "input_tokens": 2,
-  "cache_creation_input_tokens": 1612,
+  "cache_creation_input_tokens": 1666,
   "cache_read_input_tokens": 0,
-  "output_tokens": 93
+  "output_tokens": 84
  },
  "cible": "q3-inv",
  "empreinte_prompt": "611f81fac7ab892a2cc4a2c4a87712cee7b93ae7d677fb4a613498aa6219d491",
@@ -50,13 +49,13 @@
   "ordre": [
    "p13",
    "p16",
-   "p06",
    "p17",
+   "p06",
    "p20",
-   "p03",
-   "p24",
-   "p01",
    "p10",
+   "p03",
+   "p01",
+   "p24",
    "p11"
   ]
  }

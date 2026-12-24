@@ -2,15 +2,17 @@ tour 0 : lister_echecs({'equipe': 'Plantes'})
    -> 37 échecs ; derniers : E01434, E01500, E01518
 tour 1 : relancer({'ident': 'E01518'})
    -> [erreur] refusé : ne pas retenter
-tour 2 : noter({'fait': 'Relance de E01518 (dernier
-   échec Plantes) refusée le 2026-12-22 : ne pas
+tour 2 : noter({'fait': 'Relance de E01518 (équipe
+   Plantes) refusée le 2026-12-23 : ne pas
    retenter.'})
    -> noté
-Je n'ai pas pu relancer E01518, l'échec le plus
-récent sur les 37 de Plantes (j'ai supposé que
-c'était celui au plus grand numéro), car la demande
-a été refusée. J'ai noté ce refus dans la mémoire et
-je ne la retenterai pas : il faut l'accord d'un
-humain pour réessayer.
-tokens : 6489 en entrée (dont 5648 relus du cache),
-463 en sortie ; 4 requêtes ; coût estimé 0,017 USD
+La relance de E01518, que j'ai pris pour le dernier
+échec de Plantes car il est cité en dernier et porte
+le numéro le plus élevé (la liste ne donne pas de
+dates), a été refusée : l'échantillon n'a donc pas
+été relancé. Je n'ai pas réessayé et j'ai noté le
+refus, dont le motif n'est pas précisé ; il faut
+voir avec la personne qui valide les relances si
+vous voulez la maintenir.
+tokens : 6645 en entrée (dont 5851 relus du cache),
+465 en sortie ; 4 requêtes ; coût estimé 0,017 USD

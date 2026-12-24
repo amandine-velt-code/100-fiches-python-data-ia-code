@@ -9,6 +9,9 @@
 #    dk 'OUT=$(mktemp -d) PY=/tmp/viz/v/bin/python bash lancer.sh \
 #        >/dev/null; head -1 $OUT/req_pai.jsonl | …'  (voir tester_code.sh)
 # 2. Sur l'hôte : bash appeler_claude.sh essai_1
+# essai_1.json (23/12/2026) : avec l'intermédiaire neutre
+# (PATH=<racine>/outils/neutre:$PATH), qui ajoute une consigne de
+# neutralité au prompt système.
 # La réponse varie d'un appel à l'autre.
 set -euo pipefail
 ICI="$(cd "$(dirname "$0")" && pwd)"
@@ -19,7 +22,7 @@ VERSION="$(claude --version | cut -d' ' -f1)"
 DK="$(command -v dk || echo dk)"  # dk : sur l'hôte
 AUTORISES="mcp__labo__decrire,mcp__labo__taux_echec,StructuredOutput"
 SCH="$(python3 -I "$ICI/reel.py" schema)"
-OPTIONS=(--model claude-opus-5-5 --strict-mcp-config --tools ""
+OPTIONS=(--model claude-opus-5-6 --strict-mcp-config --tools ""
   --allowedTools "$AUTORISES" --permission-mode dontAsk
   --setting-sources "" --no-session-persistence
   --max-budget-usd 0.50 --output-format stream-json --verbose)

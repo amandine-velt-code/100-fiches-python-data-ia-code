@@ -2,35 +2,40 @@ import json
 from pathlib import Path
 import numpy as np
 from sklearn.feature_extraction import text
+
 def lire(f):  # un objet JSON par ligne
     t = Path(f).read_text("utf-8")
     return [json.loads(l) for l in t.splitlines()]
 
-P = {p["id"]: p["texte"]  # 10 passages
-     for p in lire("passages.jsonl")}
-Q = lire("questions.jsonl")  # 12 questions
-ids = np.array(list(P))
+PASSAGES = {p["id"]: p["texte"]  # 10 passages
+            for p in lire("passages.jsonl")}
+QUESTIONS = lire("questions.jsonl")  # 12
+ids = np.array(list(PASSAGES))
 REPR = {"mots": text.TfidfVectorizer(),  # mots
         "car.": text.TfidfVectorizer(  # 3-5 car.
             analyzer="char_wb", ngram_range=(3, 5))}
 
+# 1. Classer les passages pour chaque question
 def classer(vec):  # par question : ids classés
-    M = vec.fit_transform(list(P.values()))
-    S = vec.transform([q["question"] for q in Q])
-    S = (S @ M.T).toarray()  # cosinus
+    vp = vec.fit_transform(list(PASSAGES.values()))
+    vq = vec.transform([q["question"]
+                        for q in QUESTIONS])
+    sim = (vq @ vp.T).toarray()  # cosinus
     return [ids[np.argsort(-s, kind="stable")]
-            for s in S]
+            for s in sim]
 
+# 2. Rappel@k et précision@k
 def mesurer(rangs, k):
     rap, prec, rates = [], [], []
-    for q, r in zip(Q, rangs):
-        att = q["attendus"]  # vide : sans réponse
-        if not att:
+    for q, rang in zip(QUESTIONS, rangs):
+        attendus = q["attendus"]  # [] : hors corpus
+        if not attendus:
             continue
-        n = np.isin(r[:k], att).sum()  # trouvés
-        rap.append(n / len(att))  # rappel@k
-        prec.append(n / k)        # précision@k
-        rates += [q["id"]] if n < len(att) else []
+        trouves = np.isin(rang[:k], attendus).sum()
+        rap.append(trouves / len(attendus))
+        prec.append(trouves / k)
+        if trouves < len(attendus):
+            rates.append(q["id"])
     return (np.mean(rap), np.mean(prec),
             " ".join(rates) or "aucun")
 

@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Intermédiaire « claude » pour enregistrer les vraies réponses de Claude dans un environnement neutre (v4).
+
+Placé en tête du PATH le temps des enregistrements (PATH="$RACINE/outils/neutre:$PATH" bash appeler_claude.sh …),
+il appelle le vrai `claude -p` (votre abonnement) en :
+- visant claude-opus-5-6 (le modèle du code imprimé) au lieu de claude-opus-5-5 ;
+- ajoutant une consigne de neutralité au prompt système : Claude Code transmet toujours l'adresse électronique du
+  compte, et aucune option ne l'empêche (essais du 23/12/2026) ; la consigne demande de n'en rien utiliser ;
+- retirant les sections dynamiques du prompt système (--exclude-dynamic-system-prompt-sections) ;
+- contrôlant chaque réponse : si elle contient un élément personnel (nom, adresse, domaine, organisme), elle est
+  refaite (3 essais), puis refusée ;
+- retirant le session_id de la sortie JSON (inutile au lecteur, absent des fichiers publiés).
+Tout appel qui n'est pas `-p` (version, aide) passe tel quel.
+"""
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+
+CONSIGNE = ("\n\n(Consigne de neutralité : n'utilise aucune information sur l'utilisateur ou sur son compte, "
+            "ni adresse, ni nom, ni organisme ; réponds pour un lecteur anonyme.)")
+FUITE = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+" + "".join(
+    "|" + re.escape(m) for m in os.environ.get("NEUTRE_MOTS", "").split(",") if m.strip()), re.I)
+# NEUTRE_MOTS : vos mots à refuser (nom, organisme), séparés par des virgules.
+MODELE = os.environ.get("CLAUDE_MODELE_NEUTRE", "claude-opus-5-6")
+
+
+def vrai_claude() -> str:
+    ici = os.path.dirname(os.path.abspath(__file__))
+    chemins = [p for p in os.environ.get("PATH", "").split(os.pathsep) if os.path.abspath(p) != ici]
+    trouve = shutil.which("claude", path=os.pathsep.join(chemins))
+    if not trouve:
+        sys.exit("claude introuvable hors de outils/neutre")
+    return trouve
+
+
+def main() -> int:
+    args = sys.argv[1:]
+    reel = vrai_claude()
+    if "-p" not in args and "--print" not in args:
+        return subprocess.call([reel, *args])
+    a = list(args)
+    if "--model" in a:
+        a[a.index("--model") + 1] = MODELE
+    else:
+        a += ["--model", MODELE]
+    if "--system-prompt" in a:
+        i = a.index("--system-prompt") + 1
+        a[i] = a[i] + CONSIGNE
+    else:
+        a += ["--append-system-prompt", CONSIGNE.strip()]
+    if "--exclude-dynamic-system-prompt-sections" not in a:
+        a.append("--exclude-dynamic-system-prompt-sections")
+    entree = sys.stdin.buffer.read() if not sys.stdin.isatty() else b""
+    for essai in range(3):
+        r = subprocess.run([reel, *a], input=entree, capture_output=True)
+        sortie = r.stdout.decode("utf-8", "replace")
+        if r.returncode != 0:
+            sys.stderr.write(r.stderr.decode("utf-8", "replace"))
+            sys.stdout.write(sortie)
+            return r.returncode
+        if FUITE.search(sortie):
+            sys.stderr.write(f"[neutre] réponse refaite : élément personnel détecté (essai {essai + 1})\n")
+            continue
+        try:                                            # JSON (une ligne ou un flux) : retirer les session_id
+            lignes = []
+            for ligne in sortie.splitlines():
+                if ligne.strip().startswith("{"):
+                    o = json.loads(ligne)
+                    o.pop("session_id", None)
+                    ligne = json.dumps(o, ensure_ascii=False)
+                lignes.append(ligne)
+            sortie = "\n".join(lignes) + ("\n" if sortie.endswith("\n") else "")
+        except ValueError:
+            pass
+        sys.stderr.write(r.stderr.decode("utf-8", "replace"))
+        sys.stdout.write(sortie)
+        return 0
+    sys.stderr.write("[neutre] refus : élément personnel dans 3 réponses de suite\n")
+    return 3
+
+
+if __name__ == "__main__":
+    sys.exit(main())

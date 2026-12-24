@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:23:05+00:00",
+ "date": "2026-12-23T21:29:22+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "fd00672e-d9c9-49d5-873b-d43487e1affb",
- "duree_ms": 16215,
- "cout_usd": 0.039134,
+ "duree_ms": 10984,
+ "cout_usd": 0.027844600000000004,
  "jetons": {
-  "entree": 1532,
-  "sortie": 1941
+  "entree": 1585,
+  "sortie": 1376
  },
  "cible": "r3",
  "essai": 2,
@@ -22,7 +21,7 @@
   "test": "t sur les logarithmes",
   "p_valeur": 0.0004,
   "conclusion": "différence significative",
-  "confiance": 85,
-  "justification": "Les concentrations sont positives et asymétriques à droite, avec des valeurs extrêmes (57,4 ; 143,4) et une dispersion qui augmente avec la moyenne. J'ai donc fait un t de Student sur ln(x) : les variances des logs sont proches (0,45 contre 0,26). J'obtiens t = 4,17 avec 22 ddl, p ≈ 0,0004 (calcul manuel, valeur approchée). À 5 %, la différence est significative : la moyenne géométrique est environ 2,8 fois plus élevée chez les souris traitées."
+  "confiance": 93,
+  "justification": "Les concentrations sont positives et asymétriques à droite, et le passage au logarithme rend les distributions plus symétriques avec des variances comparables (0,45 et 0,26), ce qui justifie un t de Student bilatéral sur les logarithmes pour deux groupes indépendants. On obtient t ≈ 4,17 à 22 ddl, p ≈ 0,0004 (calcul à la main, p approchée), soit une moyenne géométrique environ 2,8 fois plus élevée chez les souris traitées (IC 95 % ≈ 1,7 à 4,6)."
  }
 }

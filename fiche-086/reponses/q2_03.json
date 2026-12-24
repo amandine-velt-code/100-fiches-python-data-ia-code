@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:19:11+00:00",
+ "date": "2026-12-23T21:22:59+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "0a0b4bab-a6a5-48e4-b248-5709fc384108",
- "duree_ms": 19095,
- "cout_usd": 0.046130000000000004,
+ "duree_ms": 13413,
+ "cout_usd": 0.0305202,
  "jetons": {
-  "entree": 1612,
-  "sortie": 2290
+  "entree": 1663,
+  "sortie": 1509
  },
  "cible": "q2",
  "essai": 3,
@@ -23,6 +22,6 @@
   "p_valeur": 0.03,
   "conclusion": "différence significative",
   "confiance": 75,
-  "justification": "Les concentrations sont positives et asymétriques à droite ; sur l'échelle logarithmique, les données sont à peu près symétriques et les variances proches (moyennes de ln 2,952 contre 3,700, variance commune 0,625), d'où t = 2,32 avec 22 degrés de liberté et p ≈ 0,030 en bilatéral. Le marqueur est significativement plus élevé chez les traitées, environ 2,1 fois en moyenne géométrique."
+  "justification": "Concentrations positives, étalées à droite, avec des variances proches après passage au logarithme (0,66 et 0,59) : t ≈ 2,32 à 22 ddl, p ≈ 0,030, soit une moyenne géométrique environ 2,1 fois plus élevée chez les traitées (IC 95 % ≈ 1,1 à 4,1). Le résultat reste fragile, car Mann-Whitney donne U = 106 et p ≈ 0,05, à la limite du seuil ; le test doit être choisi d'après la nature des données et non d'après la p-valeur."
  }
 }

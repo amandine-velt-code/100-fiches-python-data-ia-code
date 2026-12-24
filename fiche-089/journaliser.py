@@ -10,15 +10,17 @@ def git(*args):  # erreur si pas de dépôt Git
                        capture_output=True,
                        check=True)
     return r.stdout.strip()
+
 def journaliser(outil, objectif, decision,
-        verification, donnees="donnees/souris.csv"):
+        verification,
+        donnees="donnees/brutes/souris.csv"):
     # Ajoute une ligne à journal.csv
     # Identifiant court du dernier commit Git
     commit = git("rev-parse", "--short", "HEAD")
     # Modifié depuis le commit ? on prévient
     if git("status", "--porcelain", "-uno", "--",
            ".", ":!journal.csv"):
-        warnings.warn("modifications non commitées")
+        warnings.warn("fichiers non commités")
     # Empreinte SHA-256 : change si un octet change
     with open(donnees, "rb") as f:
         sha = hashlib.file_digest(f, "sha256")

@@ -6,8 +6,8 @@ claude -p reçoit le prompt système et la question d'agent_pai.py, les
 deux outils servis par serveur_mcp.py (MCP) et, par --json-schema, le
 schéma de Verdict tel que Pydantic AI l'envoie (output_config, capté
 par le faux serveur : reponses/requete_pai.json). Ce que claude -p ne
-transmet pas : model (Claude Opus 5.5 au lieu de 5.6), max_tokens,
-tool_choice ; il ajoute ses propres instructions.
+transmet pas : max_tokens, tool_choice ; il ajoute ses propres
+instructions. Modèle : Claude Opus 5.6, celui d'agent_pai.py.
 
   python3 reel.py systeme | question | schema
   python3 reel.py enregistrer META < brut.jsonl > essai.json
@@ -98,7 +98,6 @@ def enregistrer(meta):
         **{k: meta[k] for k in ("outil", "systeme", "message",
                                 "schema", "autorises", "options")},
         "modele": list(fin["modelUsage"]),
-        "session_id": fin["session_id"],
         "empreinte_prompt": empreinte(
             meta["systeme"], meta["message"], meta["schema"],
             meta["autorises"], meta["options"]),
@@ -146,7 +145,8 @@ def verifier(chemin):
     from fastmcp import Client
     from serveur_mcp import mcp
     t = json.load(open(chemin, encoding="utf-8"))
-    assert t["modele"] == ["claude-opus-5-5"]
+    assert t["modele"] == ["claude-opus-5-6"]
+    assert "session_id" not in t
     assert t["outil"].startswith("claude -p (Claude Code 2.1.333) + MCP")
     assert (t["systeme"], t["message"], t["schema"]) == (
         systeme(), question(), schema())

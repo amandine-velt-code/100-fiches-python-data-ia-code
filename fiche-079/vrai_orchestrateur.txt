@@ -1,1 +1,1 @@
-Orchestrateur : 7 appels, 10419 tokens, 30 s
+Orchestrateur : 7 appels, 10373 tokens, 22 s

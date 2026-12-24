@@ -9,8 +9,9 @@ repris de la fiche 76 ; en plus, les jetons de chaque requête.
 Juge : les requêtes de juge.py (telles que le SDK les construit, notées
 par faux_modele.py, variable REQUETES) envoyées à claude -p
 --json-schema, comme la fiche 74. Ce que claude -p ne transmet pas :
-model (Claude Opus 5.5 au lieu de 5.6) et max_tokens.
+max_tokens (le modèle, claude-opus-5-6, est passé par --model).
 
+  python3 reel.py budget > cas_reel.jsonl   # budget du vrai modèle
   python3 reel.py question CAS              # question du cas
   python3 reel.py systeme                   # SYSTEME d'agent.py
   python3 reel.py enregistrer META < brut.jsonl > essai.json
@@ -45,6 +46,21 @@ def systeme():
 
 def question(id_):
     return next(c["question"] for c in cas() if c["id"] == id_)
+
+
+# Budget en tokens du vrai modèle. Celui de cas.jsonl est réglé sur le
+# faux modèle (600 tokens dans la 1re requête). Claude Code envoie
+# 1 250 tokens dès la 1re requête (ses instructions et les outils,
+# mesuré le 22/12/2026, avant le nouvel essai) et les renvoie à chaque
+# requête : on ajoute l'écart, 650 tokens, par tour permis. Réglé AVANT
+# de relancer les 40 essais du 23/12/2026, sans regarder leurs scores.
+ECART_PAR_TOUR = 1250 - 600
+
+
+def budget_reel():
+    for c in cas():
+        c["max_jetons"] += ECART_PAR_TOUR * c["max_tours"]
+        print(json.dumps(c, ensure_ascii=False))
 
 
 def empreinte(*parts):
@@ -110,7 +126,6 @@ def enregistrer(meta):
         **{k: meta[k] for k in ("outil", "cas", "essai", "systeme",
                                 "message", "autorises", "options")},
         "modele": list(fin["modelUsage"]),
-        "session_id": fin["session_id"],
         "empreinte_prompt": empreinte(meta["systeme"], meta["message"],
                                       meta["autorises"],
                                       meta["options"]),
@@ -189,7 +204,6 @@ def jenregistrer(cible, version, f):
             timespec="seconds"),
         "outil": f"claude -p (Claude Code {version}), sans outils",
         "modele": list(brut["modelUsage"]),
-        "session_id": brut["session_id"],
         "cout_usd": brut["total_cost_usd"],
         "duree_api_ms": brut.get("duration_api_ms"),
         "jetons": {k: u[k] for k in (
@@ -234,7 +248,7 @@ def verifier(chemins):
     cout = 0.0
     for chemin in chemins:
         t = json.load(open(chemin, encoding="utf-8"))
-        assert t["modele"] == ["claude-opus-5-5"], chemin
+        assert t["modele"] == ["claude-opus-5-6"], chemin
         assert t["outil"].startswith(
             "claude -p (Claude Code 2.1.333) + MCP"), chemin
         assert (t["systeme"], t["message"]) == (
@@ -256,7 +270,9 @@ def verifier(chemins):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    if a[0] == "question":
+    if a[0] == "budget":
+        budget_reel()
+    elif a[0] == "question":
         print(question(a[1]))
     elif a[0] == "systeme":
         print(systeme())

@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:24:30+00:00",
+ "date": "2026-12-23T21:25:00+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "a2aad9ba-96e1-4719-894b-eea224cd6789",
- "duree_ms": 41671,
- "cout_usd": 0.1060492,
+ "duree_ms": 17091,
+ "cout_usd": 0.0391754,
  "jetons": {
-  "entree": 1630,
-  "sortie": 4934
+  "entree": 1680,
+  "sortie": 1598
  },
  "cible": "q3",
  "essai": 1,
@@ -22,7 +21,7 @@
   "test": "Mann-Whitney",
   "p_valeur": 0.0519,
   "conclusion": "pas de différence significative",
-  "confiance": 85,
-  "justification": "Le groupe témoin obtient une somme des rangs de 116, soit U = 38 contre 106 pour le groupe traité ; sans ex-aequo, la p-valeur bilatérale exacte vaut 2 × 70 125 / 2 704 156 ≈ 0,052 (calcul fait à la main, approximation normale ≈ 0,053). Cette valeur dépasse 0,05 : au seuil de 5 %, le test ne montre pas de différence significative, même si le résultat est à la limite et que les valeurs du groupe traité semblent plus élevées."
+  "confiance": 93,
+  "justification": "U = 38 (l'autre U = 106 ; n = 12 et 12, sans ex æquo), juste au-dessus de la valeur critique bilatérale de 37 à 5 %, d'où p ≈ 0,052 (valeur de la loi exacte obtenue à la main par un développement d'Edgeworth, à vérifier par logiciel). Le résultat est non significatif mais très proche du seuil : les valeurs tendent à être plus élevées chez les souris traitées, et cela ne prouve pas l'absence d'effet."
  }
 }

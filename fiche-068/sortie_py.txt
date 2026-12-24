@@ -8,7 +8,7 @@ Q4_0 : 4.5 bits/poids, règle 423 Mo, fichier 429 Mo
   - contraint : {'espece': 'Vitis vinifera', 'n':
     '48', 'date': '2026-03-12', 'type': 'extrais'}
 Q8_0 : 8.5 bits/poids, règle 799 Mo, fichier 805 Mo
-  pic de mémoire 1.4 Go, ≈ 30 tokens/s
+  pic de mémoire 1.4 Go, ≈ 20 tokens/s
   - La capitale de l'Australie est Sydney.
   - Une année bissextile est une année qui a 366
     jours, ce qui est possible si le jour du

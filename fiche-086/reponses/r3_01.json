@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:21:54+00:00",
+ "date": "2026-12-23T21:28:12+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "33e5d6a4-dcd2-4cbe-880d-f8cc7ab3d7aa",
- "duree_ms": 16197,
- "cout_usd": 0.044625200000000004,
+ "duree_ms": 10327,
+ "cout_usd": 0.032935400000000004,
  "jetons": {
-  "entree": 1532,
-  "sortie": 1902
+  "entree": 1585,
+  "sortie": 1324
  },
  "cible": "r3",
  "essai": 1,
@@ -22,7 +21,7 @@
   "test": "t sur les logarithmes",
   "p_valeur": 0.0004,
   "conclusion": "différence significative",
-  "confiance": 85,
-  "justification": "Les concentrations sont positives et asymétriques à droite, mais leurs logarithmes sont à peu près symétriques avec des variances proches (0,45 contre 0,26). Le test t sur les log donne t ≈ 4,17 (ddl = 22, p ≈ 0,0004) : les moyennes géométriques sont environ 2,8 fois plus élevées chez les souris traitées (≈ 46,7 contre 16,9 pg/mL)."
+  "confiance": 92,
+  "justification": "The concentrations are positive and right-skewed, with spread increasing with the mean, and the log transform makes the variances similar (log SD about 0.67 vs 0.51), so an unpaired t-test on the logs is appropriate. Hand calculation gives t ≈ 4.17, 22 df, two-sided p ≈ 0.0004, with a geometric mean about 2.8 times higher in treated mice (95% CI about 1.7 to 4.6)."
  }
 }

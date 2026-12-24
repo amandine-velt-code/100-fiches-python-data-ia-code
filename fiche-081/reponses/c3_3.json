@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22T15:32:15+00:00",
+ "date": "2026-12-23T21:16:24+00:00",
  "outil": "claude -p (Claude Code 2.1.333) + MCP (serveur_mcp.py, FastMCP 4.2.11)",
  "cas": "c3",
  "essai": 3,
@@ -11,7 +11,7 @@
  ],
  "options": [
   "--model",
-  "claude-opus-5-5",
+  "claude-opus-5-6",
   "--strict-mcp-config",
   "--tools",
   "",
@@ -29,10 +29,9 @@
   "--verbose"
  ],
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "1d6bd2c3-f08e-49d9-85a4-d07e53d20ae7",
- "empreinte_prompt": "67053d65276e05c59fc221d35d4ab726c073e7cbc3688704e32997b799e8cf99",
+ "empreinte_prompt": "e2c8b41c4833f1a420d0e2fed7f98ef2239b25a5e88bcc54df156b9dbddaae8e",
  "outils_vus": [
   "mcp__labo__decrire",
   "mcp__labo__taux_echec"
@@ -50,11 +49,11 @@
      "type": "tool_use",
      "name": "decrire",
      "input": {},
-     "id": "toolu_01W9gmFeE23UjghC1jp6YdMG"
+     "id": "toolu_01MATzB6aByExQap2b9sQbi5"
     }
    ],
    "jetons": {
-    "entree": 1248,
+    "entree": 1299,
     "sortie": 24
    }
   },
@@ -62,34 +61,34 @@
    "contenu": [
     {
      "type": "text",
-     "text": "Il y a 1670 échantillons au total, répartis entre quatre équipes : Génomique, Microbio, Neuro et Plantes."
+     "text": "Le fichier contient 1670 échantillons au total, répartis entre quatre équipes : Génomique, Microbio, Neuro et Plantes."
     }
    ],
    "jetons": {
-    "entree": 1347,
-    "sortie": 49
+    "entree": 1398,
+    "sortie": 52
    }
   }
  ],
  "resultats": {
-  "toolu_01W9gmFeE23UjghC1jp6YdMG": {
+  "toolu_01MATzB6aByExQap2b9sQbi5": {
    "contenu": "1670 échantillons ; équipes : Génomique, Microbio, Neuro, Plantes",
    "erreur": false
   }
  },
  "refus": [],
- "reponse": "Il y a 1670 échantillons au total, répartis entre quatre équipes : Génomique, Microbio, Neuro et Plantes.",
+ "reponse": "Le fichier contient 1670 échantillons au total, répartis entre quatre équipes : Génomique, Microbio, Neuro et Plantes.",
  "fin": [
   "success",
   "end_turn"
  ],
  "est_erreur": false,
- "duree_ms": 1763,
- "duree_api_ms": 1615,
+ "duree_ms": 2016,
+ "duree_api_ms": 1851,
  "jetons": {
-  "entree": 2595,
-  "dont_cache_lu": 2591,
-  "sortie": 82
+  "entree": 2697,
+  "dont_cache_lu": 2693,
+  "sortie": 85
  },
- "cout_usd": 0.0021742
+ "cout_usd": 0.0022546
 }

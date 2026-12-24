@@ -1,14 +1,13 @@
 {
- "date": "2026-12-22T14:34:45+00:00",
+ "date": "2026-12-23T21:33:02+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "f40f2d49-b6e9-4d6f-9c78-0059bc68f2f3",
- "cout_usd": 0.0294634,
+ "cout_usd": 0.0175656,
  "jetons": {
-  "entree": 2636,
-  "sortie": 1315
+  "entree": 2688,
+  "sortie": 727
  },
  "cible": "E08",
  "empreinte_prompt": "8a2d6b5feb3c6094fe57c7ace67a2ea78c7b17c477beeea5f6d0756317564cb5",
@@ -18,37 +17,37 @@
     "id": "E08-1",
     "code": "VECU",
     "extrait": "Les voir partir dans le camion, euh, ça m'a fait quelque chose, je vous dis pas.",
-    "justification": "Le thème le plus développé est l'émotion : épuisement (« à bout ») et peine de voir partir un troupeau sélectionné pendant quinze ans. La vente des brebis est le contexte, pas le cœur du propos."
+    "justification": "Le segment s'ouvre sur l'épuisement et se clôt sur l'émotion du départ des brebis ; la sécheresse et la vente n'en sont que le contexte."
    },
    {
     "id": "E08-2",
     "code": "CONSTAT",
     "extrait": "Les mares sont à sec en juillet, et les parcours, les collines, ils sont grillés",
-    "justification": "La personne décrit ce qu'elle observe : pluies concentrées en hiver, étés secs, mares à sec, parcours grillés."
+    "justification": "Description de changements observés : répartition des pluies, mares à sec, végétation grillée. La gravité n'est pas mise en doute."
    },
    {
     "id": "E08-3",
     "code": "ECONOMIE",
-    "extrait": "Avec moins de brebis il y a moins d'agneaux, donc moins de rentrées",
-    "justification": "Le segment porte sur les revenus en baisse, les charges fixes, un deuxième prêt de trésorerie et l'avertissement du comptable."
+    "extrait": "moins de rentrées, mais les charges fixes elles bougent pas",
+    "justification": "Tout le segment porte sur la baisse des revenus, les charges fixes et le recours à un deuxième prêt de trésorerie."
    },
    {
     "id": "E08-4",
     "code": "INSTITUTIONS",
     "extrait": "Par contre les aides sécheresse, on les a touchées dix-huit mois après, quand le mal était fait.",
-    "justification": "Le segment est surtout consacré aux organismes et aides publiques : cellule d'accompagnement de la MSA et retard des aides sécheresse. Le soulagement exprimé reste secondaire."
+    "justification": "Le segment porte sur l'action de la MSA et le retard des aides publiques ; le réconfort ressenti (VECU) reste secondaire."
    },
    {
     "id": "E08-5",
     "code": "ADAPTATION",
     "extrait": "Des brebis d'une race plus rustique, qui marchent plus et qui mangent de tout.",
-    "justification": "La personne décrit des pratiques essayées : race plus rustique et pâturage des vignes en hiver chez un vigneron."
+    "justification": "Pratiques essayées : race plus rustique et pâturage hivernal des vignes ; la réserve finale sur le « bricolage » est brève."
    },
    {
     "id": "E08-6",
     "code": "AVENIR",
-    "extrait": "Peut-être que je vendrai, peut-être que je ferai autre chose.",
-    "justification": "Le segment porte sur l'incertitude quant au maintien de l'exploitation dans cinq ans : vente possible ou reconversion."
+    "extrait": "Je sais pas si je serai encore là dans cinq ans.",
+    "justification": "Le segment porte sur l'incertitude du maintien de l'exploitation, avec vente ou changement d'activité envisagés ; le revenu de l'épouse est secondaire."
    }
   ]
  }

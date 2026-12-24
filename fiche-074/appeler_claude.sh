@@ -25,7 +25,7 @@ appel() {  # $1 : cible, $2 : fichier de sortie
   msg="$(python3 -I "$ICI/reel.py" message "$1" "$REQ")"
   sch="$(python3 -I "$ICI/reel.py" schema "$1" "$REQ")"
   (cd "$NEUTRE" && claude -p "$msg" \
-    --model claude-opus-5-5 --output-format json \
+    --model claude-opus-5-6 --output-format json \
     --system-prompt "$sys" ${sch:+--json-schema "$sch"} \
     --tools "" --strict-mcp-config \
     --setting-sources "" --no-session-persistence < /dev/null

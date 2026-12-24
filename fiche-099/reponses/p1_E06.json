@@ -1,14 +1,13 @@
 {
- "date": "2026-12-22T14:31:53+00:00",
+ "date": "2026-12-23T21:31:19+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "03d50526-c6f4-4c3a-9aac-d4c8e1452bfe",
- "cout_usd": 0.0394312,
+ "cout_usd": 0.0265774,
  "jetons": {
-  "entree": 2596,
-  "sortie": 1439
+  "entree": 2651,
+  "sortie": 802
  },
  "cible": "E06",
  "empreinte_prompt": "41ca454f03de99746ba0ec8df696c31cef43a8588c34e227342ac5e6227e01e7",
@@ -17,38 +16,38 @@
    {
     "id": "E06-1",
     "code": "DOUTE",
-    "extrait": "Des sécheresses il y en a toujours eu, mon grand-père il me racontait 76",
-    "justification": "L'éleveur relativise les sécheresses actuelles par rapport à 1976. Il conteste aussi la responsabilité de l'élevage. Le doute porte sur la gravité et sur l'origine humaine du changement, donc DOUTE l'emporte (règle 2)."
+    "extrait": "Des sécheresses il y en a toujours eu, mon grand-père il me racontait 76, c'était pire que maintenant.",
+    "justification": "La personne relativise la gravité du réchauffement et rejette la responsabilité de l'élevage ; DOUTE prime sur le sentiment d'injustice (VECU) exprimé à la fin."
    },
    {
     "id": "E06-2",
     "code": "CONSTAT",
     "extrait": "l'herbe elle s'arrête plus tôt l'été, fin juin elle est jaune",
-    "justification": "Il décrit un changement qu'il voit lui-même : l'herbe s'arrête plus tôt l'été. L'affourragement passe aussi de septembre à juillet. Il n'exprime aucun doute dans ce segment."
+    "justification": "Le segment décrit un changement observé dans les prés ; l'affouragement avancé en juillet sert surtout à illustrer ce constat. Aucun doute n'est exprimé."
    },
    {
     "id": "E06-3",
     "code": "DOUTE",
     "extrait": "Moi je crois à ce que je vois dans mes prés, le reste, les modèles, j'attends.",
-    "justification": "Il met en doute les experts et les modèles climatiques en évoquant l'« ère glaciaire » annoncée autrefois. C'est un doute sur le changement climatique, donc DOUTE l'emporte (règle 2)."
+    "justification": "La personne met en cause la fiabilité des experts et des modèles climatiques, ce qui revient à douter du changement climatique annoncé ; la règle de priorité s'applique."
    },
    {
     "id": "E06-4",
     "code": "ADAPTATION",
-    "extrait": "Et je fais du pâturage tournant, des petites parcelles, on change tous les trois jours.",
-    "justification": "Il décrit des pratiques changées : des haies plantées pour l'ombre des bêtes et le pâturage tournant. Le voisin l'a imité. Il dit ne pas l'avoir fait pour le climat, mais il ne remet pas le changement en cause, donc pas de DOUTE."
+    "extrait": "je fais du pâturage tournant, des petites parcelles, on change tous les trois jours",
+    "justification": "Le thème dominant est le changement de pratiques (haies pour l'ombre, pâturage tournant). La personne écarte le climat comme motif des haies, sans mettre en doute son origine humaine ni sa gravité."
    },
    {
     "id": "E06-5",
     "code": "INSTITUTIONS",
     "extrait": "Bilan carbone, diagnostic, certification, on passe plus de temps devant l'ordinateur que dehors.",
-    "justification": "Il critique les normes, les démarches administratives et ceux qui prescrivent les façons de travailler. Le ressentiment est présent, mais le thème le plus développé est la réglementation, donc INSTITUTIONS plutôt que VECU."
+    "justification": "Le segment porte sur les normes et la charge administrative ; l'agacement envers ceux qui les prescrivent (VECU) reste secondaire."
    },
    {
     "id": "E06-6",
     "code": "ECONOMIE",
     "extrait": "le foin que j'ai acheté l'an dernier il a mangé tout ce que j'ai gagné",
-    "justification": "Le segment parle du prix de vente des broutards, du coût du foin acheté et de la dépendance envers la banque et le marchand d'aliment. Ce sont des revenus et des coûts, donc ECONOMIE."
+    "justification": "Le segment traite du prix de vente du broutard, du coût du foin et de l'aliment, et du poids de la banque."
    }
   ]
  }

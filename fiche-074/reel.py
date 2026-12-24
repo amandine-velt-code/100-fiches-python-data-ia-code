@@ -7,8 +7,8 @@ Les requêtes ne sont pas réécrites à la main : le faux serveur les
 note telles que le SDK les a construites (variable REQUETES, voir
 lancer.sh). On en tire la consigne (système), le message (question,
 3 extraits, réponse) et le schéma JSON tiré de Verdict, passé à
-claude -p --json-schema. Ce que claude -p ne transmet pas : model
-(Claude Opus 5.5 au lieu de 5.6) et max_tokens. Cible : l'id de la
+claude -p --json-schema. Ce que claude -p ne transmet pas :
+max_tokens (le modèle, claude-opus-5-6, est passé par --model). Cible : l'id de la
 question (q1 à q9, q12 ; q10 et q11 sont des refus, non jugés).
 
   python3 reel.py cibles REQUETES            # une cible par ligne
@@ -67,7 +67,6 @@ def enregistrer(cible, version, f):
             timespec="seconds"),
         "outil": f"claude -p (Claude Code {version}), sans outils",
         "modele": list(brut["modelUsage"]),
-        "session_id": brut["session_id"],
         "cout_usd": brut["total_cost_usd"],
         "duree_ms": brut.get("duration_api_ms"),
         "tokens": {k: u[k] for k in (

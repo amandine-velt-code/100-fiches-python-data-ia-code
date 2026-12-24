@@ -14,7 +14,7 @@ runner = client.beta.messages.tool_runner(
     max_iterations=6,       # limite de tours
     messages=[{"role": "user",
                "content": question}])
-tokens = 0
+tokens = 0  # entrée + sortie, hors cache (§ 5)
 for tour, rep in enumerate(runner):  # 1 réponse
     tokens += (rep.usage.input_tokens
                + rep.usage.output_tokens)

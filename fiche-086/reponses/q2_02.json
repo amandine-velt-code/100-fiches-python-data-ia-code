@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:18:51+00:00",
+ "date": "2026-12-23T21:22:44+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "0db94f45-f8ae-4576-9b4c-a5d1f9dbeacf",
- "duree_ms": 13857,
- "cout_usd": 0.03325,
+ "duree_ms": 12410,
+ "cout_usd": 0.0303402,
  "jetons": {
-  "entree": 1612,
-  "sortie": 1646
+  "entree": 1663,
+  "sortie": 1500
  },
  "cible": "q2",
  "essai": 2,
@@ -22,7 +21,7 @@
   "test": "t sur les logarithmes",
   "p_valeur": 0.03,
   "conclusion": "différence significative",
-  "confiance": 80,
-  "justification": "Les concentrations sont positives et nettement asymétriques à droite, avec de grandes valeurs comme 96,7 et 165,2, ce qui suggère une distribution log-normale ; j'ai donc appliqué un test t de Student aux logarithmes népériens, dont les variances sont proches (0,66 contre 0,59). On obtient t = 2,32 avec 22 degrés de liberté et p ≈ 0,03 < 0,05 : le groupe traité a une concentration significativement plus élevée, avec une moyenne géométrique environ 2,1 fois supérieure."
+  "confiance": 72,
+  "justification": "Les concentrations sont positives et très asymétriques, mais leurs logarithmes sont à peu près symétriques avec des variances proches : t ≈ 2,32 à 22 ddl, p ≈ 0,030, soit une moyenne géométrique environ 2,1 fois plus élevée chez les traitées (IC 95 % ≈ 1,1 à 4,1). Le résultat reste fragile, car le test de Mann-Whitney donne p ≈ 0,05 (à la limite du seuil) ; le choix du test devrait donc être fixé avant de voir les p-valeurs."
  }
 }

@@ -11,7 +11,10 @@
 #    (appel1 deux fois, incomplete et consigne une fois)
 #    ou bash appeler_claude.sh CIBLE FOIS
 # Chaque réponse est enregistrée (reponses/CIBLE_N.json) avec sa date,
-# son modèle, son coût, ses jetons et le prompt envoyé. Les réponses
+# son modèle, son coût, ses tokens et le prompt envoyé (sans session_id).
+# Réponses de la fiche (23/12/2026) : avec l'intermédiaire neutre
+# (PATH=<racine>/outils/neutre:$PATH), qui ajoute une consigne de
+# neutralité au prompt système. Les réponses
 # varient d'un appel à l'autre. REPONSES=<dossier> écrit ailleurs.
 set -euo pipefail
 ICI="$(cd "$(dirname "$0")" && pwd)"
@@ -26,7 +29,7 @@ appel() {  # $1 : cible, $2 : fichier de sortie
   msg="$(python3 -I "$ICI/reel.py" message "$1" "$REQ")"
   sch="$(python3 -I "$ICI/reel.py" schema "$1" "$REQ")"
   (cd "$NEUTRE" && claude -p "$msg" \
-    --model claude-opus-5-5 --output-format json \
+    --model claude-opus-5-6 --output-format json \
     --system-prompt "$sys" ${sch:+--json-schema "$sch"} \
     --tools "" --strict-mcp-config \
     --setting-sources "" --no-session-persistence < /dev/null

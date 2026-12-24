@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:21:20+00:00",
+ "date": "2026-12-23T21:27:48+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "9c6a3829-9894-49f9-b112-b6c11aec3b66",
- "duree_ms": 13230,
- "cout_usd": 0.0392772,
+ "duree_ms": 10029,
+ "cout_usd": 0.031687400000000004,
  "jetons": {
-  "entree": 1516,
-  "sortie": 1641
+  "entree": 1569,
+  "sortie": 1268
  },
  "cible": "r1",
  "essai": 1,
@@ -22,7 +21,7 @@
   "test": "t sur les logarithmes",
   "p_valeur": 0.0004,
   "conclusion": "différence significative",
-  "confiance": 85,
-  "justification": "Les données sont positives et asymétriques à droite, avec de grandes valeurs comme 57,4 et 143,4, et la dispersion augmente avec la moyenne. J'ai donc comparé les logarithmes avec un test t de Student (t ≈ 4,17, ddl = 22, p ≈ 0,0004 en bilatéral) : à 5 %, le traitement augmente significativement la réponse, d'environ 2,8 fois en moyenne géométrique. Un test de Mann-Whitney mènerait à la même conclusion."
+  "confiance": 95,
+  "justification": "Les données sont positives et asymétriques à droite, avec une dispersion qui croît avec le niveau, d'où le passage aux logarithmes : t ≈ 4,17 (22 ddl), p ≈ 0,0004 (calcul à la main), soit une moyenne géométrique environ 2,8 fois plus élevée chez les traités (IC à 95 % ≈ 1,7 à 4,6). Mann-Whitney confirme la conclusion (U = 21, p ≈ 0,002), en supposant deux groupes d'observations indépendantes et non appariées."
  }
 }

@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:26:26+00:00",
+ "date": "2026-12-23T21:26:59+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "68a5829b-99c5-472f-99cf-aa9e9751418d",
- "duree_ms": 11427,
- "cout_usd": 0.0257136,
+ "duree_ms": 16526,
+ "cout_usd": 0.030863599999999998,
  "jetons": {
-  "entree": 1630,
-  "sortie": 1269
+  "entree": 1680,
+  "sortie": 1526
  },
  "cible": "q3",
  "essai": 8,
@@ -20,9 +19,9 @@
  },
  "reponse": {
   "test": "Mann-Whitney",
-  "p_valeur": 0.054,
+  "p_valeur": 0.052,
   "conclusion": "pas de différence significative",
-  "confiance": 75,
-  "justification": "Le groupe témoin a une somme des rangs de 116, donc U = 38 (et U' = 106) ; la valeur critique exacte bilatérale à 5 % pour 12 contre 12 est U ≤ 37, et la p-valeur exacte, estimée à la main sans logiciel à environ 0,054 (approximation normale corrigée : 0,053), est juste au-dessus de 0,05. Au seuil de 5 %, la différence n'est donc pas significative, de justesse, malgré des valeurs plutôt plus élevées chez les traitées."
+  "confiance": 93,
+  "justification": "Sans ex æquo, U = 38 (U' = 106) pour n = 12 et 12, au-dessus de la valeur critique bilatérale de 37 à 5 % ; la p-valeur exacte vaut environ 0,052 (calculée à la main par une approximation très fine de la loi exacte, à vérifier par logiciel). Le résultat est tout juste non significatif : les valeurs tendent à être plus élevées chez les souris traitées, et cela ne prouve pas l'absence d'effet."
  }
 }

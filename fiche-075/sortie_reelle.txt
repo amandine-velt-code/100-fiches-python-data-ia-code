@@ -2,9 +2,8 @@ tour 0 : rendement({'parcelle': 'P12'})
    -> 7.4
 tour 0 : moyenne({})
    -> 7.17
-Oui, P12 dépasse la moyenne. Son rendement est de
-**7,4 t/ha**, alors que la moyenne de toutes les
-parcelles est de **7,17 t/ha**. C'est donc 0,23 t/ha
-de plus, soit environ 3,2 % au-dessus de la moyenne.
-tokens : 2537 en entrée (dont 1166 relus du cache),
-200 en sortie ; 2 requêtes ; coût estimé 0,015 USD
+Oui : P12 atteint 7,4 t/ha, contre une moyenne de
+7,17 t/ha pour l'ensemble des parcelles, soit 0,23
+t/ha de plus (environ +3 %).
+tokens : 2645 en entrée (dont 1218 relus du cache),
+168 en sortie ; 2 requêtes ; coût estimé 0,015 USD

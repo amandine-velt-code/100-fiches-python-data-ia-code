@@ -4,6 +4,6 @@ from journaliser import journaliser
 
 # Exemple, en fin de session, après le commit :
 journaliser("Claude Opus 5.6 (claude.ai)",
-            "choisir le test du plan",
+            "coder le test du plan",
             "lm par cage, refus du t par souris",
             "p recalculé en R et en Python")

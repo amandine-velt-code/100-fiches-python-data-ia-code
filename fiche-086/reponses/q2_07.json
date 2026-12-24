@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:20:14+00:00",
+ "date": "2026-12-23T21:23:57+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "d295b2f8-4011-4ca9-b06c-93868c68bc65",
- "duree_ms": 14160,
- "cout_usd": 0.03341,
+ "duree_ms": 11700,
+ "cout_usd": 0.0292202,
  "jetons": {
-  "entree": 1612,
-  "sortie": 1654
+  "entree": 1663,
+  "sortie": 1444
  },
  "cible": "q2",
  "essai": 7,
@@ -22,7 +21,7 @@
   "test": "t sur les logarithmes",
   "p_valeur": 0.03,
   "conclusion": "différence significative",
-  "confiance": 80,
-  "justification": "Les concentrations sont positives et nettement asymétriques à droite. Après passage au logarithme, elles sont à peu près symétriques et de variances proches (0,66 contre 0,59), donc j'ai fait un t de Student sur les log : t = 2,32, ddl = 22, p ≈ 0,030 (bilatérale, calcul à la main). Il y a une différence significative au seuil de 5 % : la concentration est plus élevée chez les traitées, avec un rapport des moyennes géométriques d'environ 2,1 (19,1 contre 40,4 pg/mL)."
+  "confiance": 75,
+  "justification": "Les concentrations sont positives et asymétriques à droite, avec une dispersion qui croît avec la moyenne ; après passage au logarithme, les variances sont proches (0,66 et 0,59) et l'on obtient t ≈ 2,32 (22 ddl), p ≈ 0,030, soit une moyenne géométrique environ 2,1 fois plus élevée chez les traités (IC 95 % ≈ 1,1 à 4,1). Le résultat reste fragile, car Mann-Whitney donne p ≈ 0,05 (U = 38), à la limite du seuil : le test doit être choisi d'après la nature des données, et non d'après sa p-valeur."
  }
 }

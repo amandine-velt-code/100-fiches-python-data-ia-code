@@ -5,10 +5,17 @@ tour 1 : taux_echec({'equipe': 'Plantes'})
    -> 8.9 % (417 échantillons)
 tour 1 : taux_echec({'equipe': 'toutes'})
    -> 4.0 % (1670 échantillons)
-Plantes a 8,9 % d'échecs sur 417 échantillons, plus
-du double des 4,0 % de l'ensemble (1670
-échantillons). C'est nettement au-dessus de la
-moyenne, mais je ne connais pas de seuil officiel
-pour dire si c'est « trop ».
-tokens : 4150 en entrée (dont 2567 relus du cache),
-291 en sortie ; 3 requêtes ; coût estimé 0,019 USD
+tour 1 : taux_echec({'equipe': 'Génomique'})
+   -> 2.6 % (581 échantillons)
+tour 1 : taux_echec({'equipe': 'Microbio'})
+   -> 1.5 % (412 échantillons)
+tour 1 : taux_echec({'equipe': 'Neuro'})
+   -> 3.1 % (260 échantillons)
+Oui, par comparaison : Plantes a 8,9 % d'échecs sur
+417 échantillons, contre 4,0 % toutes équipes
+confondues et 1,5 à 3,1 % dans les trois autres
+équipes. Je ne connais ni votre seuil
+d'acceptabilité ni la cause de cet écart, que ces
+outils ne donnent pas.
+tokens : 4639 en entrée (dont 3231 relus du cache),
+458 en sortie ; 3 requêtes ; coût estimé 0,021 USD

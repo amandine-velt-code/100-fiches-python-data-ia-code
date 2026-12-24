@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:26:14+00:00",
+ "date": "2026-12-23T21:26:41+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "189307ea-24d9-42c0-b747-2838ea73b62b",
- "duree_ms": 12531,
- "cout_usd": 0.0273936,
+ "duree_ms": 14167,
+ "cout_usd": 0.0337636,
  "jetons": {
-  "entree": 1630,
-  "sortie": 1353
+  "entree": 1680,
+  "sortie": 1671
  },
  "cible": "q3",
  "essai": 7,
@@ -20,9 +19,9 @@
  },
  "reponse": {
   "test": "Mann-Whitney",
-  "p_valeur": 0.053,
+  "p_valeur": 0.052,
   "conclusion": "pas de différence significative",
-  "confiance": 75,
-  "justification": "Sans ex-æquo, la somme des rangs du groupe témoin vaut 116, donc U = 38 contre 106 (moyenne attendue 72). Ce U est au-dessus de la valeur critique bilatérale à 5 % pour n1 = n2 = 12 (U = 37) ; la p-valeur exacte n'a pas été énumérée : ≈ 0,053 vient de l'approximation normale avec correction (z ≈ −1,93), donc à recalculer exactement (par ex. wilcox.test). On ne rejette pas H0 au seuil de 5 %, même si le résultat est à la limite et que les traitées tendent vers des valeurs plus élevées."
+  "confiance": 93,
+  "justification": "U = 38 (l'autre U = 106, n = 12 et 12, aucun ex æquo), juste au-dessus de la valeur critique bilatérale de 37 à 5 % ; p ≈ 0,052, calculée à la main par une approximation très fine de la loi exacte (à confirmer par logiciel). Le résultat est limite : les valeurs tendent à être plus élevées chez les traitées, et l'absence de significativité ne prouve pas l'absence d'effet."
  }
 }

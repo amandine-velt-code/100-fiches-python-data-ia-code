@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:15:52+00:00",
+ "date": "2026-12-23T21:20:01+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "7e20bb25-deb8-48fb-89a1-dbabaf4aa9f1",
- "duree_ms": 14277,
- "cout_usd": 0.046900000000000004,
+ "duree_ms": 12818,
+ "cout_usd": 0.040504000000000005,
  "jetons": {
-  "entree": 1611,
-  "sortie": 1701
+  "entree": 1664,
+  "sortie": 1360
  },
  "cible": "q1",
  "essai": 1,
@@ -22,7 +21,7 @@
   "test": "t sur les logarithmes",
   "p_valeur": 0.0004,
   "conclusion": "différence significative",
-  "confiance": 80,
-  "justification": "Les concentrations sont positives et asymétriques à droite, avec une dispersion qui augmente avec la moyenne : j'ai donc fait un t de Student sur ln(concentration). J'obtiens t ≈ 4,17 (22 ddl) et p ≈ 0,0004, calculés à la main. Au seuil de 5 %, le groupe traité a une concentration significativement plus élevée, environ 2,8 fois celle du groupe témoin en moyenne géométrique."
+  "confiance": 93,
+  "justification": "Les concentrations sont positives et étalées vers la droite, donc on compare les logarithmes, dont les variances sont proches (0,45 et 0,26) : t ≈ 4,17 à 22 ddl, p ≈ 0,0004 (calcul à la main, p approchée), soit une moyenne géométrique environ 2,8 fois plus élevée chez les souris traitées (IC 95 % ≈ 1,7 à 4,6). Le test de Mann-Whitney va dans le même sens (U = 21, p ≈ 0,002)."
  }
 }

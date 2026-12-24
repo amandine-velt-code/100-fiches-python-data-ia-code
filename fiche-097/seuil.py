@@ -3,30 +3,39 @@ from sklearn.ensemble import (
     HistGradientBoostingClassifier as HGB)
 from sklearn.model_selection import (
     GroupKFold, cross_val_predict)
-d = pd.read_parquet("jours.parquet")
-x = d[["vib_e", "temp_e", "pres_e"]]  # écarts
-a, t = d.jour < "2026-09-24", d.jour >= "2026-10"
-m = HGB(random_state=0)
-A, P = 500, 20_000  # fausse alerte, panne ratée
-def bilan(proba, e, s):    # coût d'un seuil s
-    al = pd.Series(proba >= s, index=e.index)
-    fa = al[~e.y]              # fausses alertes
-    vu = al[e.y].groupby([e.machine, e.date]).any()
-    return A * fa.sum() + P * (~vu).sum(), fa, vu
-pr = cross_val_predict(  # hors pli, par machine
-    m, x[a], d.y[a], cv=GroupKFold(5),
-    groups=d.machine[a],
+
+jours = pd.read_parquet("jours.parquet")
+x = jours[["vib_e", "temp_e", "pres_e"]]  # écarts
+appr = jours.jour < "2026-09-24"  # janv.-sept.
+test = jours.jour >= "2026-10"  # oct.-déc.
+modele = HGB(random_state=0)
+ALERTE, PANNE = 500, 20_000  # coûts en euros
+
+def bilan(proba, lignes, seuil):  # coût d'un seuil
+    alerte = pd.Series(proba >= seuil, lignes.index)
+    fausses = alerte[~lignes.y]
+    annoncees = alerte[lignes.y].groupby(
+        [lignes.machine, lignes.date]).any()
+    cout = (ALERTE * fausses.sum()
+            + PANNE * (~annoncees).sum())
+    return cout, fausses, annoncees
+
+# 1. Seuil au coût minimal, hors pli, par machine
+proba_vc = cross_val_predict(
+    modele, x[appr], jours.y[appr],
+    cv=GroupKFold(5), groups=jours.machine[appr],
     method="predict_proba")[:, 1]
-s, cmin = None, None     # seuil au coût minimal
-for k in range(1, 50):
-    cout = bilan(pr, d[a], k / 50)[0]
-    if cmin is None or cout < cmin:
-        s, cmin = k / 50, cout
-# test (oct.-déc.) : jamais vu jusqu'ici
-pt = m.fit(x[a], d.y[a]).predict_proba(x[t])[:, 1]
-cout, fa, vu = bilan(pt, d[t], s)
-print(f"seuil {s} : pannes annoncées",
-      f"{vu.sum()} / {len(vu)}")
-print(f"fausses alertes : {fa.sum()} jours")
+SEUILS = [k / 50 for k in range(1, 50)]
+seuil = min(SEUILS, key=lambda s: bilan(
+    proba_vc, jours[appr], s)[0])
+
+# 2. Test (oct.-déc.) : jamais vu jusqu'ici
+modele.fit(x[appr], jours.y[appr])
+proba_test = modele.predict_proba(x[test])[:, 1]
+cout, fausses, annoncees = bilan(
+    proba_test, jours[test], seuil)
+print(f"seuil {seuil} : pannes annoncées",
+      f"{annoncees.sum()} / {len(annoncees)}")
+print(f"fausses alertes : {fausses.sum()} jours")
 print(f"coût : {cout} € ; sans modèle :",
-      f"{P * len(vu)} €")
+      f"{PANNE * len(annoncees)} €")

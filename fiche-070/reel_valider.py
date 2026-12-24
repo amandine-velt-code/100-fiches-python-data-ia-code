@@ -2,6 +2,7 @@
 enregistrées par appeler_claude.sh (non imprimé ; écrit
 sortie_reelle.txt). Le texte brut est validé tel quel, sans retouche."""
 import json
+import textwrap
 from pathlib import Path
 
 from valider import Releve, ValidationError
@@ -18,8 +19,9 @@ for cible, titre in TITRES.items():
             rep, ensure_ascii=False)
         try:
             r = Releve.model_validate_json(texte)
-            print("  OK    ", r.parcelle, r.culture, r.jour,
-                  r.rendement, r.maladies)
+            ligne = " ".join(map(str, ("  OK    ", r.parcelle,
+                r.culture, r.jour, r.rendement, r.maladies)))
+            print(textwrap.fill(ligne, 52, subsequent_indent=" " * 9))
         except ValidationError as e:
             for err in e.errors():
                 champ = ".".join(map(str, err["loc"]))

@@ -39,3 +39,5 @@ def mesurer(cl, qs=Q):  # R@1, R@3, MRR
                   if (a := q["attendus"][0]) in cl[q["id"]] else np.inf
                   for q in qs])  # rang du passage attendu
     return (r == 1).mean(), (r <= 3).mean(), (1 / r).mean()
+
+QUESTIONS, TEXTES = Q, T  # noms longs, pour le code imprimé

@@ -1,10 +1,12 @@
 import json
 from commun import llm, bilan, AVIS
 from donnees import NOTES
+
 REDIGER = ("Résume la note pour la lettre de la "
            "plateforme, en 40 mots au plus.")
 JUGER = ("Juge ce résumé : exact, clair, 40 mots"
          " au plus. JSON : ok, remarque.")
+
 note = consigne = NOTES[0]
 for tour in range(1, 4):  # borne : 3 tours
     texte = llm(REDIGER, consigne)
@@ -20,4 +22,5 @@ for tour in range(1, 4):  # borne : 3 tours
     consigne = f"{texte}\nÀ corriger : {remarque}"
 else:  # jamais de break : aucun tour valide
     print("3 tours sans succès : à relire")
+
 bilan("Relecteur")

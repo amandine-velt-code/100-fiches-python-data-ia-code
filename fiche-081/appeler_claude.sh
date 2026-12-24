@@ -24,7 +24,7 @@ NEUTRE="$(mktemp -d)"; trap 'rm -rf "$NEUTRE"' EXIT
 VERSION="$(claude --version | cut -d' ' -f1)"
 DK="$(command -v dk || echo dk)"  # dk : sur l'hôte
 AUTORISES="mcp__labo__decrire,mcp__labo__taux_echec"
-OPTIONS=(--model claude-opus-5-5 --strict-mcp-config --tools ""
+OPTIONS=(--model claude-opus-5-6 --strict-mcp-config --tools ""
   --allowedTools "$AUTORISES" --permission-mode dontAsk
   --setting-sources "" --no-session-persistence
   --max-budget-usd 0.50 --output-format stream-json --verbose)
@@ -62,7 +62,7 @@ juge() {  # $1 : cible (j01…)
   msg="$(python3 -I "$ICI/reel.py" jmessage "$1" "$REQ")"
   sch="$(python3 -I "$ICI/reel.py" jschema "$1" "$REQ")"
   (cd "$NEUTRE" && claude -p "$msg" \
-    --model claude-opus-5-5 --output-format json \
+    --model claude-opus-5-6 --output-format json \
     --system-prompt "$sys" --json-schema "$sch" \
     --tools "" --strict-mcp-config \
     --setting-sources "" --no-session-persistence < /dev/null

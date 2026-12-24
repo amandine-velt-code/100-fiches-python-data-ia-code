@@ -11,6 +11,10 @@
 # Les réponses varient d'un appel à l'autre : relancer change les
 # chiffres de la fiche (tester_code.sh le signalera).
 # REPONSES=<dossier> écrit ailleurs que dans reponses/.
+# Réponses de la fiche (23/12/2026) : lancées avec l'intermédiaire
+# neutre du dépôt en tête du PATH (outils/neutre/claude), qui ajoute
+# une consigne de neutralité au prompt système et retire session_id :
+#   PATH=<dépôt>/outils/neutre:$PATH bash appeler_claude.sh p1
 set -euo pipefail
 ICI="$(cd "$(dirname "$0")" && pwd)"
 OUT="${REPONSES:-$ICI/reponses}"
@@ -25,7 +29,7 @@ appel() {  # $1 : cible (E01…E12 ou grille), $2 : fichier de sortie
   (
 # $sys grille, $sch schéma, $msg un entretien
 cd "$NEUTRE" && claude -p "$msg" \
-  --model claude-opus-5-5 --output-format json \
+  --model claude-opus-5-6 --output-format json \
   --system-prompt "$sys" --json-schema "$sch" \
   --tools "" --strict-mcp-config \
   --setting-sources "" --no-session-persistence

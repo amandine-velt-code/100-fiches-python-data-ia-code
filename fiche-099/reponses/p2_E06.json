@@ -1,14 +1,13 @@
 {
- "date": "2026-12-22T14:34:21+00:00",
+ "date": "2026-12-23T21:32:48+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "8687f6d7-b1dc-425d-a694-8a3a039d2e63",
- "cout_usd": 0.0319754,
+ "cout_usd": 0.0204176,
  "jetons": {
-  "entree": 2596,
-  "sortie": 1441
+  "entree": 2648,
+  "sortie": 870
  },
  "cible": "E06",
  "empreinte_prompt": "41ca454f03de99746ba0ec8df696c31cef43a8588c34e227342ac5e6227e01e7",
@@ -17,38 +16,38 @@
    {
     "id": "E06-1",
     "code": "DOUTE",
-    "extrait": "Des sécheresses il y en a toujours eu, mon grand-père il me racontait 76",
-    "justification": "Il relativise la gravité du changement en disant que les sécheresses ont toujours existé et que 76 était pire. Il refuse aussi l'idée que l'élevage en soit responsable. Selon la règle 2, ce doute l'emporte sur les autres codes."
+    "extrait": "Des sécheresses il y en a toujours eu, mon grand-père il me racontait 76, c'était pire que maintenant.",
+    "justification": "La personne relativise la gravité du réchauffement et refuse l'imputation aux vaches. Le sentiment d'injustice (« on a bon dos ») relèverait de VECU, mais DOUTE prime (règle 2)."
    },
    {
     "id": "E06-2",
     "code": "CONSTAT",
     "extrait": "l'herbe elle s'arrête plus tôt l'été, fin juin elle est jaune",
-    "justification": "Il décrit ce qu'il a lui-même observé : l'herbe sèche plus tôt et il doit nourrir les bêtes au fourrage dès juillet au lieu de septembre. Ce qui domine, c'est l'observation du milieu."
+    "justification": "Changement du milieu observé directement : arrêt plus précoce de la pousse de l'herbe. L'affouragement avancé à juillet sert ici à illustrer ce constat ; aucun doute n'est exprimé."
    },
    {
     "id": "E06-3",
     "code": "DOUTE",
     "extrait": "Moi je crois à ce que je vois dans mes prés, le reste, les modèles, j'attends.",
-    "justification": "Il met en doute la parole des experts et la fiabilité des modèles climatiques, en citant l'ère glaciaire annoncée dans les années 80. Selon la règle 2, DOUTE prime."
+    "justification": "Mise en doute de la parole des experts et des modèles climatiques, donc de la réalité annoncée du changement climatique. Le doute porte sur la science en général plus que sur l'origine humaine explicitement, mais DOUTE reste le code le plus proche."
    },
    {
     "id": "E06-4",
     "code": "ADAPTATION",
-    "extrait": "Et je fais du pâturage tournant, des petites parcelles, on change tous les trois jours.",
-    "justification": "Il décrit des pratiques qu'il a changées : des haies plantées pour l'ombre des bêtes et le pâturage tournant. Dire qu'il ne l'a pas fait pour le climat n'est pas un doute sur le changement climatique, c'est une précision sur ses raisons."
+    "extrait": "je fais du pâturage tournant, des petites parcelles, on change tous les trois jours",
+    "justification": "Pratiques modifiées : haies pour l'ombre des bêtes et pâturage tournant. La personne récuse le motif climatique pour les haies (« pas pour le climat »), sans mettre en doute le changement climatique lui-même."
    },
    {
     "id": "E06-5",
     "code": "INSTITUTIONS",
     "extrait": "Bilan carbone, diagnostic, certification, on passe plus de temps devant l'ordinateur que dehors.",
-    "justification": "Le thème le plus développé est la réglementation et les démarches administratives : normes, bilan carbone, certification. Le sentiment d'être jugé par des gens qui ne connaissent pas le métier est présent, mais il reste secondaire."
+    "justification": "Le thème dominant est la critique des normes et de la charge administrative. Le sentiment d'être jugé par des gens éloignés du métier (VECU) est présent mais secondaire."
    },
    {
     "id": "E06-6",
     "code": "ECONOMIE",
     "extrait": "le foin que j'ai acheté l'an dernier il a mangé tout ce que j'ai gagné",
-    "justification": "Il parle de revenus et de coûts : le broutard se vend bien, mais l'achat de foin a absorbé tout le gain. Il évoque aussi la dépendance à la banque et au marchand d'aliment."
+    "justification": "Le segment porte sur les ventes de broutards, le coût du foin et de l'aliment, et le poids de la banque."
    }
   ]
  }

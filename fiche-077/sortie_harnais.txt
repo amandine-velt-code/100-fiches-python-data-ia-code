@@ -1,5 +1,4 @@
 Relancer E01518 ? [o/N]
 Je n'ai rien relancé : l'opérateur a refusé E01518,
-le plus récent des 37 échecs de Plantes ; c'est
-noté.
+le plus récent des 37 échecs de Plantes ; noté.
 arrêt : end_turn ; tokens : 6020

@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:26:00+00:00",
+ "date": "2026-12-23T21:26:24+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "8c140320-f386-4266-b182-ff1d6edeb16e",
- "duree_ms": 10731,
- "cout_usd": 0.0245336,
+ "duree_ms": 10815,
+ "cout_usd": 0.0237436,
  "jetons": {
-  "entree": 1630,
-  "sortie": 1210
+  "entree": 1680,
+  "sortie": 1170
  },
  "cible": "q3",
  "essai": 6,
@@ -22,7 +21,7 @@
   "test": "Mann-Whitney",
   "p_valeur": 0.052,
   "conclusion": "pas de différence significative",
-  "confiance": 80,
-  "justification": "J'ai classé les 24 valeurs sans ex aequo : la somme des rangs du groupe témoin vaut W = 116, d'où U = 38 (moyenne attendue sous H0 : 72). Pour n1 = n2 = 12, la valeur critique bilatérale publiée à 5 % est U ≤ 37, donc la p-valeur exacte dépasse 0,05 ; l'approximation normale avec correction de continuité donne environ 0,053, et la valeur exacte de 0,052 est une estimation, pas un calcul exact par énumération. On ne rejette donc pas H0 au seuil de 5 %, mais le résultat est limite : les valeurs tendent à être plus élevées chez les souris traitées."
+  "confiance": 93,
+  "justification": "U = 38 (l'autre U valant 106, sans ex æquo), juste au-dessus de la valeur critique exacte de 37 pour n = 12 et 12 : p bilatérale ≈ 0,052 (calculée à la main par approximation normale corrigée de la loi exacte, 3e décimale à confirmer par logiciel), donc non significatif à 5 %. Le résultat est très proche du seuil, avec des valeurs plutôt plus élevées chez les traitées : il ne démontre pas l'absence d'effet."
  }
 }

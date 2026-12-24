@@ -1,32 +1,51 @@
 import numpy as np
 import pandas as pd
 import statsmodels.api as sm
-k = pd.read_csv("comptages.csv", index_col=0)
+
+comptes = pd.read_csv("comptages.csv", index_col=0)
 ech = pd.read_csv("echantillons_rnaseq.csv",
                   index_col=0)
-k = k[ech.index]              # même ordre que ech
-k = k[(k >= 10).sum(axis=1) >= 4]        # filtre
-lk = np.log(k[(k > 0).all(axis=1)])
-sf = np.exp(lk.sub(lk.mean(axis=1), 0).median())
-off = np.log(sf)  # taille : médiane des ratios
-X = pd.DataFrame({"const": 1.0,    # ~ lot + traite
-                  "lotB": (ech["lot"] == "B") * 1.0,
-                  "traite": ech["traite"] * 1.0})
-def disp(y):              # dispersion (moments)
-    mu = sm.GLM(y, X, family=sm.families.Poisson(),
-                offset=off).fit().mu
-    return (((y - mu)**2 - mu) / mu**2).sum() / 5
-a = k.apply(disp, axis=1)  # 5 = 8 éch. - 3 coef.
-v = pd.read_csv("verite.csv", index_col=0)
-vrai = v.loc[k.index, "log2fc_vrai"] != 0  # connue
-def tester(y, alpha):     # GLM binomial négatif
+comptes = comptes[ech.index]  # même ordre que ech
+garde = (comptes >= 10).sum(axis=1) >= 4  # filtre
+comptes = comptes[garde]
+
+# 1. Taille de librairie : médiane des ratios
+log_c = np.log(comptes[(comptes > 0).all(axis=1)])
+ratios = log_c.sub(log_c.mean(axis=1), axis=0)
+tailles = np.exp(ratios.median())
+decalage = np.log(tailles)  # offset du GLM
+plan = pd.DataFrame({        # ~ lot + traite
+    "const": 1.0,
+    "lotB": (ech["lot"] == "B") * 1.0,
+    "traite": ech["traite"] * 1.0})
+
+# 2. Dispersion de chaque gène, seul (moments)
+def dispersion(y):
+    poisson = sm.families.Poisson()
+    mu = sm.GLM(y, plan, family=poisson,
+                offset=decalage).fit().mu
+    ecarts = ((y - mu) ** 2 - mu) / mu ** 2
+    return ecarts.sum() / 5  # 8 éch. - 3 coef.
+
+alpha_gene = comptes.apply(dispersion, axis=1)
+
+# 3. GLM binomial négatif et test de Wald
+def tester(y, alpha):
     nb = sm.families.NegativeBinomial(alpha=alpha)
-    f = sm.GLM(y, X, family=nb, offset=off).fit()
-    return f.pvalues["traite"]       # test de Wald
+    ajust = sm.GLM(y, plan, family=nb,
+                   offset=decalage).fit()
+    return ajust.pvalues["traite"]
+
+# 4. Bilan face à la vérité (simulée)
+verite = pd.read_csv("verite.csv", index_col=0)
+vrai = verite.loc[comptes.index, "log2fc_vrai"] != 0
+DISPERSIONS = {
+    "par gène": alpha_gene.clip(lower=1e-8),
+    "vraie": verite["alpha_vrai"]}
 print("dispersion  retenus  vrais pos.  faux pos.")
-for nom, al in {"par gène": a.clip(lower=1e-8),
-                "vraie": v["alpha_vrai"]}.items():
-    p = [tester(k.loc[g], al[g]) for g in k.index]
+for nom, alphas in DISPERSIONS.items():
+    p = [tester(comptes.loc[g], alphas[g])
+         for g in comptes.index]
     ok = sm.stats.fdrcorrection(p, 0.05)[0]  # BH
     vp, fp = (ok & vrai).sum(), (ok & ~vrai).sum()
     print(f"{nom:10} {ok.sum():8} {vp:11} {fp:10}")

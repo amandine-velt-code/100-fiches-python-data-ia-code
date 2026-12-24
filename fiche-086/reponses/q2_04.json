@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:19:27+00:00",
+ "date": "2026-12-23T21:23:13+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "1f437219-a2e4-41c9-9959-0a9250eb3b09",
- "duree_ms": 14408,
- "cout_usd": 0.033510000000000005,
+ "duree_ms": 12913,
+ "cout_usd": 0.031080200000000002,
  "jetons": {
-  "entree": 1612,
-  "sortie": 1659
+  "entree": 1663,
+  "sortie": 1537
  },
  "cible": "q2",
  "essai": 4,
@@ -22,7 +21,7 @@
   "test": "t sur les logarithmes",
   "p_valeur": 0.03,
   "conclusion": "différence significative",
-  "confiance": 80,
-  "justification": "Les concentrations sont positives et fortement asymétriques à droite (valeurs extrêmes 96,7 et 165,2) ; après passage au logarithme, les distributions sont à peu près symétriques et de variances proches (0,66 contre 0,59). J'ai donc fait un t de Student sur ln(x), calculé à la main : t = 2,32 avec 22 ddl, p bilatérale ≈ 0,03 < 0,05, et la moyenne géométrique est environ 2,1 fois plus élevée chez les souris traitées."
+  "confiance": 72,
+  "justification": "Les concentrations sont positives et étalées vers la droite, avec des variances proches après passage au logarithme : le t sur les logarithmes donne t ≈ 2,32 (22 ddl), p ≈ 0,030, soit une moyenne géométrique environ 2,1 fois plus élevée chez les traités (IC 95 % ≈ 1,1 à 4,1). Le résultat reste fragile, car Mann-Whitney (U = 106 contre 38) donne p ≈ 0,05, juste à la limite du seuil ; le choix du test doit donc être justifié par la forme des données et non par la p-valeur obtenue."
  }
 }

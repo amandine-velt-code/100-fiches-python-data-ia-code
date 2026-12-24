@@ -1,3 +1,3 @@
-R118 -> Le run R118 a échoué, probablement à cause d'une flow cell défectueuse, ce qui affecte les 12 échantillons concernés.
-R121 -> Le run R121 a échoué pour une cause encore inconnue, affectant 7 échantillons.
-Chaîne : 4 appels, 3814 tokens, 4 s
+R118 -> Le run R118, qui comptait 12 échantillons, a rencontré un problème dont la cause probable est une flow cell défectueuse.
+R121 -> Le run R121 présente un problème touchant 7 échantillons, dont la cause reste inconnue à ce stade.
+Chaîne : 4 appels, 4119 tokens, 5 s

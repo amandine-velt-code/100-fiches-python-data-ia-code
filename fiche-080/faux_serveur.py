@@ -12,7 +12,7 @@ requête impose un format de sortie.
 Chaque requête reçue est écrite telle quelle (une ligne JSON :
 en-têtes utiles, taille en octets, corps) dans le fichier argv[2].
 REJOUER=reponses/essai_1.json : rejoue à la place la VRAIE trajectoire
-de Claude Opus 5.5 (claude -p, appeler_claude.sh) : ses appels
+de Claude Opus 5.6 (claude -p, appeler_claude.sh) : ses appels
 d'outils, tour par tour, puis son vrai Verdict (sortie structurée)."""
 import json
 import os

@@ -1,20 +1,19 @@
 {
- "date": "2026-12-22T15:38:07+00:00",
+ "date": "2026-12-23T21:28:02+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "fa8ca008-5ffd-460c-a66e-760c2f2c8226",
  "numero": 9,
  "role": "router",
- "cout_usd": 0.00622,
- "duree_api_ms": 1207,
- "duree_claude_p_s": 2.4,
+ "cout_usd": 0.006324,
+ "duree_api_ms": 1781,
+ "duree_claude_p_s": 3.0,
  "jetons": {
   "input_tokens": 2,
-  "cache_creation_input_tokens": 599,
+  "cache_creation_input_tokens": 652,
   "cache_read_input_tokens": 0,
-  "output_tokens": 71
+  "output_tokens": 55
  },
  "empreinte_prompt": "aab23be030c3065a51f1429cdc0b638dd1bc6419d98735aafb984e77c47d1f1f",
  "prompt": {

@@ -1,15 +1,14 @@
 {
- "date": "2026-12-22T16:22:31+00:00",
+ "date": "2026-12-23T21:28:55+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "7c429f05-22de-4b2f-a59b-5b89648c4313",
- "duree_ms": 12914,
- "cout_usd": 0.032250799999999996,
+ "duree_ms": 10331,
+ "cout_usd": 0.0265614,
  "jetons": {
-  "entree": 1516,
-  "sortie": 1597
+  "entree": 1569,
+  "sortie": 1312
  },
  "cible": "r1",
  "essai": 2,
@@ -22,7 +21,7 @@
   "test": "t sur les logarithmes",
   "p_valeur": 0.0004,
   "conclusion": "différence significative",
-  "confiance": 85,
-  "justification": "Les données sont positives et asymétriques à droite, avec des valeurs extrêmes (57,4 ; 143,4) ; j'ai donc fait un t de Student sur ln(x), où les variances sont comparables (0,45 contre 0,26). On obtient t = 4,17 avec 22 ddl et p ≈ 0,0004 < 0,05 : le traité est significativement plus élevé, avec un rapport des moyennes géométriques d'environ 2,8 (e^1,01)."
+  "confiance": 95,
+  "justification": "Données positives, asymétriques à droite, avec une dispersion qui croît avec la moyenne : sur les logarithmes, t ≈ 4,17 (22 ddl), p ≈ 0,0004 (calcul manuel, p approchée), soit une moyenne géométrique environ 2,8 fois plus élevée chez les traités (IC à 95 % ≈ 1,7 à 4,6), en supposant deux groupes indépendants. Le test de Mann-Whitney confirme la conclusion (U = 21, p ≈ 0,003)."
  }
 }

@@ -1,67 +1,66 @@
 {
- "date": "2026-12-22T14:30:09+00:00",
+ "date": "2026-12-23T21:30:20+00:00",
  "outil": "claude -p (Claude Code 2.1.333), sans outils",
  "modele": [
-  "claude-opus-5-5"
+  "claude-opus-5-6"
  ],
- "session_id": "ad731b3c-ac59-404e-9f1e-193f99ffe64d",
- "cout_usd": 0.15014,
+ "cout_usd": 0.120008,
  "jetons": {
-  "entree": 10281,
-  "sortie": 3395
+  "entree": 10332,
+  "sortie": 1868
  },
  "cible": "grille",
  "empreinte_prompt": "686d828653c660ef48504702109fbd04e531cc42786e5944c4c0bd0cfb8cdebf",
  "reponse": {
   "codes": [
    {
-    "code": "CONSTATS_CLIMATIQUES",
-    "definition": "Changements du climat et de leurs effets que l'agriculteur observe lui-même sur ses cultures, ses bêtes et les ressources en eau : sécheresses, précocité, gel, grêle, canicules.",
+    "code": "CONSTATS CLIMATIQUES",
+    "definition": "Changements du climat et de leurs effets sur l'eau, les cultures ou les bêtes, tels que l'agriculteur les observe sur sa ferme (sécheresse, gel, canicule, grêle, précocité).",
     "nb_segments": 12,
-    "extrait": "les moissons, on les fait quinze jours plus tôt qu'à l'époque de mon père",
-    "segment": "E01-1"
+    "extrait": "Les sources elles tarissent en août maintenant, ça on l'avait jamais vu",
+    "segment": "E02-1"
    },
    {
-    "code": "ADAPTATIONS_PRATIQUES",
-    "definition": "Changements techniques, agronomiques ou d'organisation mis en œuvre pour faire face au climat, seul ou en groupe.",
+    "code": "ADAPTATION DES PRATIQUES",
+    "definition": "Modifications techniques ou collectives du travail mises en œuvre ou essayées face aux aléas (cultures, races, cépages, équipements, calendrier, entraide entre fermes).",
     "nb_segments": 13,
     "extrait": "Le maïs j'en fais moins, j'ai remis du sorgho, ça boit moins.",
     "segment": "E01-2"
    },
    {
-    "code": "FRAGILITE_ECONOMIQUE",
-    "definition": "Pression sur le revenu : hausse des charges, prix instables, endettement, assurance, débouchés, dans lesquels les aléas climatiques s'ajoutent aux difficultés du marché.",
-    "nb_segments": 11,
-    "extrait": "Une mauvaise année ça va, deux d'affilée c'est la trésorerie qui saute.",
-    "segment": "E01-4"
-   },
-   {
-    "code": "RAPPORT_INSTITUTIONS",
-    "definition": "Rapport aux règles et à l'administration (restrictions d'eau, cahiers des charges, normes, aides, dispositifs publics), souvent jugées lentes, injustes ou décalées par rapport au terrain.",
+    "code": "RÈGLES ET ACTION PUBLIQUE",
+    "definition": "Rapport aux normes, autorisations, restrictions d'eau, cahiers des charges, aides et dispositifs d'indemnisation, le plus souvent jugés lents, inadaptés ou inéquitables.",
     "nb_segments": 11,
     "extrait": "L'administration elle a un temps de retard sur la météo, toujours.",
     "segment": "E02-5"
    },
    {
-    "code": "EPREUVE_INTIME",
-    "definition": "Ce que les agriculteurs vivent sur le plan émotionnel et physique : angoisse, deuil, épuisement, colère, isolement, sentiment d'injustice ou regard des autres.",
+    "code": "FRAGILITÉ ÉCONOMIQUE",
+    "definition": "Conditions de revenu de l'exploitation (prix, débouchés, charges, endettement, trésorerie) et façon dont elles amortissent ou aggravent les effets des aléas.",
+    "nb_segments": 11,
+    "extrait": "Une mauvaise année ça va, deux d'affilée c'est la trésorerie qui saute.",
+    "segment": "E01-4"
+   },
+   {
+    "code": "ÉPREUVE PERSONNELLE",
+    "definition": "Retentissement émotionnel, physique et relationnel du métier et des aléas : fatigue, angoisse, deuil, colère, isolement, regard des autres.",
     "nb_segments": 10,
-    "extrait": "le matin vous voyez les fleurs noires. C'est un deuil, je trouve pas d'autre mot.",
+    "extrait": "C'est un deuil, je trouve pas d'autre mot.",
     "segment": "E05-6"
    },
    {
-    "code": "AVENIR_TRANSMISSION",
-    "definition": "Incertitude sur la continuité de l'exploitation et du métier : reprise par les enfants, abandon, retraite, devenir des terres.",
+    "code": "AVENIR ET TRANSMISSION",
+    "definition": "Projections sur la poursuite du métier, la reprise de la ferme et le devenir des terres, entre inquiétude, renoncement et espoir.",
     "nb_segments": 10,
     "extrait": "Je sais pas si dans vingt ans on fera encore du blé ici",
     "segment": "E01-6"
    },
    {
-    "code": "RELATIVISATION",
-    "definition": "Prise de distance avec le discours sur le changement climatique : doute sur son origine humaine, méfiance envers les experts, rappel des cycles passés ou mise en avant de bénéfices.",
+    "code": "MISE À DISTANCE DU PROBLÈME",
+    "definition": "Propos qui relativisent le changement climatique, en contestent la cause humaine ou les discours experts, ou en soulignent les effets favorables à ce jour.",
     "nb_segments": 5,
-    "extrait": "Moi je crois à ce que je vois dans mes prés, le reste, les modèles, j'attends.",
-    "segment": "E06-3"
+    "extrait": "Mais que ce soit l'homme qui fasse tout ça, j'en suis pas certain.",
+    "segment": "E10-2"
    }
   ]
  }

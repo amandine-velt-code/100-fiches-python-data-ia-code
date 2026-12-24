@@ -1,5 +1,5 @@
-"""Vérifie les chiffres cités dans le texte de la fiche 28 (script du
-dépôt du code, non montré dans la fiche). Depuis code/ : python verifier.py"""
+"""Vérifie les chiffres de la fiche 28 : texte, schéma et compléments
+(script du dépôt du code du livre, non imprimé dans la fiche). Depuis code/ : python verifier.py"""
 import numpy as np
 import pandas as pd
 import statsmodels.api as sm

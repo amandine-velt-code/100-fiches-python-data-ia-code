@@ -11,7 +11,9 @@ def demander(question, contraint=False):
     if contraint:  # sortie : JSON valide
         corps["response_format"] = {
             "type": "json_object"}
-    r = httpx.post(URL, json=corps, timeout=300)
-    r.raise_for_status()
-    rep = r.json()["choices"][0]
-    return rep["message"]["content"]
+
+    reponse = httpx.post(URL, json=corps,
+                         timeout=300)
+    reponse.raise_for_status()
+    choix = reponse.json()["choices"][0]
+    return choix["message"]["content"]
